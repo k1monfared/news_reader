@@ -3,8 +3,16 @@
   "target_date": "2026-11-29",
   "status": "running",
   "started_at": "2026-11-29T08:36:38Z",
-  "updated_at": "2026-11-29T08:36:38Z",
-  "current_stage": "fetch",
+  "updated_at": "2026-11-29T08:36:49Z",
+  "current_stage": "translate",
   "total_stages": 13,
-  "stages": []
+  "stages": [
+    {
+      "name": "fetch",
+      "status": "completed",
+      "duration_s": 9.77,
+      "error": null,
+      "finished_at": "2026-11-29T08:36:49Z"
+    }
+  ]
 }
