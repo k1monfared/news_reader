@@ -3,8 +3,8 @@
   "target_date": "2026-11-29",
   "status": "running",
   "started_at": "2026-11-29T08:36:38Z",
-  "updated_at": "2026-11-29T08:46:33Z",
-  "current_stage": "verify",
+  "updated_at": "2026-11-29T08:46:35Z",
+  "current_stage": "render_check",
   "total_stages": 13,
   "stages": [
     {
@@ -62,6 +62,13 @@
       "duration_s": 397.06,
       "error": null,
       "finished_at": "2026-11-29T08:46:33Z"
+    },
+    {
+      "name": "verify",
+      "status": "completed",
+      "duration_s": 0.55,
+      "error": null,
+      "finished_at": "2026-11-29T08:46:35Z"
     }
   ]
 }
