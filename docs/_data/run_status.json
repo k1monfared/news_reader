@@ -1,102 +1,10 @@
 {
-  "run_id": "2026-11-28-015014",
-  "target_date": "2026-11-28",
-  "status": "completed",
-  "started_at": "2026-11-28T08:50:18Z",
-  "updated_at": "2026-11-28T09:06:59Z",
-  "current_stage": null,
+  "run_id": "2026-11-29-013635",
+  "target_date": "2026-11-29",
+  "status": "running",
+  "started_at": "2026-11-29T08:36:38Z",
+  "updated_at": "2026-11-29T08:36:38Z",
+  "current_stage": "fetch",
   "total_stages": 13,
-  "stages": [
-    {
-      "name": "fetch",
-      "status": "completed",
-      "duration_s": 9.77,
-      "error": null,
-      "finished_at": "2026-11-28T08:50:29Z"
-    },
-    {
-      "name": "translate",
-      "status": "completed",
-      "duration_s": 0.01,
-      "error": null,
-      "finished_at": "2026-11-28T08:50:30Z"
-    },
-    {
-      "name": "dedup",
-      "status": "completed",
-      "duration_s": 0.99,
-      "error": null,
-      "finished_at": "2026-11-28T08:50:32Z"
-    },
-    {
-      "name": "filter",
-      "status": "completed",
-      "duration_s": 61.41,
-      "error": null,
-      "finished_at": "2026-11-28T08:51:35Z"
-    },
-    {
-      "name": "categorize",
-      "status": "completed",
-      "duration_s": 34.06,
-      "error": null,
-      "finished_at": "2026-11-28T08:52:10Z"
-    },
-    {
-      "name": "track_developments",
-      "status": "completed",
-      "duration_s": 43.61,
-      "error": null,
-      "finished_at": "2026-11-28T08:52:54Z"
-    },
-    {
-      "name": "summarize",
-      "status": "completed",
-      "duration_s": 8.19,
-      "error": null,
-      "finished_at": "2026-11-28T08:53:04Z"
-    },
-    {
-      "name": "editorial",
-      "status": "completed",
-      "duration_s": 788.49,
-      "error": null,
-      "finished_at": "2026-11-28T09:06:13Z"
-    },
-    {
-      "name": "verify",
-      "status": "completed",
-      "duration_s": 0.19,
-      "error": null,
-      "finished_at": "2026-11-28T09:06:15Z"
-    },
-    {
-      "name": "render_check",
-      "status": "completed",
-      "duration_s": 0.0,
-      "error": null,
-      "finished_at": "2026-11-28T09:06:16Z"
-    },
-    {
-      "name": "publish",
-      "status": "completed",
-      "duration_s": 1.06,
-      "error": null,
-      "finished_at": "2026-11-28T09:06:18Z"
-    },
-    {
-      "name": "translate_fa",
-      "status": "completed",
-      "duration_s": 35.59,
-      "error": null,
-      "finished_at": "2026-11-28T09:06:54Z"
-    },
-    {
-      "name": "mailer",
-      "status": "completed",
-      "duration_s": 2.49,
-      "error": null,
-      "finished_at": "2026-11-28T09:06:58Z"
-    }
-  ]
+  "stages": []
 }
