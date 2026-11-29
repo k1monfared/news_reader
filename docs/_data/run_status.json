@@ -3,8 +3,8 @@
   "target_date": "2026-11-29",
   "status": "running",
   "started_at": "2026-11-29T08:36:38Z",
-  "updated_at": "2026-11-29T08:36:53Z",
-  "current_stage": "filter",
+  "updated_at": "2026-11-29T08:38:16Z",
+  "current_stage": "categorize",
   "total_stages": 13,
   "stages": [
     {
@@ -27,6 +27,13 @@
       "duration_s": 1.46,
       "error": null,
       "finished_at": "2026-11-29T08:36:53Z"
+    },
+    {
+      "name": "filter",
+      "status": "completed",
+      "duration_s": 81.95,
+      "error": null,
+      "finished_at": "2026-11-29T08:38:16Z"
     }
   ]
 }
