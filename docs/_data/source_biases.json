@@ -10388,6 +10388,16 @@
         "example_text": "British men released on bail after suspected terror plot",
         "example_url": "https://www.npr.org/2026/09/28/nx-s1-5983550/british-men-released-on-bail-after-suspected-terror-plot",
         "unbiased_text": "British men released on bail after arrest near military base; police found no explosive devices."
+      },
+      {
+        "pattern": "Post-Franco far-right entry alarm",
+        "detail": "Coverage heightens alarm about Spain's election by invoking the Franco dictatorship when describing the far right's possible entry into government.",
+        "debias": "Describe the far right's potential governing role using current seat totals and coalition prospects rather than historical dictatorship analogies.",
+        "date_added": "2026-11-30",
+        "status": "suggested",
+        "example_text": "Spain's far right storms toward power for the first time since the Franco dictatorship, in a landmark shift for European politics.",
+        "example_url": "https://www.npr.org/2026/11/30/nx-s1-6054934/spains-conservative-party-wins-election-but-will-need-far-right-to-govern",
+        "unbiased_text": "Spain's far right is poised to enter government for the first time since the Franco dictatorship, following the election."
       }
     ]
   },
@@ -10690,6 +10700,16 @@
         "example_text": "Cognizant, Infosys, Tata, Wipro and HCL among IT firms suspended from U.S. green card programme",
         "example_url": "https://www.thehindu.com/news/international/ussuspends-microsoft-adobe-and-major-it-firms-from-perm-green-card-programme/article71560826.ece",
         "unbiased_text": "US suspends Microsoft, Adobe and other major firms from the PERM green card programme; Indian IT companies including Cognizant, Infosys, Tata, Wipro and HCL are among those affected."
+      },
+      {
+        "pattern": "Continental left-wing milestone framing",
+        "detail": "Multiple outlets frame Spain's election as a continent-wide loss of left-wing leadership by emphasizing that few centre-left EU heads of government remain.",
+        "debias": "Report the election outcome and the number of remaining centre-left leaders without superlative framing such as 'only' or 'loudest.'",
+        "date_added": "2026-11-30",
+        "status": "suggested",
+        "example_text": "there are only three centre-left EU heads of government remaining: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert ⁠Abela",
+        "example_url": "https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece",
+        "unbiased_text": "three centre-left EU heads of government remain: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert Abela"
       }
     ]
   }
