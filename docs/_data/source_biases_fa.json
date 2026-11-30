@@ -11517,6 +11517,17 @@
         "example_url": "https://www.npr.org/2026/09/28/nx-s1-5983550/british-men-released-on-bail-after-suspected-terror-plot",
         "unbiased_text": "مردان بریتانیایی پس از بازداشت در نزدیکی پایگاه نظامی با وثیقه آزاد شدند؛ پلیس هیچ وسیله انفجاری پیدا نکرد.",
         "pattern_en": "Terror Suspect Label Retention Post-Bail"
+      },
+      {
+        "pattern": "هشدار ورود راست افراطی پس از فرانکو",
+        "detail": "پوشش خبری با یادآوری دیکتاتوری فرانکو در توصیف ورود احتمالی راست افراطی به دولت، هشدار درباره انتخابات اسپانیا را تشدید می‌کند.",
+        "debias": "نقش احتمالی حاکمیتی راست افراطی را با استفاده از مجموع کرسی‌های فعلی و چشم‌اندازهای ائتلاف توصیف کنید، نه با قیاس‌های تاریخی با دیکتاتوری.",
+        "date_added": "2026-11-30",
+        "status": "suggested",
+        "example_text": "راست افراطی اسپانیا برای نخستین بار از زمان دیکتاتوری فرانکو به سوی قدرت یورش می‌برد؛ تحولی نقطه‌عطف در سیاست اروپا.",
+        "example_url": "https://www.npr.org/2026/11/30/nx-s1-6054934/spains-conservative-party-wins-election-but-will-need-far-right-to-govern",
+        "unbiased_text": "پس از انتخابات، راست افراطی اسپانیا آماده است برای نخستین بار از زمان دیکتاتوری فرانکو وارد دولت شود.",
+        "pattern_en": "Post-Franco far-right entry alarm"
       }
     ]
   },
@@ -11848,6 +11859,17 @@
         "example_url": "https://www.thehindu.com/news/international/ussuspends-microsoft-adobe-and-major-it-firms-from-perm-green-card-programme/article71560826.ece",
         "unbiased_text": "آمریکا Microsoft، Adobe و سایر شرکت‌های بزرگ را از برنامه کارت سبز PERM تعلیق کرده است؛ شرکت‌های فناوری اطلاعات هندی از جمله Cognizant، Infosys، Tata، Wipro و HCL از جمله متأثران هستند.",
         "pattern_en": "Indian Stakeholder Impact Lead"
+      },
+      {
+        "pattern": "قالب‌بندی نقطه‌عطف قاره‌ای چپ‌گرا",
+        "detail": "چند رسانه انتخابات اسپانیا را به‌عنوان از دست رفتن رهبری چپ‌گرا در سطح قاره، با تأکید بر اینکه شمار اندکی از رؤسای دولت‌های چپ میانه اتحادیه اروپا باقی مانده‌اند، قالب‌بندی می‌کنند.",
+        "debias": "نتیجه انتخابات و شمار رهبران چپ میانه باقی‌مانده را بدون قالب‌بندی اغراق‌آمیز مانند «تنها» یا «پرسروصداترین» گزارش کنید.",
+        "date_added": "2026-11-30",
+        "status": "suggested",
+        "example_text": "تنها سه رئیس دولت چپ میانه در اتحادیه اروپا باقی مانده‌اند: فردریکسن از دانمارک، مینداوگاس سینکویچیوس از لیتوانی و رابرت آبلا از مالت",
+        "example_url": "https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece",
+        "unbiased_text": "سه رئیس دولت چپ میانه اتحادیه اروپا باقی مانده‌اند: فردریکسن از دانمارک، مینداوگاس سینکویچیوس از لیتوانی و رابرت آبلا از مالت",
+        "pattern_en": "Continental left-wing milestone framing"
       }
     ]
   }
