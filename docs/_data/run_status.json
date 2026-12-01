@@ -3,8 +3,8 @@
   "target_date": "2026-12-01",
   "status": "running",
   "started_at": "2026-12-01T17:16:49Z",
-  "updated_at": "2026-12-01T17:18:01Z",
-  "current_stage": "categorize",
+  "updated_at": "2026-12-01T17:18:14Z",
+  "current_stage": "track_developments",
   "total_stages": 13,
   "stages": [
     {
@@ -34,6 +34,13 @@
       "duration_s": 54.08,
       "error": null,
       "finished_at": "2026-12-01T17:18:01Z"
+    },
+    {
+      "name": "categorize",
+      "status": "completed",
+      "duration_s": 11.06,
+      "error": null,
+      "finished_at": "2026-12-01T17:18:14Z"
     }
   ]
 }
