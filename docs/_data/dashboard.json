@@ -1,28 +1,27 @@
 {
-  "generated_at": "2026-11-30T10:01:05Z",
+  "generated_at": "2026-12-01T17:34:21Z",
   "today": {
     "backfill": false,
     "cost": {
       "by_model": {
-        "beam-free": 0.0,
-        "deepseek-v4.1-flash": 0.0868
+        "deepseek-v4.1-flash": 0.0913
       },
       "by_stage": {
-        "categorize": 0.002,
-        "editorial": 0.0552,
-        "filter": 0.0104,
-        "summarize": 0.0023,
-        "track_developments": 0.01,
-        "translate_fa": 0.0069
+        "categorize": 0.0017,
+        "editorial": 0.0677,
+        "filter": 0.0095,
+        "summarize": 0.0019,
+        "track_developments": 0.0082,
+        "translate_fa": 0.0024
       },
-      "total": 0.0868
+      "total": 0.0913
     },
-    "cost_usd": 0.0868,
+    "cost_usd": 0.0913,
     "degraded_stages": [],
-    "duration_s": 26205.97,
+    "duration_s": 26255.8,
     "emails": {
       "en": {
-        "broadcast_id": "f1200aa8-596e-4b4a-9632-85ba2272aeca",
+        "broadcast_id": "f6dc4483-53fa-4ff4-a94a-a08c877f3e63",
         "recipients": 8,
         "sent": true
       },
@@ -34,31 +33,28 @@
     },
     "errors": [],
     "failed_stages": [],
-    "failovers": {
-      "deepseek-v4.1-flash": 1
-    },
-    "finished_at": "2026-11-30T03:01:03.974692-07:00",
+    "failovers": {},
+    "finished_at": "2026-12-01T10:34:18.804763-07:00",
     "funnel": {
-      "continuation": 8,
-      "development": 1,
+      "continuation": 9,
+      "development": 0,
       "fetched": 288,
-      "included": 12,
-      "new": 3,
-      "posted": 3,
-      "posted_en": 3,
-      "posted_fa": 3
+      "included": 10,
+      "new": 1,
+      "posted": 1,
+      "posted_en": 1,
+      "posted_fa": 1
     },
-    "links": 5,
-    "links_en": 5,
-    "links_fa": 5,
+    "links": 2,
+    "links_en": 2,
+    "links_fa": 2,
     "models": [
-      "deepseek-v4.1-flash",
-      "beam-free"
+      "deepseek-v4.1-flash"
     ],
-    "posted": 3,
-    "posted_en": 3,
-    "posted_fa": 3,
-    "run_id": "2026-11-30-024418",
+    "posted": 1,
+    "posted_en": 1,
+    "posted_fa": 1,
+    "run_id": "2026-12-01-101643",
     "sources": [
       {
         "down": false,
@@ -78,7 +74,7 @@
         "down": false,
         "fetched": 50,
         "name": "dw",
-        "prefilter_passed": 3
+        "prefilter_passed": 2
       },
       {
         "down": false,
@@ -91,30 +87,27 @@
         "fetched": 30,
         "included": 1,
         "name": "france24",
-        "posted": 1,
-        "prefilter_passed": 4
+        "prefilter_passed": 5
       },
       {
         "down": false,
         "fetched": 26,
-        "included": 3,
+        "included": 1,
         "name": "jpost",
-        "posted": 2,
-        "prefilter_passed": 4
+        "posted": 1,
+        "prefilter_passed": 2
       },
       {
         "down": false,
         "fetched": 20,
-        "included": 2,
+        "included": 3,
         "name": "mee",
-        "prefilter_passed": 7
+        "prefilter_passed": 5
       },
       {
         "down": false,
         "fetched": 10,
-        "included": 1,
-        "name": "npr",
-        "prefilter_passed": 2
+        "name": "npr"
       },
       {
         "down": false,
@@ -126,14 +119,13 @@
         "fetched": 50,
         "included": 2,
         "name": "thehindu",
-        "posted": 1,
-        "prefilter_passed": 4
+        "prefilter_passed": 3
       }
     ],
     "stages": [
       {
         "degraded": false,
-        "duration_s": 9.72,
+        "duration_s": 11.81,
         "error": null,
         "name": "fetch",
         "status": "completed"
@@ -147,49 +139,49 @@
       },
       {
         "degraded": false,
-        "duration_s": 0.93,
+        "duration_s": 1.11,
         "error": null,
         "name": "dedup",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 54.9,
+        "duration_s": 54.08,
         "error": null,
         "name": "filter",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 9.58,
+        "duration_s": 11.06,
         "error": null,
         "name": "categorize",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 41.53,
+        "duration_s": 38.07,
         "error": null,
         "name": "track_developments",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 16.0,
+        "duration_s": 15.4,
         "error": null,
         "name": "summarize",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 794.69,
+        "duration_s": 876.91,
         "error": null,
         "name": "editorial",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 1.71,
+        "duration_s": 0.18,
         "error": null,
         "name": "verify",
         "status": "completed"
@@ -203,83 +195,83 @@
       },
       {
         "degraded": false,
-        "duration_s": 1.54,
+        "duration_s": 1.24,
         "error": null,
         "name": "publish",
         "status": "published"
       },
       {
         "degraded": false,
-        "duration_s": 44.78,
+        "duration_s": 17.24,
         "error": null,
         "name": "translate_fa",
         "status": "published"
       },
       {
         "degraded": false,
-        "duration_s": 4.5,
+        "duration_s": 3.02,
         "error": null,
         "name": "mailer",
         "status": "partial"
       }
     ],
-    "started_at": "2026-11-30T02:44:18.841964-07:00",
+    "started_at": "2026-12-01T10:16:43.193435-07:00",
     "status": "success",
     "subscribers": 9,
     "subscribers_en": 8,
     "subscribers_fa": 1,
-    "target_date": "2026-11-30",
+    "target_date": "2026-12-01",
     "tokens": {
       "by_stage": {
         "categorize": {
           "calls": 1,
-          "cost_usd": 0.0019841999999999998,
-          "input": 1734,
-          "output": 1220,
-          "thinking": 631
+          "cost_usd": 0.0016979999999999999,
+          "input": 1468,
+          "output": 1048,
+          "thinking": 551
         },
         "editorial": {
-          "calls": 2,
-          "cost_usd": 0.05517779999999999,
-          "input": 209255,
-          "output": 23979,
-          "thinking": 22701
+          "calls": 1,
+          "cost_usd": 0.067671,
+          "input": 206074,
+          "output": 4874,
+          "thinking": 4511
         },
         "filter": {
           "calls": 3,
-          "cost_usd": 0.0104175,
-          "input": 10589,
-          "output": 6034,
-          "thinking": 4209
+          "cost_usd": 0.0095235,
+          "input": 12025,
+          "output": 4930,
+          "thinking": 3470
         },
         "summarize": {
           "calls": 1,
-          "cost_usd": 0.0022662,
-          "input": 1758,
-          "output": 1449,
-          "thinking": 805
+          "cost_usd": 0.0018503999999999999,
+          "input": 1132,
+          "output": 1259,
+          "thinking": 1048
         },
         "track_developments": {
-          "calls": 12,
-          "cost_usd": 0.0100398,
-          "input": 20578,
-          "output": 3222,
-          "thinking": 2579
+          "calls": 10,
+          "cost_usd": 0.008182499999999999,
+          "input": 16683,
+          "output": 2648,
+          "thinking": 2101
         },
         "translate_fa": {
-          "calls": 3,
-          "cost_usd": 0.0069333,
-          "input": 2823,
-          "output": 5072,
-          "thinking": 2907
+          "calls": 1,
+          "cost_usd": 0.0023901,
+          "input": 1111,
+          "output": 1714,
+          "thinking": 1102
         }
       },
       "total": {
-        "calls": 22,
-        "cost_usd": 0.0868188,
-        "input": 246737,
-        "output": 40976,
-        "thinking": 33832
+        "calls": 17,
+        "cost_usd": 0.0913155,
+        "input": 238493,
+        "output": 16473,
+        "thinking": 12783
       }
     },
     "recorded": true
@@ -13315,173 +13307,220 @@
       },
       "tokens_total": 321545,
       "empty": false
+    },
+    {
+      "date": "2026-12-01",
+      "run_id": "2026-12-01-101643",
+      "status": "success",
+      "failed_stages": [],
+      "degraded_stages": [],
+      "cost_usd": 0.0913,
+      "en": true,
+      "fa": true,
+      "posted_en": 1,
+      "posted_fa": 1,
+      "posted": 1,
+      "links_en": 2,
+      "links_fa": 2,
+      "links": 2,
+      "processed": 288,
+      "included": 10,
+      "new_stories": 1,
+      "continuations": 9,
+      "developments": 0,
+      "biases": 0,
+      "emails": {
+        "en": {
+          "broadcast_id": "f6dc4483-53fa-4ff4-a94a-a08c877f3e63",
+          "recipients": 8,
+          "sent": true
+        },
+        "fa": {
+          "broadcast_id": null,
+          "recipients": null,
+          "sent": false
+        }
+      },
+      "emails_total": 1,
+      "deliveries": 8,
+      "subscribers_en": 8,
+      "subscribers_fa": 1,
+      "subscribers": 9,
+      "tokens": {
+        "input": 238493,
+        "output": 16473,
+        "thinking": 12783,
+        "calls": 17
+      },
+      "tokens_total": 267749,
+      "empty": false
     }
   ],
   "totals": {
-    "generated_at": "2026-11-30T10:01:05Z",
+    "generated_at": "2026-12-01T17:34:21Z",
     "first_date": "2026-02-26",
-    "last_date": "2026-11-30",
-    "days_recorded": 277,
-    "days_running": 278,
-    "briefs_en": 270,
-    "briefs_fa": 218,
-    "posted": 1616,
-    "posted_en": 1616,
-    "posted_fa": 1026,
-    "links": 2430,
-    "processed": 15597,
-    "included": 999,
-    "new_stories": 210,
-    "continuations": 721,
+    "last_date": "2026-12-01",
+    "days_recorded": 278,
+    "days_running": 279,
+    "briefs_en": 271,
+    "briefs_fa": 219,
+    "posted": 1617,
+    "posted_en": 1617,
+    "posted_fa": 1027,
+    "links": 2432,
+    "processed": 15885,
+    "included": 1009,
+    "new_stories": 211,
+    "continuations": 730,
     "developments": 68,
     "biases": 1025,
-    "emails_en": 212,
+    "emails_en": 213,
     "emails_fa": 11,
-    "deliveries": 408,
+    "deliveries": 416,
     "subscribers_current": 9,
     "subscribers_peak": 9,
     "subscribers_en_current": 8,
     "subscribers_fa_current": 1,
     "days_failed": 1,
     "days_degraded": 5,
-    "days_succeeded": 48,
+    "days_succeeded": 49,
     "days_failed_ever": 26,
     "days_repaired": 17,
     "days_empty": 1,
-    "days_with_tokens": 55,
-    "days_with_cost": 48,
+    "days_with_tokens": 56,
+    "days_with_cost": 49,
     "first_token_date": "2026-10-06",
-    "cost_actual": 4.2577,
-    "cost_per_day_over_cost_days": 0.0887,
+    "cost_actual": 4.349,
+    "cost_per_day_over_cost_days": 0.0888,
     "cost_extra_runs": 31,
-    "tokens_input": 15544930,
-    "tokens_output": 1741516,
-    "tokens_thinking": 1341954,
-    "llm_calls": 1472,
-    "cost_usd": 4.257700000000001,
-    "emails_total": 223,
-    "tokens_total": 18628400,
+    "tokens_input": 15783423,
+    "tokens_output": 1757989,
+    "tokens_thinking": 1354737,
+    "llm_calls": 1489,
+    "cost_usd": 4.349000000000001,
+    "emails_total": 224,
+    "tokens_total": 18896149,
     "subscribers_total_ever": 7,
-    "cost_projected": 27.4089,
+    "cost_projected": 27.5141,
     "rates": {
       "posted": {
         "per_day": 5.8,
-        "per_week": 40.8,
-        "per_month": 177.6,
-        "days": 277,
-        "estimated_total": 1622
+        "per_week": 40.7,
+        "per_month": 177.1,
+        "days": 278,
+        "estimated_total": 1623
       },
       "posted_en": {
         "per_day": 5.8,
-        "per_week": 40.8,
-        "per_month": 177.6,
-        "days": 277,
-        "estimated_total": 1622
+        "per_week": 40.7,
+        "per_month": 177.1,
+        "days": 278,
+        "estimated_total": 1623
       },
       "posted_fa": {
         "per_day": 3.7,
         "per_week": 25.9,
-        "per_month": 112.7,
-        "days": 277,
-        "estimated_total": 1030
+        "per_month": 112.5,
+        "days": 278,
+        "estimated_total": 1031
       },
       "processed": {
         "per_day": 288.8,
-        "per_week": 2021.8,
-        "per_month": 8792.1,
-        "days": 54,
-        "estimated_total": 80296
+        "per_week": 2021.7,
+        "per_month": 8791.6,
+        "days": 55,
+        "estimated_total": 80580
       },
       "included": {
-        "per_day": 18.5,
-        "per_week": 129.5,
-        "per_month": 563.1,
-        "days": 54,
-        "estimated_total": 5143
+        "per_day": 18.3,
+        "per_week": 128.4,
+        "per_month": 558.4,
+        "days": 55,
+        "estimated_total": 5118
       },
       "new_stories": {
-        "per_day": 3.9,
-        "per_week": 27.2,
-        "per_month": 118.4,
-        "days": 54,
-        "estimated_total": 1081
+        "per_day": 3.8,
+        "per_week": 26.9,
+        "per_month": 116.8,
+        "days": 55,
+        "estimated_total": 1070
       },
       "continuations": {
-        "per_day": 13.4,
-        "per_week": 93.5,
-        "per_month": 406.4,
-        "days": 54,
-        "estimated_total": 3712
+        "per_day": 13.3,
+        "per_week": 92.9,
+        "per_month": 404.0,
+        "days": 55,
+        "estimated_total": 3703
       },
       "developments": {
-        "per_day": 1.3,
-        "per_week": 8.8,
-        "per_month": 38.3,
-        "days": 54,
-        "estimated_total": 350
+        "per_day": 1.2,
+        "per_week": 8.7,
+        "per_month": 37.6,
+        "days": 55,
+        "estimated_total": 345
       },
       "biases": {
         "per_day": 3.7,
-        "per_week": 25.9,
-        "per_month": 112.6,
-        "days": 277,
+        "per_week": 25.8,
+        "per_month": 112.2,
+        "days": 278,
         "estimated_total": 1029
       },
       "links": {
-        "per_day": 8.8,
-        "per_week": 61.4,
-        "per_month": 267.0,
-        "days": 277,
-        "estimated_total": 2439
+        "per_day": 8.7,
+        "per_week": 61.2,
+        "per_month": 266.3,
+        "days": 278,
+        "estimated_total": 2441
       },
       "emails": {
         "per_day": 0.8,
         "per_week": 5.6,
         "per_month": 24.5,
-        "days": 277,
-        "estimated_total": 224
+        "days": 278,
+        "estimated_total": 225
       },
       "deliveries": {
         "per_day": 8.0,
         "per_week": 56.0,
         "per_month": 243.5,
-        "days": 51,
-        "estimated_total": 2224
+        "days": 52,
+        "estimated_total": 2232
       },
       "tokens_input": {
-        "per_day": 282635.1,
-        "per_week": 1978445.6,
-        "per_month": 8603412.2,
-        "days": 55,
-        "estimated_total": 78572555
+        "per_day": 281846.8,
+        "per_week": 1972927.9,
+        "per_month": 8579417.8,
+        "days": 56,
+        "estimated_total": 78635268
       },
       "tokens_output": {
-        "per_day": 31663.9,
-        "per_week": 221647.5,
-        "per_month": 963849.9,
-        "days": 55,
-        "estimated_total": 8802572
+        "per_day": 31392.7,
+        "per_week": 219748.6,
+        "per_month": 955592.6,
+        "days": 56,
+        "estimated_total": 8758552
       },
       "tokens_thinking": {
-        "per_day": 24399.2,
-        "per_week": 170794.1,
-        "per_month": 742710.5,
-        "days": 55,
-        "estimated_total": 6782967
+        "per_day": 24191.7,
+        "per_week": 169342.1,
+        "per_month": 736396.3,
+        "days": 56,
+        "estimated_total": 6749493
       },
       "tokens_total": {
-        "per_day": 338698.2,
-        "per_week": 2370887.3,
-        "per_month": 10309972.7,
-        "days": 55,
-        "estimated_total": 94158095
+        "per_day": 337431.2,
+        "per_week": 2362018.6,
+        "per_month": 10271406.7,
+        "days": 56,
+        "estimated_total": 94143314
       },
       "cost_usd": {
-        "per_day": 0.0887,
-        "per_week": 0.6209,
-        "per_month": 2.7001,
-        "days": 48,
-        "estimated_total": 24.6592
+        "per_day": 0.0888,
+        "per_week": 0.6213,
+        "per_month": 2.7017,
+        "days": 49,
+        "estimated_total": 24.7627
       }
     },
     "entries_per_brief_en": 6.0,
