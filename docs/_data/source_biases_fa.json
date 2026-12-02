@@ -10954,6 +10954,17 @@
         "example_url": "https://www.euronews.com/2026/09/27/ireland-team-to-wear-black-armbands-as-players-vote-to-go-ahead-with-israel-game",
         "unbiased_text": "فدراسیون فوتبال اسرائیل از تصمیم به برگزاری بازی قدردانی کرد، در حالی که تیم ایرلند قصد داشت قبل از شروع بازی بازوبند مشکی ببندد و دست ندهد.",
         "pattern_en": "Sports Federation Depoliticization Soundbite"
+      },
+      {
+        "pattern": "برجسته‌سازی تیترِ ردیه طرف متهم",
+        "detail": "Euronews تیتر خبر خود درباره گزارش جنایات جنگی سازمان ملل در لبنان را با برجسته‌کردن اتهام اسرائیل مبنی بر جانبدارانه بودن سازمان ملل تنظیم می‌کند و یافته ماهوی گزارش را به متن بدنه می‌راند.",
+        "debias": "یافته اصلی گزارش را در تیتر بیاورید و اعتراض طرف متهم را به‌عنوان واکنش، نه تیتر، ارائه کنید.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "سفیر اسرائیل سازمان ملل را در گزارش جنایات جنگی لبنان به جانبداری متهم می‌کند",
+        "example_url": "https://www.euronews.com/video/2026/12/02/israeli-ambassador-accuses-un-of-bias-in-lebanon-war-crimes-report",
+        "unbiased_text": "سازمان ملل «دلایل معقولی» یافت که اسرائیل در لبنان مرتکب جنایات جنگی شده است؛ سفیر اسرائیل گزارش را جانبدارانه رد می‌کند",
+        "pattern_en": "Accused-party rebuttal headline elevation"
       }
     ]
   },
@@ -11423,6 +11434,17 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/icj-ruling-rohingya-genocide-could-strengthen-south-africas-case-against",
         "unbiased_text": "رأی دیوان بین‌المللی دادگستری دربارهٔ نسل‌زدایی روهینگیا: کارشناسان حقوقی پیامدهای آن برای دیگر پرونده‌های نسل‌زدایی را بررسی می‌کنند",
         "pattern_en": "Precedent Instrumentalization Across Conflicts"
+      },
+      {
+        "pattern": "بازچینش آگهی ترحیم در چارچوب میراث کنشگری",
+        "detail": "آگهی ترحیم مایکل کین، بازیگر، به‌گونه‌ای ساختاربندی شده است که پست‌های او در شبکه‌های اجتماعی در حمایت از فلسطین، به خط روایی تعیین‌کننده زندگی و حرفه‌اش بدل شوند.",
+        "debias": "هنگام خلاصه‌کردن آگهی‌های ترحیم، با کل حرفه و مجموعه آثار آغاز کنید و هرگونه کنشگری را به‌عنوان یک وجه از زندگی او و نه مضمون سازمان‌دهنده آن، ارائه دهید.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "زندگی‌ای بود که با ایستادن در دفاع از حقوق کودکان فلسطینی به پایان رساند.",
+        "example_url": "https://www.middleeasteye.net/news/michael-caine-cockney-who-stood-palestinian-children-gaza",
+        "unbiased_text": "کین که در ۹۳ سالگی درگذشت، از جمله بازیگران نسل خود بود که در سال‌های پایانی عمر، علناً خواستار پایان یافتن گرسنگی در غزه شد.",
+        "pattern_en": "Obituary reframed through activist legacy"
       }
     ]
   },
@@ -11743,6 +11765,17 @@
         "example_url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-xml-mrss",
         "unbiased_text": "صحنه موسیقی عربستان سعودی با تأمین مالی دولتی چشم‌انداز ۲۰۳۰ گسترش یافته است؛ نوازندگان ابراز خوش‌بینی می‌کنند در حالی که منتقدان پیامدهای سیاسی را زیر سؤال می‌برند.",
         "pattern_en": "Authoritarian cultural thriving skepticism"
+      },
+      {
+        "pattern": "القای نفوذ بر پایه تبار",
+        "detail": "DW نفوذ دولت چین بر خانواده‌های تجاری جنوب شرقی آسیا را از دریچه تبار قومی چینی آنان روایت می‌کند و القا می‌کند که تبار با وفاداری سیاسی یکی است.",
+        "debias": "روابط تجاری و سیاسی را به‌عنوان رابطه‌های مستند توصیف کنید، نه اینکه نفوذ دولت را از تبار قومی استخراج کنید.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "بسیاری از ثروتمندترین خانواده‌های تجاری جنوب شرقی آسیا تبار خود را به چین می‌رسانند و این پرسش‌ها را درباره اهرم نفوذ پکن بر شبکه‌های تجاری دیرینه‌شان در منطقه مطرح می‌کند.",
+        "example_url": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-all-1573-xml-mrss",
+        "unbiased_text": "DW روابط تجاری و سیاسی میان پکن و خانواده‌های تجاری بزرگ جنوب شرقی آسیا را بررسی می‌کند.",
+        "pattern_en": "Ancestry-based influence insinuation"
       }
     ]
   },
@@ -11870,6 +11903,17 @@
         "example_url": "https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece",
         "unbiased_text": "سه رئیس دولت چپ میانه اتحادیه اروپا باقی مانده‌اند: فردریکسن از دانمارک، مینداوگاس سینکویچیوس از لیتوانی و رابرت آبلا از مالت",
         "pattern_en": "Continental left-wing milestone framing"
+      },
+      {
+        "pattern": "القای رابطه علّی رسوایی از طریق توالی تیتر",
+        "detail": "تیتر با استفاده از «پس از» القا می‌کند که حذف کمک مالی بافت در نتیجه افشای روابطش با اپستین بوده است؛ پیوندی که متن مقاله آن را تضعیف می‌کند و یادآور می‌شود این تصمیم از ۲۰۲۴ برنامه‌ریزی شده بود.",
+        "debias": "از القای رابطه علّی با «پس از» زمانی در تیترها پرهیز کنید؛ دلیل مستند تصمیم را بیان کنید.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "وارن بافت کمک مالی سالانه به بنیاد بیل گیتس را پس از افشای روابطش با اپستین حذف می‌کند",
+        "example_url": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
+        "unbiased_text": "آخرین کمک مالی وارن بافت بار دیگر بنیاد گیتس را شامل نمی‌شود، امری همسو با برنامه او از سال ۲۰۲۴ برای توقف چنین کمک‌هایی پس از مرگش",
+        "pattern_en": "Scandal causation implied by headline sequence"
       }
     ]
   }
