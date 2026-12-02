@@ -9873,6 +9873,16 @@
         "example_text": "The Israeli FA issued a statement commending the FAI and the Irish squad for deciding to go ahead with the match, saying: \"Football has won.\"",
         "example_url": "https://www.euronews.com/2026/09/27/ireland-team-to-wear-black-armbands-as-players-vote-to-go-ahead-with-israel-game",
         "unbiased_text": "The Israeli FA commended the decision to play, while the Irish squad planned to wear black armbands and not shake hands before kickoff."
+      },
+      {
+        "pattern": "Accused-party rebuttal headline elevation",
+        "detail": "Euronews headlines the UN Lebanon war-crimes report by foregrounding Israel's accusation that the UN is biased, relegating the report's substantive finding to the body.",
+        "debias": "Lead with the report's main finding and present the accused party's objection as a reaction rather than the headline.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "Israeli ambassador accuses UN of bias in Lebanon war crimes report",
+        "example_url": "https://www.euronews.com/video/2026/12/02/israeli-ambassador-accuses-un-of-bias-in-lebanon-war-crimes-report",
+        "unbiased_text": "UN finds 'reasonable grounds' that Israel committed war crimes in Lebanon; Israeli ambassador rejects report as biased"
       }
     ],
     "notes": "Reliable but limited conflict coverage"
@@ -10302,6 +10312,16 @@
         "example_text": "ICJ ruling on Rohingya genocide could strengthen South Africa's case against Israel",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/icj-ruling-rohingya-genocide-could-strengthen-south-africas-case-against",
         "unbiased_text": "ICJ ruling on Rohingya genocide: Legal experts discuss implications for other genocide cases"
+      },
+      {
+        "pattern": "Obituary reframed through activist legacy",
+        "detail": "The obituary of actor Michael Caine is structured so that his pro-Palestinian social-media posts become the defining narrative arc of his life and career.",
+        "debias": "When summarizing obituaries, lead with the full career and body of work, presenting any advocacy as one facet rather than the organizing theme.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "It was a life he ended standing up for the rights of Palestinian children.",
+        "example_url": "https://www.middleeasteye.net/news/michael-caine-cockney-who-stood-palestinian-children-gaza",
+        "unbiased_text": "Caine, who died at 93, was among the actors of his generation who, in later years, publicly called for an end to hunger in Gaza."
       }
     ]
   },
@@ -10594,6 +10614,16 @@
         "example_text": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
         "example_url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-xml-mrss",
         "unbiased_text": "Saudi Arabia's music scene has expanded under Vision 2030 state funding; musicians express optimism while critics question political implications."
+      },
+      {
+        "pattern": "Ancestry-based influence insinuation",
+        "detail": "DW frames Chinese state leverage over Southeast Asian business families through their ethnic Chinese ancestry, implying heritage equates to political allegiance.",
+        "debias": "Describe commercial and political ties as documented relationships rather than deriving state influence from ethnic ancestry.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "Many of the wealthiest business families in Southeast Asia trace their ancestry to China, raising questions about Beijing's leverage on their longstanding commercial networks in the region.",
+        "example_url": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-all-1573-xml-mrss",
+        "unbiased_text": "DW examines the commercial and political ties between Beijing and major Southeast Asian business families."
       }
     ]
   },
@@ -10710,6 +10740,16 @@
         "example_text": "there are only three centre-left EU heads of government remaining: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert ⁠Abela",
         "example_url": "https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece",
         "unbiased_text": "three centre-left EU heads of government remain: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert Abela"
+      },
+      {
+        "pattern": "Scandal causation implied by headline sequence",
+        "detail": "The headline uses 'after' to imply Buffett's donation omission was caused by the Epstein disclosure, a link the article body undercuts by noting the decision was planned since 2024.",
+        "debias": "Avoid implying causation through temporal 'after' in headlines; state the documented reason for the decision.",
+        "date_added": "2026-12-02",
+        "status": "suggested",
+        "example_text": "Warren Buffett omits annual donation to Bill Gates' foundation after his Epstein ties were disclosed",
+        "example_url": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
+        "unbiased_text": "Warren Buffett's latest donation again omits the Gates Foundation, consistent with his 2024 plan to halt such giving after his death"
       }
     ]
   }
