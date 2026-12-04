@@ -9883,6 +9883,26 @@
         "example_text": "Israeli ambassador accuses UN of bias in Lebanon war crimes report",
         "example_url": "https://www.euronews.com/video/2026/12/02/israeli-ambassador-accuses-un-of-bias-in-lebanon-war-crimes-report",
         "unbiased_text": "UN finds 'reasonable grounds' that Israel committed war crimes in Lebanon; Israeli ambassador rejects report as biased"
+      },
+      {
+        "pattern": "Affair Over Policy Framing",
+        "detail": "Headline elevates the Nvidia CEO’s sexual affair over Senate scrutiny of chip smuggling and export controls.",
+        "debias": "Lead with the hearing’s policy and legal substance and treat personal conduct as secondary context.",
+        "date_added": "2026-12-04",
+        "status": "suggested",
+        "example_text": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+        "example_url": "https://www.euronews.com/video/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+        "unbiased_text": "Nvidia CEO Jensen Huang faces Senate questioning over chip export controls and alleged espionage"
+      },
+      {
+        "pattern": "Collective Nationality Blame Framing",
+        "detail": "Article frames Russian citizens collectively as culpable for Putin’s war, justifying their exclusion from Europe.",
+        "debias": "Distinguish state policy from individual citizens and avoid attributing collective guilt.",
+        "date_added": "2026-12-04",
+        "status": "suggested",
+        "example_text": "Russian citizens should not expect a “warm welcome” in Europe as they are strengthening Vladimir Putin's grip on power and the invasion of Ukraine, Lithuania’s Minster for Interior Martynas Katelynas tells Euronews.",
+        "example_url": "https://www.euronews.com/2026/12/03/no-european-holidays-for-russians-while-putin-wages-war-lithuania-says",
+        "unbiased_text": "Lithuania’s interior minister says EU visa policy should account for the Kremlin’s war in Ukraine without assigning collective blame to Russian citizens."
       }
     ],
     "notes": "Reliable but limited conflict coverage"
@@ -10418,6 +10438,16 @@
         "example_text": "Spain's far right storms toward power for the first time since the Franco dictatorship, in a landmark shift for European politics.",
         "example_url": "https://www.npr.org/2026/11/30/nx-s1-6054934/spains-conservative-party-wins-election-but-will-need-far-right-to-govern",
         "unbiased_text": "Spain's far right is poised to enter government for the first time since the Franco dictatorship, following the election."
+      },
+      {
+        "pattern": "Gerrymandering Framing in Headline",
+        "detail": "Headline adopts critics’ ‘gerrymandering’ label for India’s parliament expansion before evidence, linking it to Modi gains.",
+        "debias": "Use neutral terms such as redistricting or delimitation and attribute accusations explicitly to critics.",
+        "date_added": "2026-12-04",
+        "status": "suggested",
+        "example_text": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+        "example_url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+        "unbiased_text": "India's parliament expansion draws scrutiny over redistricting and possible political effects"
       }
     ]
   },
