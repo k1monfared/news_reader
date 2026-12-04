@@ -10965,6 +10965,28 @@
         "example_url": "https://www.euronews.com/video/2026/12/02/israeli-ambassador-accuses-un-of-bias-in-lebanon-war-crimes-report",
         "unbiased_text": "سازمان ملل «دلایل معقولی» یافت که اسرائیل در لبنان مرتکب جنایات جنگی شده است؛ سفیر اسرائیل گزارش را جانبدارانه رد می‌کند",
         "pattern_en": "Accused-party rebuttal headline elevation"
+      },
+      {
+        "pattern": "غلبه روابط شخصی بر چارچوب‌بندی سیاستی",
+        "detail": "تیتر خبر، رابطه جنسی مدیرعامل Nvidia را بر بازرسی سنا از قاچاق تراشه و کنترل‌های صادراتی برجسته می‌کند.",
+        "debias": "با محتوای سیاستی و حقوقی جلسه آغاز کنید و رفتار شخصی را زمینه‌ای ثانویه در نظر بگیرید.",
+        "date_added": "2026-12-04",
+        "status": "suggested",
+        "example_text": "جنسن هوانگ در جلسه سنا به رابطه جنسی با کارمندی از Nvidia اعتراف کرد",
+        "example_url": "https://www.euronews.com/video/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+        "unbiased_text": "جنسن هوانگ، مدیرعامل Nvidia، در جلسه سنا درباره کنترل‌های صادرات تراشه و اتهام جاسوسی بازپرسی می‌شود",
+        "pattern_en": "Affair Over Policy Framing"
+      },
+      {
+        "pattern": "چارچوب‌بندی سرزنش جمعی ملیتی",
+        "detail": "این مقاله شهروندان روس را به‌صورت جمعی مسئول جنگ پوتین معرفی می‌کند و محرومیت آنان از اروپا را توجیه می‌کند.",
+        "debias": "سیاست دولتی را از شهروندان فردی تفکیک کنید و از نسبت دادن گناه جمعی بپرهیزید.",
+        "date_added": "2026-12-04",
+        "status": "suggested",
+        "example_text": "مارتیناس کاتلیناس، وزیر کشور لیتوانی، به Euronews گفت شهروندان روس نباید در اروپا انتظار «استقبال گرم» داشته باشند، زیرا آنان قدرت ولادیمیر پوتین و تهاجم به اوکراین را تقویت می‌کنند.",
+        "example_url": "https://www.euronews.com/2026/12/03/no-european-holidays-for-russians-while-putin-wages-war-lithuania-says",
+        "unbiased_text": "وزیر کشور لیتوانی می‌گوید سیاست روادید اتحادیه اروپا باید جنگ کرملین در اوکراین را در نظر بگیرد، بدون آنکه سرزنش جمعی را به شهروندان روس نسبت دهد.",
+        "pattern_en": "Collective Nationality Blame Framing"
       }
     ]
   },
@@ -11550,6 +11572,17 @@
         "example_url": "https://www.npr.org/2026/11/30/nx-s1-6054934/spains-conservative-party-wins-election-but-will-need-far-right-to-govern",
         "unbiased_text": "پس از انتخابات، راست افراطی اسپانیا آماده است برای نخستین بار از زمان دیکتاتوری فرانکو وارد دولت شود.",
         "pattern_en": "Post-Franco far-right entry alarm"
+      },
+      {
+        "pattern": "قاب‌بندی «دستکاری مرزهای حوزه‌های انتخابیه» در تیتر",
+        "detail": "تیتر خبر، پیش از ارائه شواهد، برچسب «دستکاری مرزهای حوزه‌های انتخابیه» را که منتقدان به کار می‌برند برای گسترش پارلمان هند برمی‌گزیند و آن را به دستاوردهای مودی پیوند می‌دهد.",
+        "debias": "از اصطلاحات بی‌طرف مانند بازترسیم حوزه‌های انتخابیه یا تحدید حدود استفاده کنید و اتهام‌ها را صریحاً به منتقدان نسبت دهید.",
+        "date_added": "2026-12-04",
+        "status": "suggested",
+        "example_text": "گسترش پارلمان هند بر سر دستکاری مرزهای حوزه‌های انتخابیه و دستاوردهای مودی زیر ذره‌بین قرار می‌گیرد",
+        "example_url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+        "unbiased_text": "گسترش پارلمان هند بر سر بازترسیم حوزه‌های انتخابیه و پیامدهای سیاسی احتمالی زیر ذره‌بین قرار می‌گیرد",
+        "pattern_en": "Gerrymandering Framing in Headline"
       }
     ]
   },
