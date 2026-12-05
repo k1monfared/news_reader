@@ -1902,5 +1902,12 @@
       "recipients": 8,
       "sent_at": "2026-12-04T02:05:14Z"
     }
+  },
+  "2026-12-05": {
+    "en": {
+      "broadcast_id": "42ec4c41-9aae-4863-9667-a8b6f93d8c7f",
+      "recipients": 8,
+      "sent_at": "2026-12-05T09:13:59Z"
+    }
   }
 }
