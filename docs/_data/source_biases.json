@@ -3676,6 +3676,16 @@
         "example_text": "The settler takeover in Jericho exposes the inadequacy of sanctions targeting only settlers and their organisations.",
         "example_url": "https://www.aljazeera.com/opinions/2026/11/27/western-sanctions-on-israeli-settlers-serve-to-shield-the-israeli-state?traffic_source=rss",
         "unbiased_text": "Sanctions targeting Israeli settlers and organizations have drawn debate over whether they are sufficient; critics argue broader state accountability is needed."
+      },
+      {
+        "pattern": "Arrest culpability implication in headline",
+        "detail": "Headline syntax places an arrest before the casualty event, implying the arrested driver's culpability before the investigation has established cause.",
+        "debias": "Lead with the confirmed event and casualties, then report the arrest as a separate development without implying causation.",
+        "date_added": "2026-12-05",
+        "status": "suggested",
+        "example_text": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+        "example_url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+        "unbiased_text": "Tunnel fire in China kills 26; truck driver arrested"
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
@@ -9903,6 +9913,46 @@
         "example_text": "Russian citizens should not expect a “warm welcome” in Europe as they are strengthening Vladimir Putin's grip on power and the invasion of Ukraine, Lithuania’s Minster for Interior Martynas Katelynas tells Euronews.",
         "example_url": "https://www.euronews.com/2026/12/03/no-european-holidays-for-russians-while-putin-wages-war-lithuania-says",
         "unbiased_text": "Lithuania’s interior minister says EU visa policy should account for the Kremlin’s war in Ukraine without assigning collective blame to Russian citizens."
+      },
+      {
+        "pattern": "Militant grievance contextualization",
+        "detail": "Framing a hostage-taking attack by immediately supplying the militants' resource-exploitation grievance as explanatory context, lending sympathetic motive to the perpetrators.",
+        "debias": "Report the attack and casualty facts first, then attribute any militant claims explicitly rather than presenting them as background explanation.",
+        "date_added": "2026-12-05",
+        "status": "suggested",
+        "example_text": "Pakistan's resource-rich Balochistan province has long faced a separatist insurgency, with militants accusing Islamabad of exploiting natural resources at the expense of local communities.",
+        "example_url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
+        "unbiased_text": "The attack occurred in Pakistan's Balochistan province, where a separatist insurgency has been active."
+      },
+      {
+        "pattern": "Political prosecution retribution framing",
+        "detail": "Attaching a sentence that implies a criminal sentence is part of a broader Trump-directed campaign against political critics, without framing it as an allegation.",
+        "debias": "State the sentence and the charge, then separately attribute any claim of political retribution to critics or officials making it.",
+        "date_added": "2026-12-05",
+        "status": "suggested",
+        "example_text": "Since Trump's return to office, the Justice Department has pursued criminal cases against prominent critics, including New York Attorney General Letitia James and former FBI Director James Comey.",
+        "example_url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
+        "unbiased_text": "The Justice Department has also brought criminal cases against other prominent figures, including New York Attorney General Letitia James and former FBI Director James Comey."
+      },
+      {
+        "pattern": "Green transition blackout risk framing",
+        "detail": "Presenting Europe's shift away from fossil fuels primarily as a cause of increased blackouts rather than as one factor in a complex grid-reliability and investment challenge.",
+        "debias": "Describe the grid reliability challenge without assertively linking it to the clean-energy transition alone, and include the range of causes and proposed fixes.",
+        "date_added": "2026-12-05",
+        "status": "suggested",
+        "example_text": "Power outages in Europe could become more common as the continent continues to wean itself off polluting fossil fuels.",
+        "example_url": "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution",
+        "unbiased_text": "Europe's shift away from fossil fuels is raising grid reliability questions as operators plan new investment."
+      },
+      {
+        "pattern": "Sport sanctions erosion alarm framing",
+        "detail": "Framing the return of Russian athletes to competition as morally suspect through a 'despite the war' construction that implies sport bodies are ignoring wrongdoing.",
+        "debias": "Report the eligibility decision and its stated rationale without inserting war guilt as the dominant frame for athlete participation.",
+        "date_added": "2026-12-05",
+        "status": "suggested",
+        "example_text": "Russian athletes are poised to return to the Olympics and international hockey despite Moscow's incessant bombing of Ukraine.",
+        "example_url": "https://www.euronews.com/2026/12/04/are-russian-athletes-creeping-back-into-international-sports-competitions",
+        "unbiased_text": "Russian athletes are expected to return to some international competitions as sports bodies lift restrictions."
       }
     ],
     "notes": "Reliable but limited conflict coverage"
@@ -9990,6 +10040,16 @@
         "example_text": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
         "example_url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
         "unbiased_text": "Houthi attacks on Saudi Arabia continue; residents and officials describe security measures and daily life."
+      },
+      {
+        "pattern": "Ally anxiety impact anchoring",
+        "detail": "Framing a US domestic election result primarily through the anxieties it creates in Israel, making the ally's reaction the headline lens rather than an explicit reaction.",
+        "debias": "Report the US election outcome first, then note Israeli reactions and concerns as a secondary angle.",
+        "date_added": "2026-12-05",
+        "status": "suggested",
+        "example_text": "US midterm results spark fears in Israel over future of two countries' ties",
+        "example_url": "https://www.bbc.co.uk/news/articles/cx30ee8018lvo",
+        "unbiased_text": "US midterm results prompt questions over future US-Israel ties"
       }
     ]
   },
@@ -10342,6 +10402,16 @@
         "example_text": "It was a life he ended standing up for the rights of Palestinian children.",
         "example_url": "https://www.middleeasteye.net/news/michael-caine-cockney-who-stood-palestinian-children-gaza",
         "unbiased_text": "Caine, who died at 93, was among the actors of his generation who, in later years, publicly called for an end to hunger in Gaza."
+      },
+      {
+        "pattern": "Pro-Israel pressure group causation framing",
+        "detail": "Attributing an institutional resignation directly to pro-Israel groups' pressure over a specific exhibit, presenting the advocacy campaign as the decisive cause.",
+        "debias": "Report the resignation and the stated reasons, then attribute claims about external pressure to the people making them.",
+        "date_added": "2026-12-05",
+        "status": "suggested",
+        "example_text": "Isha Khan, who has been the chief executive officer of the Canadian Museum for Human Rights since 2020, is now resigning amid mounting pressure from pro-Israel groups about a Nakba exhibit she greenlit.",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/head-canadian-human-rights-museum-resigns-after-pressure-pro-israel",
+        "unbiased_text": "Isha Khan is resigning after controversy over a Nakba exhibit she approved."
       }
     ]
   },
