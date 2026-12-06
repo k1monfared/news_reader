@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T17:16:49.074656+00:00",
+  "generated_at": "2026-12-06T08:43:05.911575+00:00",
   "bases_probed": [
     "https://opencode.ai/zen/go/v1"
   ],
   "selected": [
     {
-      "id": "beam-free",
+      "id": "subq-savant-1.4-free",
       "base_url": "https://opencode.ai/zen/go/v1"
     }
   ],
