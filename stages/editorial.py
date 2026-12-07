@@ -12,6 +12,7 @@ from models import PipelineConfig
 from llm_client import AuditedLLMClient, extract_json
 from audit_logger import AuditedHTTPClient
 from prompt_loader import load_prompt
+from bias_rules import build_bias_rules, build_class_menu, load_bias_classes
 
 logger = logging.getLogger(__name__)
 
@@ -97,6 +98,9 @@ def _run_bias_detection(
         logger.info("No items found for bias detection")
         return
 
+    # Only items the filter kept are about the war. Excluded items are
+    # mostly unrelated world news and produced off-topic "biases".
+    items = [i for i in items if i.get("included", True)]
     if not items:
         return
 
@@ -110,16 +114,22 @@ def _run_bias_detection(
             "source_url": item.get("source_url", ""),
         })
 
-    # Format existing biases for the prompt
+    # Format existing biases for the prompt, grouped by class. Declined
+    # entries are left out of the prompt (they are noise) but still take
+    # part in duplicate checks below so they are never re-added.
     existing_summary = []
     for src_key, src_data in biases_data.items():
-        patterns = []
+        by_class: dict[str, list[str]] = {}
         for b in src_data.get("biases", []):
+            if b.get("status") == "declined":
+                continue
             pattern = b.get("pattern", b.get("observation", ""))
-            patterns.append(pattern)
-        if patterns:
-            existing_summary.append(f"{src_key}: {'; '.join(patterns)}")
+            for code in b.get("classes") or ["unclassified"]:
+                by_class.setdefault(code, []).append(pattern)
+        for code, patterns in sorted(by_class.items()):
+            existing_summary.append(f"{src_key} [{code}]: {'; '.join(patterns)}")
     existing_biases_text = "\n".join(existing_summary) if existing_summary else "None yet."
+    valid_classes = set(load_bias_classes())
 
     items_by_source_text = json.dumps(by_source, indent=2, ensure_ascii=False)
 
@@ -129,6 +139,7 @@ def _run_bias_detection(
     system, user_msg, version = template.render(
         existing_biases=existing_biases_text,
         items_by_source=items_by_source_text,
+        class_menu=build_class_menu(),
     )
 
     model = config.models.get("default", "")
@@ -162,8 +173,13 @@ def _run_bias_detection(
         example_text = entry.get("example_text", "")
         example_url = entry.get("example_url", "")
         unbiased_text = entry.get("unbiased_text", "")
+        bias_class = entry.get("class", "")
+        compared_with = entry.get("compared_with") or []
 
         if not src or not pattern or src not in biases_data:
+            continue
+        if valid_classes and bias_class not in valid_classes:
+            logger.info(f"Skipping bias '{pattern}' for {src}: unknown class {bias_class!r}")
             continue
 
         source_biases = biases_data[src].get("biases", [])
@@ -171,7 +187,13 @@ def _run_bias_detection(
         # Check for duplicate against ALL existing biases for this source
         duplicate = _find_duplicate(pattern, detail, source_biases)
 
+        if duplicate and duplicate.get("status") == "declined":
+            # A reviewer already declined this pattern: never revive it.
+            logger.info(f"Skipping bias '{pattern}' for {src}: matches declined entry")
+            continue
         if duplicate:
+            if bias_class and bias_class not in duplicate.setdefault("classes", []):
+                duplicate["classes"].append(bias_class)
             # Update existing bias to be more inclusive
             old_detail = duplicate.get("detail", "")
             if detail and detail.lower() not in old_detail.lower():
@@ -201,7 +223,12 @@ def _run_bias_detection(
                 "debias": debias,
                 "date_added": today,
                 "status": "suggested",
+                "relevance": "on_topic",
+                "classes": [bias_class] if bias_class else [],
+                "observations": [{"relevance": "on_topic", "class": bias_class or None}],
             }
+            if compared_with:
+                new_entry["compared_with"] = compared_with
             if example_text:
                 new_entry["example_text"] = example_text
                 new_entry["example_url"] = example_url
@@ -252,7 +279,9 @@ def run_editorial(
 
     # Load prompt
     template = load_prompt(prompt_name, config.paths.get("prompts_dir", "prompts"))
-    system, user_msg, version = template.render(report=report, raw_data=raw_data)
+    system, user_msg, version = template.render(
+        report=report, raw_data=raw_data, bias_rules=build_bias_rules()
+    )
 
     model = config.models.get("default", "")
 

@@ -9,7 +9,7 @@ system: |
   - detail: long prose description (translate)
   - debias: counteraction notes (translate)
   - date_added: date string (DO NOT TRANSLATE, copy verbatim)
-  - status: "confirmed" or "suggested" (DO NOT TRANSLATE)
+  - status: "confirmed", "suggested" or "declined" (DO NOT TRANSLATE)
   - example_text: quoted example from article (translate carefully)
   - example_url: URL (DO NOT TRANSLATE)
   - unbiased_text: rewrite of example in neutral wording (translate)

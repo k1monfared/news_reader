@@ -226,7 +226,7 @@ def update_streak_and_notify(
         stop_after = empty_cfg.get("stop_after_days", 28)
         state_file = empty_cfg.get("state_file", "data/empty_streak.json")
         stopped_flag = empty_cfg.get("stopped_flag", "data/PIPELINE_STOPPED")
-        from_addr = getattr(config, "mailer", {}).get("from_addr", "USrael War Daily Brief <usreal_war_daily_brief@k1monfared.com>") if isinstance(getattr(config, "mailer", {}), dict) else "USrael War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
+        from_addr = getattr(config, "mailer", {}).get("from_addr", "US-Israel-Iran War Daily Brief <usreal_war_daily_brief@k1monfared.com>") if isinstance(getattr(config, "mailer", {}), dict) else "US-Israel-Iran War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
         if isinstance(getattr(config, "mailer", {}), dict):
             from_addr = config.mailer.get("from_addr", from_addr)
     else:
@@ -236,7 +236,7 @@ def update_streak_and_notify(
         stop_after = 28
         state_file = "data/empty_streak.json"
         stopped_flag = "data/PIPELINE_STOPPED"
-        from_addr = "USrael War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
+        from_addr = "US-Israel-Iran War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
 
     if not enabled:
         return {"streak_enabled": False}

@@ -68,6 +68,45 @@ def _no_real_git(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
+# Repository write guard
+# ---------------------------------------------------------------------------
+
+
+def _repo_fingerprint() -> str:
+    """Status of the working tree plus size and mtime of every changed or
+    untracked path, so a test writing to an already-dirty file is caught."""
+    import os
+    import subprocess
+
+    status = subprocess.run(
+        ["git", "status", "--porcelain", "--untracked-files=all"],
+        cwd=PROJECT_ROOT, capture_output=True, text=True,
+    ).stdout
+    parts = [status]
+    for line in status.splitlines():
+        path = os.path.join(PROJECT_ROOT, line[3:].split(" -> ")[-1].strip('"'))
+        try:
+            st = os.stat(path)
+            parts.append(f"{path}:{st.st_size}:{st.st_mtime_ns}")
+        except OSError:
+            parts.append(f"{path}:missing")
+    return "\n".join(parts)
+
+
+@pytest.fixture(autouse=True)
+def _no_repo_writes():
+    """No test may change files in the real repository (state files,
+    published data, posts). Tests must write under tmp_path instead."""
+    before = _repo_fingerprint()
+    yield
+    after = _repo_fingerprint()
+    assert before == after, (
+        "This test modified files in the repository working tree. "
+        "Redirect its writes to tmp_path (see sample_config)."
+    )
+
+
+# ---------------------------------------------------------------------------
 # Run directory
 # ---------------------------------------------------------------------------
 
@@ -89,10 +128,30 @@ def tmp_run_dir(tmp_path: Path) -> str:
 
 
 @pytest.fixture
-def sample_config() -> PipelineConfig:
-    """Load the real config.yaml from the project root."""
+def sample_config(tmp_path: Path) -> PipelineConfig:
+    """Load the real config.yaml, with every state file moved into tmp_path.
+
+    The real config points state files (empty streak, broadcast ledger,
+    stop flag, metrics, run status) at git-tracked paths in the repo. Tests
+    that run those stages must never write there, so each path is redirected
+    to a per-test directory.
+    """
     config_path = Path(PROJECT_ROOT) / "config.yaml"
-    return load_config(str(config_path))
+    config = load_config(str(config_path))
+    state = tmp_path / "_state"
+    state.mkdir(exist_ok=True)
+    redirects = {
+        "empty_brief": ("state_file", "stopped_flag"),
+        "mailer": ("sent_state_file",),
+        "metrics": ("dashboard_file", "db_file"),
+        "progress": ("status_file",),
+    }
+    for section, keys in redirects.items():
+        cfg = getattr(config, section)
+        for key in keys:
+            if key in cfg:
+                cfg[key] = str(state / Path(cfg[key]).name)
+    return config
 
 
 # ---------------------------------------------------------------------------

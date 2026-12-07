@@ -17,7 +17,7 @@ sources:
     known_biases: "Pro-Arab, critical of Israel, editorializes framing"
     reliability_notes: "Generally reliable"
     filter_instructions: "Watch for editorialized framing of events. Must be directly about Iran war to include."
-    debias_instructions: "Note when framing differs from wire services"
+    debias_instructions: "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, interpretation stated as fact, selective humanization of casualties, speculation. Attribute its analysis and verdicts to Al Jazeera and keep casualty detail equal across sides."
 
   - name: reuters
     type: rss
@@ -27,7 +27,7 @@ sources:
     known_biases: "Neutral wire service"
     reliability_notes: "High, fact-checked. Broad world feed, 80% not Iran-related."
     filter_instructions: "Broad world feed, include ONLY if directly about Iran war (Iran/Hormuz/IRGC). Exclude all other world news."
-    debias_instructions: "Generally reliable, minimal debias needed"
+    debias_instructions: "Most observed (2026-12-07 review): economic-impact amplification and a home-market lens (much of this feed arrives via Japanese market coverage). Keep economic items to their substance and drop angles that only matter to one national market."
 
   - name: france24
     type: rss
@@ -37,7 +37,7 @@ sources:
     known_biases: "French/European perspective, moderate editorial tone"
     reliability_notes: "Generally reliable, strong on diplomacy coverage. Middle-east feed has higher Iran yield."
     filter_instructions: "Good for European diplomatic angles and UN coverage. Include only Iran war items."
-    debias_instructions: "May emphasize European diplomatic efforts over other actors"
+    debias_instructions: "Most observed (2026-12-07 review): dramatized language, interpretation stated as fact, asymmetric attribution, speculation, loaded labels. Strip metaphors and verdicts from its headlines and attribute any analysis to France 24 or the expert it quotes."
 
   - name: euronews
     type: rss
@@ -47,7 +47,7 @@ sources:
     known_biases: "Pan-European perspective, EU-aligned framing"
     reliability_notes: "Generally reliable, but broad all-news feed. Very low Iran yield."
     filter_instructions: "Very broad feed, 90% not Iran-related. Exclude unless directly about Iran war. Do not include general Europe, tech, or disaster news without Iran link."
-    debias_instructions: "May overweight EU policy responses relative to other actors"
+    debias_instructions: "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, a European lens, speculation, spillover threading. Include European angles only when they change the course of the war."
 
   - name: bbc
     type: rss
@@ -388,15 +388,15 @@ translate_fa:
 # ---------------------------------------------------------------------------
 mailer:
   enabled: true
-  from_addr: "USrael War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
+  from_addr: "US-Israel-Iran War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
   # Ledger of which date+language broadcasts were already sent, so a delayed
   # scheduled run or a manual re-run never double-emails subscribers.
   sent_state_file: "data/sent_broadcasts.json"
   reply_to_en: "usrael.opposing330@passmail.net"
   reply_to_fa: "usrael_fa.unguided127@passmail.net"
   site_base_url: "https://k1monfared.github.io/news_reader"
-  site_title_en: "USrael War on Iran: Daily Brief"
-  site_title_fa: "جنگ آمریکا و اسرائیل علیه ایران: گزارش روزانه"
+  site_title_en: "US-Israel-Iran War: Daily Brief"
+  site_title_fa: "جنگ آمریکا، اسرائیل و ایران: گزارش روزانه"
   audience_id_en: "7ec60861-ef0c-497d-84a7-8ca2ac58bf53"
   audience_id_fa: "c678f5df-c304-41fa-b641-e58ba5653cf7"
   # Sponsor link shown in each email footer between "View online" and

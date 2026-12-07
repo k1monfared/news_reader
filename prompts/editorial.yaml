@@ -1,4 +1,4 @@
-version: 2
+version: 3
 system: |
   You are a senior editor reviewing an executive intelligence brief on the Iran
   conflict. Your job is to improve clarity, merge contradictory claims into
@@ -18,6 +18,13 @@ user_template: |
   5. Ensure coherent reading flow within each category.
   6. Preserve the <details><summary> format exactly.
   7. Do NOT add new information or remove items.
+  8. Check every item against the neutral-writing rules below. Rewrite
+     wording that breaks a rule (unattributed claims or verdicts, loaded
+     labels, dramatizing metaphors, uneven casualty detail, speculation
+     without a named source). Keep the facts and the item count unchanged.
+
+  Neutral-writing rules:
+  {bias_rules}
 
   Draft brief:
   {report}

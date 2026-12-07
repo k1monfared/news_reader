@@ -179,10 +179,10 @@ def _send_for_language(
     frontmatter, body = _split_frontmatter(raw)
 
     if lang == "fa":
-        subject = frontmatter.get("title") or f"USrael War Daily Brief: {date_str}"
+        subject = frontmatter.get("title") or f"US-Israel-Iran War Daily Brief: {date_str}"
         date_display = frontmatter.get("date_fa", date_str)
     else:
-        subject = f"USrael War Daily Brief: {date_str}"
+        subject = f"US-Israel-Iran War Daily Brief: {date_str}"
         try:
             date_display = datetime.strptime(date_str, "%Y-%m-%d").strftime("%B %d, %Y")
         except ValueError:

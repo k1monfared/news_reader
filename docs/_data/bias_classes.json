@@ -1,0 +1,149 @@
+{
+  "reviewed": "2026-12-07",
+  "relevance_values": {
+    "on_topic": "The observation is about coverage of the US-Israel-Iran war or its direct effects (Hormuz, the Lebanon and Iraq fronts, war-driven energy and economic effects, US-Iran diplomacy).",
+    "off_topic": "The observation is about coverage unrelated to the war (sports, celebrities, Gaza or West Bank only, domestic politics elsewhere, science, culture). Declined.",
+    "unclear": "Not enough context to tell whether the observed article was about the war.",
+    "not_an_observation": "The entry is detector output, not a bias observation (for example 'no new patterns detected'). Declined."
+  },
+  "groups": {
+    "wording": "How events are worded",
+    "epistemics": "What is presented as established fact",
+    "selection": "What gets attention and how much"
+  },
+  "classes": {
+    "NAME": {
+      "group": "wording",
+      "label": "Loaded naming and labels",
+      "description": "Choosing a side's vocabulary for actors, actions or the conflict itself: 'siege' vs 'blockade', 'strikes' vs 'attacks', 'terror group', operation code names, scare quotes around 'ceasefire', euphemisms like 'navigational service fees'.",
+      "rule": "Use neutral, descriptive terms for actors, actions and places. When a side's own label matters (operation names, 'terror group', 'siege', 'service fees'), attribute it to that side, for example 'what the US calls a blockade'. Use the same verb for comparable actions by any side.",
+      "label_fa": "برچسب‌های جانب‌دارانه و نام‌گذاری",
+      "description_fa": "انتخاب واژگان یک طرف برای بازیگران، اقدامات یا خود جنگ: «محاصره» در برابر «بلوکاد»، «حمله» در برابر «ضربه»، «گروه تروریستی»، نام رمز عملیات‌ها، گیومه دور «آتش‌بس»، یا تعبیرهای تلطیف‌شده.",
+      "rule_fa": "از واژه‌های خنثی و توصیفی برای بازیگران، اقدامات و مکان‌ها استفاده کن. وقتی برچسب خود یک طرف اهمیت دارد، آن را به همان طرف نسبت بده. برای اقدامات مشابه همه طرف‌ها از یک فعل استفاده کن."
+    },
+    "RHET": {
+      "group": "wording",
+      "label": "Dramatized language and significance inflation",
+      "description": "Metaphors, superlatives and urgency devices that raise the temperature beyond the facts: 'life support', 'clock is ticking', 'graveyard', 'despite ceasefire' constructions, day counts, 'dangerous new phase'.",
+      "rule": "No dramatizing metaphors, superlatives, countdowns or 'despite the ceasefire' constructions unless you are quoting someone. State what happened and let numbers carry the scale.",
+      "label_fa": "زبان نمایشی و بزرگ‌نمایی اهمیت",
+      "description_fa": "استعاره‌ها، صفات عالی و ابزارهای فوریت که تنش را فراتر از واقعیت بالا می‌برند: «در حالت اغما»، «زمان در حال اتمام است»، «گورستان»، ساختارهای «با وجود آتش‌بس»، شمارش روزها.",
+      "rule_fa": "از استعاره‌های نمایشی، صفات عالی، شمارش معکوس و ساختارهای «با وجود آتش‌بس» استفاده نکن مگر در نقل قول. بگو چه رخ داد و بگذار اعداد اندازه را نشان دهند."
+    },
+    "ATTR": {
+      "group": "epistemics",
+      "label": "Asymmetric sourcing and attribution",
+      "description": "Hedging one side's claims ('Iran says') while stating the other's as fact, headlining one party's denial or claim without the counterpart, uncritically amplifying officials' claims (Trump, IRGC, IDF), or presenting unrepresentative voices as representative.",
+      "rule": "Attribute claims from every side the same way ('Iran says', 'the US says', 'the IDF says'). When one side denies or disputes a claim, give both positions in the same item. Never repeat an official's claim as established fact.",
+      "label_fa": "منبع‌دهی و انتساب نامتقارن",
+      "description_fa": "ادعاهای یک طرف با «ایران می‌گوید» محتاطانه نقل می‌شود اما ادعاهای طرف دیگر به‌عنوان واقعیت می‌آید، تکذیب یا ادعای یک طرف بدون طرف مقابل تیتر می‌شود، یا صداهای غیرنماینده نماینده جلوه داده می‌شوند.",
+      "rule_fa": "ادعاهای همه طرف‌ها را به یک شکل نسبت بده. وقتی یک طرف ادعایی را رد می‌کند، هر دو موضع را در همان مورد بیاور. ادعای مقامات را هرگز به‌عنوان واقعیت قطعی تکرار نکن."
+    },
+    "MOTIVE": {
+      "group": "epistemics",
+      "label": "Interpretation stated as fact",
+      "description": "Unattributed verdicts on motives, intent or outcomes: who 'won' or was 'humiliated', a strategy 'failed', talks are 'performative', an actor is 'buying time', a strike was 'deliberate erasure'.",
+      "rule": "Do not state motives, intent, winners, losers or whether a strategy worked as fact. If a source makes that judgment, attribute it to that source by name.",
+      "label_fa": "تفسیر به‌جای واقعیت",
+      "description_fa": "حکم‌های بدون انتساب درباره انگیزه، نیت یا نتیجه: چه کسی «برنده» شد یا «تحقیر» شد، استراتژی «شکست خورد»، مذاکرات «نمایشی» است.",
+      "rule_fa": "انگیزه، نیت، برنده و بازنده یا موفقیت یک استراتژی را به‌عنوان واقعیت بیان نکن. اگر منبعی چنین داوری‌ای دارد، آن را با نام به همان منبع نسبت بده."
+    },
+    "SPEC": {
+      "group": "epistemics",
+      "label": "Speculation and insinuating questions",
+      "description": "Forecasts and what-ifs given news weight: succession, ground invasion, regime collapse, hidden capabilities, leader's health or absence, and question headlines that imply an answer.",
+      "rule": "Report forecasts and rumors (succession, a leader's health, invasion plans, hidden capabilities) only when a named source makes them, and label them as forecasts. Do not use question phrasing that implies an answer.",
+      "label_fa": "گمانه‌زنی و پرسش‌های القایی",
+      "description_fa": "پیش‌بینی‌ها و فرض‌ها با وزن خبر: جانشینی، حمله زمینی، فروپاشی حکومت، توانایی‌های پنهان، سلامت یا غیبت رهبر، و تیترهای پرسشی که پاسخی را القا می‌کنند.",
+      "rule_fa": "پیش‌بینی‌ها و شایعات را فقط وقتی منبعی مشخص آن‌ها را مطرح کرده گزارش کن و پیش‌بینی بودنشان را روشن کن. از پرسش‌هایی که پاسخی را القا می‌کنند استفاده نکن."
+    },
+    "LEGAL": {
+      "group": "epistemics",
+      "label": "Legal and moral verdicts",
+      "description": "Presenting contested legal or moral conclusions as settled (illegality, war crimes, moral equivalence between actions) instead of attributing them to the body or person that made them.",
+      "rule": "Attribute legal and moral characterizations (illegal, war crime, violation) to the body or person making them. Do not present them as settled, and do not dismiss them.",
+      "label_fa": "حکم‌های حقوقی و اخلاقی",
+      "description_fa": "ارائه نتیجه‌گیری‌های حقوقی یا اخلاقی مورد مناقشه (غیرقانونی بودن، جنایت جنگی، هم‌ارزی اخلاقی) به‌عنوان امری قطعی، به‌جای نسبت دادن آن به نهاد یا فرد صادرکننده.",
+      "rule_fa": "توصیف‌های حقوقی و اخلاقی را به نهاد یا فردی که آن‌ها را مطرح کرده نسبت بده. آن‌ها را نه قطعی جلوه بده و نه رد کن."
+    },
+    "HUM": {
+      "group": "selection",
+      "label": "Selective humanization of casualties",
+      "description": "Giving names, ages, family details and personal stories to one side's victims while reporting the other side's as bare numbers, or foregrounding the most emotive detail.",
+      "rule": "Report casualties with the same level of detail for every side. If you give names, ages or personal details for one side's victims, do the same for the others when sources have them, or use plain counts for all.",
+      "label_fa": "انسانی‌سازی گزینشی تلفات",
+      "description_fa": "دادن نام، سن، جزئیات خانوادگی و روایت شخصی به قربانیان یک طرف در حالی که قربانیان طرف دیگر فقط عدد هستند، یا برجسته کردن احساسی‌ترین جزئیات.",
+      "rule_fa": "تلفات همه طرف‌ها را با یک سطح جزئیات گزارش کن. اگر برای قربانیان یک طرف نام یا سن می‌آوری، برای دیگران هم در صورت وجود بیاور، یا برای همه فقط عدد بده."
+    },
+    "ECON": {
+      "group": "selection",
+      "label": "Economic-impact amplification",
+      "description": "Attributing economic effects solely to the war, catastrophizing market moves, and personalizing costs (per-taxpayer, Easter chocolate, condoms) in ways that crowd out the conflict itself.",
+      "rule": "Link economic effects to the war only as far as the sources do. Keep economic items to their substance (prices, supply, volumes) and do not let them crowd out the conflict itself.",
+      "label_fa": "بزرگ‌نمایی اثرات اقتصادی",
+      "description_fa": "نسبت دادن همه اثرات اقتصادی به جنگ، فاجعه‌سازی از نوسانات بازار و شخصی‌سازی هزینه‌ها به شکلی که خود جنگ را تحت‌الشعاع قرار می‌دهد.",
+      "rule_fa": "اثرات اقتصادی را فقط تا جایی که منابع می‌گویند به جنگ ربط بده. موارد اقتصادی را به اصل آن‌ها (قیمت، عرضه، حجم) محدود کن و نگذار جای خود جنگ را بگیرند."
+    },
+    "SPILL": {
+      "group": "selection",
+      "label": "Spillover and contagion threading",
+      "description": "Linking peripheral or unrelated events to the war to suggest it is spreading geographically or into new domains, without a demonstrated causal link.",
+      "rule": "Include effects outside the region only when a source states a direct link to the war. Do not connect separate events to suggest the war is spreading.",
+      "label_fa": "سرایت و گسترش‌نمایی",
+      "description_fa": "پیوند دادن رویدادهای حاشیه‌ای یا نامرتبط به جنگ برای القای گسترش جغرافیایی یا ورود به حوزه‌های جدید، بدون رابطه علّی اثبات‌شده.",
+      "rule_fa": "اثرات خارج از منطقه را فقط وقتی بیاور که منبعی پیوند مستقیم با جنگ را بیان کرده باشد. رویدادهای جدا را برای القای گسترش جنگ به هم وصل نکن."
+    },
+    "LENS": {
+      "group": "selection",
+      "label": "Home-audience lens",
+      "description": "Covering the war through the outlet's own region or audience: EU or French diplomacy, Japanese markets, US domestic politics, a mediator country promoting itself. Also wire-style understatement that drops significance.",
+      "rule": "Write for a reader with no home country. Report a national or regional angle (EU, Japan, US domestic politics, a mediator's own role) only when it changes the course of the war, and do not let one outlet's home angle set the frame.",
+      "label_fa": "عینک مخاطب داخلی",
+      "description_fa": "پوشش جنگ از دریچه منطقه یا مخاطب خود رسانه: دیپلماسی اروپا یا فرانسه، بازارهای ژاپن، سیاست داخلی آمریکا، کشور میانجی که نقش خود را تبلیغ می‌کند. همچنین کم‌گویی به سبک خبرگزاری که اهمیت را حذف می‌کند.",
+      "rule_fa": "برای خواننده‌ای بنویس که کشور خاصی ندارد. زاویه ملی یا منطقه‌ای را فقط وقتی بیاور که مسیر جنگ را تغییر می‌دهد، و نگذار زاویه داخلی یک رسانه چارچوب را تعیین کند."
+    }
+  },
+  "groups_fa": {
+    "wording": "نحوه بیان رویدادها",
+    "epistemics": "آنچه به‌عنوان واقعیت قطعی ارائه می‌شود",
+    "selection": "آنچه توجه می‌گیرد و به چه اندازه"
+  },
+  "prompt_updates": [
+    {
+      "date": "2026-12-07",
+      "target": "Bias review",
+      "change": "Reviewed all 1,377 observations behind the 1,045 bias entries. 722 were not about the war (sports, celebrities, Gaza or West Bank only, other countries' domestic politics) and were declined. The 650 on-topic observations were sorted into the ten classes above. Nothing was deleted: declined entries stay listed below with their reason.",
+      "change_fa": "همه ۱٬۳۷۷ مشاهده پشت ۱٬۰۴۵ مورد سوگیری بازبینی شد. ۷۲۲ مورد به جنگ مربوط نبودند (ورزش، چهره‌های مشهور، فقط غزه یا کرانه باختری، سیاست داخلی کشورهای دیگر) و رد شدند. ۶۵۰ مشاهده مرتبط در ده دسته بالا طبقه‌بندی شدند. چیزی حذف نشد: موارد ردشده با دلیلشان در پایین فهرست شده‌اند."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Summarizer prompt (summarize v6)",
+      "change": "The per-source debias notes sat in the system prompt, where placeholders are never filled, so the summarizer had been receiving the literal text '{debias_notes}' instead of the notes. The notes now go in the user message, together with the ten neutral-writing rules listed with the classes above. The rules apply to every source.",
+      "change_fa": "یادداشت‌های رفع سوگیری هر منبع در پیام سیستمی قرار داشت که جای‌نگهدارها در آن پر نمی‌شوند، بنابراین خلاصه‌ساز به‌جای یادداشت‌ها متن خام '{debias_notes}' را دریافت می‌کرد. اکنون یادداشت‌ها همراه با ده قاعده نگارش خنثی که در کنار دسته‌های بالا آمده‌اند در پیام کاربر قرار می‌گیرند. این قواعد برای همه منابع اعمال می‌شوند."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Per-source debias notes (config.yaml)",
+      "change": "The one-line notes for Al Jazeera, Reuters, France 24 and Euronews now name the classes most observed for each of them. The other six sources have too few on-topic observations to change their notes.",
+      "change_fa": "یادداشت‌های یک‌خطی الجزیره، رویترز، فرانس ۲۴ و یورونیوز اکنون دسته‌هایی را نام می‌برند که بیشتر از همه در هر کدام دیده شده‌اند. شش منبع دیگر مشاهده مرتبط کافی برای تغییر یادداشتشان ندارند."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Editorial prompt (editorial v3)",
+      "change": "The editor now checks the draft against the same ten neutral-writing rules and rewrites wording that breaks them, without adding or removing items.",
+      "change_fa": "ویراستار اکنون پیش‌نویس را با همان ده قاعده نگارش خنثی مقایسه می‌کند و عبارت‌هایی را که آن‌ها را نقض می‌کنند بازنویسی می‌کند، بدون افزودن یا حذف مورد."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Bias detection (detect_biases v5)",
+      "change": "Detection used to run on every fetched item, including the ones the filter had excluded (94 of 104 in one sampled run), which is where most off-topic entries came from. It now sees only included items. Each new observation must belong to one of the ten classes, must cite how another outlet covered the same event (except for loaded wording visible on its own), and plain factual reporting is not counted as bias. At most three new observations per run. Declined entries are hidden from the prompt but still block re-adding the same pattern.",
+      "change_fa": "تشخیص سوگیری قبلاً روی همه موارد دریافت‌شده اجرا می‌شد، از جمله مواردی که فیلتر کنار گذاشته بود (۹۴ از ۱۰۴ در یک اجرای نمونه)، و بیشتر موارد نامرتبط از همین‌جا می‌آمد. اکنون فقط موارد پذیرفته‌شده را می‌بیند. هر مشاهده جدید باید در یکی از ده دسته باشد، باید نشان دهد رسانه دیگری همان رویداد را چگونه پوشش داده (به‌جز واژگان آشکارا جانب‌دارانه)، و گزارش ساده واقعیت سوگیری حساب نمی‌شود. حداکثر سه مشاهده جدید در هر اجرا. موارد ردشده در پرامپت نمایش داده نمی‌شوند اما مانع افزودن دوباره همان الگو می‌شوند."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Site name and conflict naming (filter v3, summarize v6, detect_biases v5, repair_editorial v2)",
+      "change": "The site was called 'USrael War on Iran', which uses a polemical portmanteau and the directional 'war on', the same kind of loaded naming the rules above flag in the sources. The site is now 'US-Israel-Iran War: Daily Brief', which names all three parties without assigning direction, and the prompts describe their scope the same way.",
+      "change_fa": "نام سایت پیش‌تر «جنگ آمریکا و اسرائیل علیه ایران» بود که با تعبیر جهت‌دار «علیه»، همان نوع نام‌گذاری جانب‌دارانه‌ای را به کار می‌برد که قواعد بالا در منابع خبری پرچم‌گذاری می‌کنند. اکنون نام سایت «جنگ آمریکا، اسرائیل و ایران: گزارش روزانه» است که هر سه طرف را بدون تعیین جهت نام می‌برد، و پرامپت‌ها نیز دامنه خود را به همین شکل توصیف می‌کنند."
+    }
+  ]
+}
