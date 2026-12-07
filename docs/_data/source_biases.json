@@ -3686,6 +3686,26 @@
         "example_text": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
         "example_url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
         "unbiased_text": "Tunnel fire in China kills 26; truck driver arrested"
+      },
+      {
+        "pattern": "Pejorative Verb for Adversary Military Display",
+        "detail": "The headline uses the loaded verb 'flaunts' to describe China's air show, casting a routine defense exhibition as boastful provocation.",
+        "debias": "Use neutral verbs such as 'showcases' or 'displays' for rival military exhibitions.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "China flaunts military hardware in biggest air show",
+        "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+        "unbiased_text": "China showcases military hardware at its largest air show"
+      },
+      {
+        "pattern": "Self-Referential Exclusive Sourcing Elevation",
+        "detail": "The report foregrounds the outlet's own 'exclusive' branding as the frame for the news rather than the substance of the minister's claim.",
+        "debias": "Drop self-promotional sourcing language and state the claim and its source directly.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "In an exclusive interview with Al Jazeera, Rwanda’s foreign minister says the US has sided with the DRC",
+        "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
+        "unbiased_text": "Rwanda's foreign minister said the US has sided with the DRC"
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
@@ -9953,6 +9973,16 @@
         "example_text": "Russian athletes are poised to return to the Olympics and international hockey despite Moscow's incessant bombing of Ukraine.",
         "example_url": "https://www.euronews.com/2026/12/04/are-russian-athletes-creeping-back-into-international-sports-competitions",
         "unbiased_text": "Russian athletes are expected to return to some international competitions as sports bodies lift restrictions."
+      },
+      {
+        "pattern": "Diplomatic Incentive Framed as Manipulative Bait",
+        "detail": "The verb 'dangles' and 'draw ... into' frame a diplomatic concession as a manipulative lure rather than a negotiating position.",
+        "debias": "Describe the concession and its stated purpose neutrally without predatory metaphors.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "EU dangles security architecture to draw Russia into peace talks",
+        "example_url": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
+        "unbiased_text": "EU offers to discuss security architecture in hopes Russia will engage 'meaningfully' in peace talks, as negotiations remain stalled"
       }
     ],
     "notes": "Reliable but limited conflict coverage"
@@ -10050,6 +10080,26 @@
         "example_text": "US midterm results spark fears in Israel over future of two countries' ties",
         "example_url": "https://www.bbc.co.uk/news/articles/cx30ee8018lvo",
         "unbiased_text": "US midterm results prompt questions over future US-Israel ties"
+      },
+      {
+        "pattern": "Official Euphemism Adoption in Headline",
+        "detail": "The headline adopts the military's sanitized term 'friendly fire,' which obscures that US forces mistakenly attacked and downed their own aircraft.",
+        "debias": "Replace institutional euphemisms with plain descriptions of the actual action when summarizing.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+        "example_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+        "unbiased_text": "US military says one of its own aircraft mistakenly targeted and downed an F-16 near Hormuz, forcing the pilot to eject."
+      },
+      {
+        "pattern": "Natural Hazard Causation Framing",
+        "detail": "The headline attributes death and displacement to heavy rain alone, omitting that shelters and infrastructure in Gaza were already compromised by conflict, which other outlets document.",
+        "debias": "Note the structural conditions that made the population vulnerable to the weather event when summarizing.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "example_url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+        "unbiased_text": "Boy drowns and thousands displaced in Gaza as heavy rain floods areas where shelters and infrastructure were already damaged by conflict"
       }
     ]
   },
@@ -10412,6 +10462,16 @@
         "example_text": "Isha Khan, who has been the chief executive officer of the Canadian Museum for Human Rights since 2020, is now resigning amid mounting pressure from pro-Israel groups about a Nakba exhibit she greenlit.",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/head-canadian-human-rights-museum-resigns-after-pressure-pro-israel",
         "unbiased_text": "Isha Khan is resigning after controversy over a Nakba exhibit she approved."
+      },
+      {
+        "pattern": "Ideological Label Prefixing in Headline",
+        "detail": "The report inserts the editorial descriptor 'far-right' before the minister's title as a fixed prefix, framing the figure through an ideological label rather than his office or action.",
+        "debias": "Lead with the official title and attribute any ideological characterization rather than building it into the identifier.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "Israel’s far-right national security minister, Itamar Ben Gvir, predicted that Gadi Eisenkot’s emergency government would quickly fall and urged his supporters not to “lose heart”.",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/far-right-ben-gvir-says-eisenkots-government-wont-last-long",
+        "unbiased_text": "Israel's national security minister, Itamar Ben Gvir, predicted that Gadi Eisenkot's emergency government would quickly fall and urged his supporters not to \"lose heart\"."
       }
     ]
   },
