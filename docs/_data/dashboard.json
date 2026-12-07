@@ -1,29 +1,20 @@
 {
-  "generated_at": "2026-12-06T09:01:04Z",
+  "generated_at": "2026-12-07T09:43:54Z",
   "today": {
     "backfill": false,
     "cost": {
-      "by_model": {
-        "deepseek-v4.1-flash": 0.1092
-      },
-      "by_stage": {
-        "categorize": 0.0037,
-        "editorial": 0.0597,
-        "filter": 0.0163,
-        "summarize": 0.0038,
-        "track_developments": 0.0215,
-        "translate_fa": 0.0041
-      },
-      "total": 0.1092
+      "by_model": {},
+      "by_stage": {},
+      "total": 0.0
     },
-    "cost_usd": 0.1092,
+    "cost_usd": null,
     "degraded_stages": [],
-    "duration_s": 26280.27,
+    "duration_s": 25250.79,
     "emails": {
       "en": {
-        "broadcast_id": "9603883b-120c-4f47-b609-2222fb5924ff",
-        "recipients": 8,
-        "sent": true
+        "broadcast_id": null,
+        "recipients": null,
+        "sent": false
       },
       "fa": {
         "broadcast_id": null,
@@ -31,79 +22,82 @@
         "sent": false
       }
     },
-    "errors": [],
-    "failed_stages": [],
-    "failovers": {},
-    "finished_at": "2026-12-06T02:01:04.265472-07:00",
-    "funnel": {
-      "continuation": 17,
-      "development": 1,
-      "fetched": 289,
-      "included": 22,
-      "new": 4,
-      "posted": 4,
-      "posted_en": 4,
-      "posted_fa": 4
-    },
-    "links": 5,
-    "links_en": 5,
-    "links_fa": 5,
-    "models": [
-      "deepseek-v4.1-flash"
+    "errors": [
+      "summarize: Stage summarize: all 2 models in failover chain failed: [{\"model\": \"deepseek-v4.1-flash\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model deepseek-v4.1-flash rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}, {\"model\": \"subq-savant-1.4-free\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model subq-savant-1.4-free rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}]"
     ],
-    "posted": 4,
-    "posted_en": 4,
-    "posted_fa": 4,
-    "run_id": "2026-12-06-014304",
+    "failed_stages": [
+      "publish",
+      "summarize",
+      "translate_fa"
+    ],
+    "failovers": {},
+    "finished_at": "2026-12-07T02:43:53.794041-07:00",
+    "funnel": {
+      "continuation": 0,
+      "development": 0,
+      "fetched": 290,
+      "included": 38,
+      "new": 38,
+      "posted": 0,
+      "posted_en": 0,
+      "posted_fa": 0
+    },
+    "links": 0,
+    "links_en": 0,
+    "links_fa": 0,
+    "models": [],
+    "posted": 0,
+    "posted_en": 0,
+    "posted_fa": 0,
+    "run_id": "2026-12-07-024303",
     "sources": [
       {
         "down": false,
         "fetched": 25,
-        "included": 2,
+        "included": 1,
         "name": "aljazeera",
-        "posted": 1,
         "prefilter_passed": 2
       },
       {
         "down": false,
-        "fetched": 28,
+        "fetched": 29,
+        "included": 6,
         "name": "bbc",
-        "prefilter_passed": 4
+        "prefilter_passed": 6
       },
       {
         "down": false,
         "fetched": 50,
         "included": 2,
         "name": "dw",
-        "prefilter_passed": 3
+        "prefilter_passed": 2
       },
       {
         "down": false,
         "fetched": 50,
-        "included": 4,
+        "included": 1,
         "name": "euronews",
-        "prefilter_passed": 7
+        "prefilter_passed": 2
       },
       {
         "down": false,
         "fetched": 30,
-        "included": 3,
+        "included": 12,
         "name": "france24",
-        "prefilter_passed": 12
+        "prefilter_passed": 13
       },
       {
         "down": false,
         "fetched": 26,
         "included": 1,
         "name": "jpost",
-        "prefilter_passed": 3
+        "prefilter_passed": 1
       },
       {
         "down": false,
         "fetched": 20,
-        "included": 4,
+        "included": 9,
         "name": "mee",
-        "posted": 2,
         "prefilter_passed": 9
       },
       {
@@ -111,7 +105,6 @@
         "fetched": 10,
         "included": 1,
         "name": "npr",
-        "posted": 1,
         "prefilter_passed": 1
       },
       {
@@ -124,14 +117,13 @@
         "fetched": 50,
         "included": 5,
         "name": "thehindu",
-        "posted": 1,
-        "prefilter_passed": 6
+        "prefilter_passed": 5
       }
     ],
     "stages": [
       {
         "degraded": false,
-        "duration_s": 9.21,
+        "duration_s": 10.06,
         "error": null,
         "name": "fetch",
         "status": "completed"
@@ -145,139 +137,96 @@
       },
       {
         "degraded": false,
-        "duration_s": 1.42,
+        "duration_s": 1.02,
         "error": null,
         "name": "dedup",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 148.53,
+        "duration_s": 1.23,
         "error": null,
         "name": "filter",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 66.0,
+        "duration_s": 0.28,
         "error": null,
         "name": "categorize",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 99.97,
+        "duration_s": 11.61,
         "error": null,
         "name": "track_developments",
         "status": "completed"
       },
       {
         "degraded": false,
-        "duration_s": 30.33,
-        "error": null,
+        "duration_s": 0.35,
+        "error": "Stage summarize: all 2 models in failover chain failed: [{\"model\": \"deepseek-v4.1-flash\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model deepseek-v4.1-flash rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}, {\"model\": \"subq-savant-1.4-free\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model subq-savant-1.4-free rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}]",
         "name": "summarize",
-        "status": "completed"
+        "status": "failed"
       },
       {
         "degraded": false,
-        "duration_s": 585.29,
+        "duration_s": 0.0,
         "error": null,
         "name": "editorial",
-        "status": "completed"
+        "status": "skipped"
       },
       {
         "degraded": false,
-        "duration_s": 0.72,
+        "duration_s": 0.0,
         "error": null,
         "name": "verify",
-        "status": "completed"
+        "status": "skipped"
       },
       {
         "degraded": false,
         "duration_s": 0.0,
         "error": null,
         "name": "render_check",
-        "status": "passed"
+        "status": "skipped"
       },
       {
         "degraded": false,
-        "duration_s": 1.41,
+        "duration_s": 0.0,
         "error": null,
         "name": "publish",
-        "status": "published"
+        "status": "failed"
       },
       {
         "degraded": false,
-        "duration_s": 110.96,
+        "duration_s": 0.01,
         "error": null,
         "name": "translate_fa",
-        "status": "published"
+        "status": "failed"
       },
       {
         "degraded": false,
-        "duration_s": 3.15,
+        "duration_s": 1.49,
         "error": null,
         "name": "mailer",
-        "status": "partial"
+        "status": "sent"
       }
     ],
-    "started_at": "2026-12-06T01:43:04.122308-07:00",
-    "status": "success",
+    "started_at": "2026-12-07T02:43:03.434570-07:00",
+    "status": "failed",
     "subscribers": 9,
     "subscribers_en": 8,
     "subscribers_fa": 1,
-    "target_date": "2026-12-06",
+    "target_date": "2026-12-07",
     "tokens": {
-      "by_stage": {
-        "categorize": {
-          "calls": 1,
-          "cost_usd": 0.0036731999999999997,
-          "input": 2648,
-          "output": 2399,
-          "thinking": 1303
-        },
-        "editorial": {
-          "calls": 1,
-          "cost_usd": 0.05973629999999999,
-          "input": 150381,
-          "output": 12185,
-          "thinking": 11305
-        },
-        "filter": {
-          "calls": 5,
-          "cost_usd": 0.016328099999999998,
-          "input": 14255,
-          "output": 10043,
-          "thinking": 7156
-        },
-        "summarize": {
-          "calls": 1,
-          "cost_usd": 0.0038345999999999996,
-          "input": 1978,
-          "output": 2701,
-          "thinking": 1853
-        },
-        "track_developments": {
-          "calls": 22,
-          "cost_usd": 0.021537000000000004,
-          "input": 40470,
-          "output": 7830,
-          "thinking": 6480
-        },
-        "translate_fa": {
-          "calls": 1,
-          "cost_usd": 0.0040881,
-          "input": 1627,
-          "output": 3000,
-          "thinking": 1708
-        }
-      },
+      "by_stage": {},
       "total": {
-        "calls": 31,
-        "cost_usd": 0.10919729999999998,
-        "input": 211359,
-        "output": 38158,
-        "thinking": 29805
+        "calls": 0,
+        "cost_usd": 0.0,
+        "input": 0,
+        "output": 0,
+        "thinking": 0
       }
     },
     "recorded": true
@@ -13548,23 +13497,74 @@
       },
       "tokens_total": 279322,
       "empty": false
+    },
+    {
+      "date": "2026-12-07",
+      "run_id": "2026-12-07-024303",
+      "status": "failed",
+      "failed_stages": [
+        "publish",
+        "summarize",
+        "translate_fa"
+      ],
+      "degraded_stages": [],
+      "cost_usd": null,
+      "en": false,
+      "fa": false,
+      "posted_en": 0,
+      "posted_fa": 0,
+      "posted": 0,
+      "links_en": 0,
+      "links_fa": 0,
+      "links": 0,
+      "processed": 290,
+      "included": 38,
+      "new_stories": 38,
+      "continuations": 0,
+      "developments": 0,
+      "biases": 0,
+      "emails": {
+        "en": {
+          "broadcast_id": null,
+          "recipients": null,
+          "sent": false
+        },
+        "fa": {
+          "broadcast_id": null,
+          "recipients": null,
+          "sent": false
+        }
+      },
+      "emails_total": 0,
+      "deliveries": null,
+      "subscribers_en": 8,
+      "subscribers_fa": 1,
+      "subscribers": 9,
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "thinking": 0,
+        "calls": 0
+      },
+      "tokens_total": 0,
+      "empty": false
     }
   ],
   "totals": {
-    "generated_at": "2026-12-06T09:01:04Z",
+    "generated_at": "2026-12-07T09:43:54Z",
     "first_date": "2026-02-26",
-    "last_date": "2026-12-06",
-    "days_recorded": 282,
-    "days_running": 284,
+    "last_date": "2026-12-07",
+    "days_recorded": 283,
+    "days_running": 285,
     "briefs_en": 275,
     "briefs_fa": 223,
     "posted": 1631,
     "posted_en": 1631,
     "posted_fa": 1041,
     "links": 2452,
-    "processed": 17050,
-    "included": 1070,
-    "new_stories": 231,
+    "processed": 17340,
+    "included": 1108,
+    "new_stories": 269,
     "continuations": 768,
     "developments": 71,
     "biases": 1036,
@@ -13575,13 +13575,13 @@
     "subscribers_peak": 9,
     "subscribers_en_current": 8,
     "subscribers_fa_current": 1,
-    "days_failed": 1,
+    "days_failed": 2,
     "days_degraded": 5,
     "days_succeeded": 53,
     "days_failed_ever": 26,
     "days_repaired": 17,
     "days_empty": 1,
-    "days_with_tokens": 60,
+    "days_with_tokens": 61,
     "days_with_cost": 53,
     "first_token_date": "2026-10-06",
     "cost_actual": 4.8817,
@@ -13595,83 +13595,83 @@
     "emails_total": 228,
     "tokens_total": 20291856,
     "subscribers_total_ever": 7,
-    "cost_projected": 29.0139,
+    "cost_projected": 29.106,
     "rates": {
       "posted": {
         "per_day": 5.8,
-        "per_week": 40.5,
-        "per_month": 176.1,
-        "days": 282,
+        "per_week": 40.3,
+        "per_month": 175.4,
+        "days": 283,
         "estimated_total": 1643
       },
       "posted_en": {
         "per_day": 5.8,
-        "per_week": 40.5,
-        "per_month": 176.1,
-        "days": 282,
+        "per_week": 40.3,
+        "per_month": 175.4,
+        "days": 283,
         "estimated_total": 1643
       },
       "posted_fa": {
         "per_day": 3.7,
-        "per_week": 25.8,
-        "per_month": 112.4,
-        "days": 282,
+        "per_week": 25.7,
+        "per_month": 112.0,
+        "days": 283,
         "estimated_total": 1048
       },
       "processed": {
         "per_day": 289.0,
-        "per_week": 2022.9,
-        "per_month": 8796.6,
-        "days": 59,
-        "estimated_total": 82071
+        "per_week": 2023.0,
+        "per_month": 8797.2,
+        "days": 60,
+        "estimated_total": 82365
       },
       "included": {
-        "per_day": 18.1,
-        "per_week": 126.9,
-        "per_month": 552.0,
-        "days": 59,
-        "estimated_total": 5151
+        "per_day": 18.5,
+        "per_week": 129.3,
+        "per_month": 562.1,
+        "days": 60,
+        "estimated_total": 5263
       },
       "new_stories": {
-        "per_day": 3.9,
-        "per_week": 27.4,
-        "per_month": 119.2,
-        "days": 59,
-        "estimated_total": 1112
+        "per_day": 4.5,
+        "per_week": 31.4,
+        "per_month": 136.5,
+        "days": 60,
+        "estimated_total": 1278
       },
       "continuations": {
-        "per_day": 13.0,
-        "per_week": 91.1,
-        "per_month": 396.2,
-        "days": 59,
-        "estimated_total": 3697
+        "per_day": 12.8,
+        "per_week": 89.6,
+        "per_month": 389.6,
+        "days": 60,
+        "estimated_total": 3648
       },
       "developments": {
         "per_day": 1.2,
-        "per_week": 8.4,
-        "per_month": 36.6,
-        "days": 59,
-        "estimated_total": 342
+        "per_week": 8.3,
+        "per_month": 36.0,
+        "days": 60,
+        "estimated_total": 337
       },
       "biases": {
         "per_day": 3.7,
-        "per_week": 25.7,
-        "per_month": 111.8,
-        "days": 282,
+        "per_week": 25.6,
+        "per_month": 111.4,
+        "days": 283,
         "estimated_total": 1043
       },
       "links": {
         "per_day": 8.7,
-        "per_week": 60.9,
-        "per_month": 264.7,
-        "days": 282,
+        "per_week": 60.7,
+        "per_month": 263.7,
+        "days": 283,
         "estimated_total": 2469
       },
       "emails": {
         "per_day": 0.8,
-        "per_week": 5.7,
-        "per_month": 24.6,
-        "days": 282,
+        "per_week": 5.6,
+        "per_month": 24.5,
+        "days": 283,
         "estimated_total": 230
       },
       "deliveries": {
@@ -13679,42 +13679,42 @@
         "per_week": 56.0,
         "per_month": 243.5,
         "days": 56,
-        "estimated_total": 2272
+        "estimated_total": 2280
       },
       "tokens_input": {
-        "per_day": 281181.8,
-        "per_week": 1968272.9,
-        "per_month": 8559175.5,
-        "days": 60,
-        "estimated_total": 79855645
+        "per_day": 276572.3,
+        "per_week": 1936006.2,
+        "per_month": 8418861.2,
+        "days": 61,
+        "estimated_total": 78823109
       },
       "tokens_output": {
-        "per_day": 32168.2,
-        "per_week": 225177.2,
-        "per_month": 979199.0,
-        "days": 60,
-        "estimated_total": 9135759
+        "per_day": 31640.8,
+        "per_week": 221485.7,
+        "per_month": 963146.6,
+        "days": 61,
+        "estimated_total": 9017634
       },
       "tokens_thinking": {
-        "per_day": 24847.6,
-        "per_week": 173933.1,
-        "per_month": 756360.4,
-        "days": 60,
-        "estimated_total": 7056714
+        "per_day": 24440.2,
+        "per_week": 171081.7,
+        "per_month": 743961.1,
+        "days": 61,
+        "estimated_total": 6965470
       },
       "tokens_total": {
-        "per_day": 338197.6,
-        "per_week": 2367383.2,
-        "per_month": 10294734.9,
-        "days": 60,
-        "estimated_total": 96048118
+        "per_day": 332653.4,
+        "per_week": 2328573.6,
+        "per_month": 10125968.8,
+        "days": 61,
+        "estimated_total": 94806212
       },
       "cost_usd": {
         "per_day": 0.0921,
         "per_week": 0.6448,
         "per_month": 2.8038,
         "days": 53,
-        "estimated_total": 26.1585
+        "estimated_total": 26.2507
       }
     },
     "entries_per_brief_en": 5.9,
