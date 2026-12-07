@@ -4102,6 +4102,28 @@
         "example_url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
         "unbiased_text": "آتش‌سوزی تونل در چین ۲۶ کشته برجای گذاشت؛ راننده کامیون بازداشت شد",
         "pattern_en": "Arrest culpability implication in headline"
+      },
+      {
+        "pattern": "فعل تحقیرآمیز برای نمایش نظامی رقیب",
+        "detail": "تیتر از فعل باردار «flaunts» برای توصیف نمایش هوایی چین استفاده می‌کند و یک نمایشگاه دفاعی معمول را به‌صورت خودنمایی تحریک‌آمیز جلوه می‌دهد.",
+        "debias": "برای نمایش‌های نظامی رقیب از فعل‌های خنثی مانند «به نمایش می‌گذارد» یا «نشان می‌دهد» استفاده کنید.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "چین در بزرگ‌ترین نمایش هوایی خود تجهیزات نظامی را به رخ می‌کشد",
+        "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+        "unbiased_text": "چین تجهیزات نظامی را در بزرگ‌ترین نمایش هوایی خود به نمایش می‌گذارد",
+        "pattern_en": "Pejorative Verb for Adversary Military Display"
+      },
+      {
+        "pattern": "برجسته‌سازی منبع اختصاصیِ خودارجاع",
+        "detail": "این گزارش برچسب «اختصاصی» خودِ رسانه را به‌عنوان چارچوب خبر برجسته می‌کند، نه محتوای ادعای وزیر را.",
+        "debias": "زبان خودتبلیغیِ منبع را حذف کنید و ادعا و منبع آن را مستقیم بیان کنید.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "وزیر امور خارجه رواندا در مصاحبه‌ای اختصاصی با Al Jazeera می‌گوید آمریکا طرف جمهوری دموکراتیک کنگو را گرفته است",
+        "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
+        "unbiased_text": "وزیر امور خارجه رواندا گفت آمریکا طرف جمهوری دموکراتیک کنگو را گرفته است",
+        "pattern_en": "Self-Referential Exclusive Sourcing Elevation"
       }
     ]
   },
@@ -11042,6 +11064,17 @@
         "example_url": "https://www.euronews.com/2026/12/04/are-russian-athletes-creeping-back-into-international-sports-competitions",
         "unbiased_text": "انتظار می‌رود ورزشکاران روسی به برخی رقابت‌های بین‌المللی بازگردند، زیرا نهادهای ورزشی محدودیت‌ها را لغو می‌کنند.",
         "pattern_en": "Sport sanctions erosion alarm framing"
+      },
+      {
+        "pattern": "مشوق دیپلماتیک در قالب طعمه‌ای فریبکارانه",
+        "detail": "فعل «dangles» و عبارت «draw ... into» یک امتیاز دیپلماتیک را نه به‌عنوان یک موضع مذاکره‌ای، بلکه به‌صورت طعمه‌ای دستکاری‌گرانه تصویر می‌کنند.",
+        "debias": "امتیاز و هدف اعلام‌شده آن را به‌صورت بی‌طرف و بدون استعاره‌های شکارگرانه توصیف کنید.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "اتحادیه اروپا معماری امنیتی را به‌عنوان طعمه پیش می‌کشد تا روسیه را به مذاکرات صلح بکشاند",
+        "example_url": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
+        "unbiased_text": "اتحادیه اروپا پیشنهاد می‌کند درباره معماری امنیتی گفت‌وگو کند، به این امید که روسیه «به‌طور معنادار» در مذاکرات صلح مشارکت کند، در حالی که مذاکرات همچنان متوقف است",
+        "pattern_en": "Diplomatic Incentive Framed as Manipulative Bait"
       }
     ]
   },
@@ -11147,6 +11180,28 @@
         "example_url": "https://www.bbc.co.uk/news/articles/cx30ee8018lvo",
         "unbiased_text": "نتایج انتخابات میان‌دوره‌ای آمریکا پرسش‌هایی درباره آینده روابط آمریکا و اسرائیل ایجاد می‌کند",
         "pattern_en": "Ally anxiety impact anchoring"
+      },
+      {
+        "pattern": "پذیرش حسن تعبیر رسمی در تیتر",
+        "detail": "تیتر خبر، اصطلاح تلطیف‌شدهٔ ارتش یعنی «آتش دوستانه» را می‌پذیرد؛ اصطلاحی که این واقعیت را پنهان می‌کند که نیروهای آمریکایی به اشتباه به هواپیمای خودی حمله کرده و آن را سرنگون کرده‌اند.",
+        "debias": "هنگام خلاصه‌سازی، حسن تعبیرهای نهادی را با توصیف سادهٔ اقدام واقعی جایگزین کنید.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "جنگنده‌ای که نزدیک هرمز سرنگون شد «آتش دوستانه» بود، ارتش آمریکا می‌گوید",
+        "example_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+        "unbiased_text": "ارتش آمریکا می‌گوید یکی از هواپیماهای خودش به اشتباه یک اف-۱۶ را نزدیک هرمز هدف قرار داده و سرنگون کرده و خلبان ناچار به اجکت شده است.",
+        "pattern_en": "Official Euphemism Adoption in Headline"
+      },
+      {
+        "pattern": "چارچوب‌بندی علت مخاطره طبیعی",
+        "detail": "این تیتر مرگ و آوارگی را تنها به باران شدید نسبت می‌دهد و از این نکته غافل می‌ماند که سرپناه‌ها و زیرساخت‌های غزه پیش‌تر بر اثر درگیری آسیب دیده بودند؛ موضوعی که رسانه‌های دیگر آن را مستند کرده‌اند.",
+        "debias": "هنگام خلاصه‌کردن، به شرایط ساختاری‌ای توجه کنید که جمعیت را در برابر این رخداد جوی آسیب‌پذیر کرده بود.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "پسری غرق می‌شود و هزاران نفر در غزه آواره می‌شوند؛ باران شدید سیلاب‌های بیشتری به راه می‌اندازد",
+        "example_url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+        "unbiased_text": "پسری غرق می‌شود و هزاران نفر در غزه آواره می‌شوند؛ باران شدید مناطقی را سیلابی می‌کند که سرپناه‌ها و زیرساخت‌های آن پیش‌تر بر اثر درگیری آسیب دیده بودند.",
+        "pattern_en": "Natural Hazard Causation Framing"
       }
     ]
   },
@@ -11544,6 +11599,17 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/head-canadian-human-rights-museum-resigns-after-pressure-pro-israel",
         "unbiased_text": "ایشا خان پس از جنجال بر سر نمایشگاه نکبت که او تأیید کرده بود، استعفا می‌دهد.",
         "pattern_en": "Pro-Israel pressure group causation framing"
+      },
+      {
+        "pattern": "برچسب ایدئولوژیک به‌عنوان پیشوند در تیتر",
+        "detail": "گزارش، توصیف تحریریه‌ای «راست افراطی» را به‌عنوان پیشوندی ثابت پیش از عنوان وزیر قرار می‌دهد و این چهره را به‌جای سمت یا اقدامش، از دریچه یک برچسب ایدئولوژیک معرفی می‌کند.",
+        "debias": "با عنوان رسمی آغاز کنید و هرگونه توصیف ایدئولوژیک را به منبعش نسبت دهید، نه اینکه آن را بخشی از عنوان هویتی سازید.",
+        "date_added": "2026-12-07",
+        "status": "suggested",
+        "example_text": "وزیر امنیت ملی راست افراطی اسرائیل، ایتمار بن گویر، پیش‌بینی کرد که دولت اضطراری گادی آیزنکوت به‌سرعت سقوط خواهد کرد و از حامیانش خواست «دل‌سرد» نشوند.",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/far-right-ben-gvir-says-eisenkots-government-wont-last-long",
+        "unbiased_text": "وزیر امنیت ملی اسرائیل، ایتمار بن گویر، پیش‌بینی کرد که دولت اضطراری گادی آیزنکوت به‌سرعت سقوط خواهد کرد و از حامیانش خواست «دل‌سرد» نشوند.",
+        "pattern_en": "Ideological Label Prefixing in Headline"
       }
     ]
   },
