@@ -1,9 +1,20 @@
 - Project Status
-    - Last Updated: 2026-10-06
+    - Last Updated: 2026-12-07
     - Development Mode: Claude Code
     - Stage: MVP
     - Next Milestone: Confirm a green CI run with the free-model-first chain and the failure notifier
 
+
+- Bias review, class rules in prompts, Bias page review status (2026-12-07)
+    - Reviewed all 1,377 bias observations: 722 off-topic declined (658 entries), 650 on-topic sorted into 10 classes in 3 groups (docs/_data/bias_classes.json). Nothing deleted, prior status kept in status_before_review
+    - Fixed: summarize put {debias_notes} in the system prompt, which is never filled, so the model got the literal placeholder. Notes and the 10 neutral-writing rules now go in the user message (summarize v5)
+    - Fixed: bias detection ran on excluded items too (94 of 104 in a sampled run). It now sees only included items, requires a known class and a cross-source comparison, caps at 3 per run, and never revives declined patterns (detect_biases v4)
+    - Editorial v3 checks the draft against the same rules. config.yaml debias notes for Al Jazeera, Reuters, France 24, Euronews name their most observed classes
+    - Bias page (EN and FA) rebuilt from one include: review status table (approved, pending, declined), classes with rules and counts, prompt update log, per-source approved/pending/declined sections
+    - Farsi mirror copies review fields (status, classes, observations) from the English file on every run
+    - Fixed test leak: mailer tests appended to the real data/empty_streak.json. sample_config now redirects all state files (empty streak, stop flag, broadcast ledger, metrics, run status) into tmp_path, and an autouse guard fails any test that changes the repo working tree
+    - Renamed the site from "USrael War on Iran" to "US-Israel-Iran War: Daily Brief" (Farsi: جنگ آمریکا، اسرائیل و ایران) across site title, About pages, mailer sender name and subjects, and prompt scope wording (filter v3, summarize v6, detect_biases v5, repair_editorial v2). Email addresses and the subscribe worker URL keep their old names
+    - Tests: 236 passing
 - Averages by recorded days, EN-only story counts, backfill markers (2026-10-06)
     - Averages now divide by the number of days with data for each metric (new Days column) and add an "Est. all-time" extrapolation across the full period; footnote notes partial metrics are estimates
     - Story and link totals count the English brief only, since the Farsi edition is a translation; FA counts remain as separate breakdown charts

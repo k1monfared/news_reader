@@ -46,7 +46,7 @@ ERROR_MARKERS = (
 CONTEXT_AFTER_MATCH = 6
 MAX_EXCERPT_LINES = 40
 DEFAULT_OWNER_EMAIL = "k1monfared@gmail.com"
-DEFAULT_FROM_ADDR = "USrael War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
+DEFAULT_FROM_ADDR = "US-Israel-Iran War Daily Brief <usreal_war_daily_brief@k1monfared.com>"
 
 
 def latest_run_meta(data_dir: str) -> dict | None:

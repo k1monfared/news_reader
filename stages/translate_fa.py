@@ -36,6 +36,14 @@ BIASES_PATH = Path("docs/_data/source_biases.json")
 BIASES_FA_PATH = Path("docs/_data/source_biases_fa.json")
 FA_POSTS_DIR = Path("docs/_fa_posts")
 FA_BACKFILLED_SUFFIX = " (با تأخیر)"
+# Language-neutral review fields copied verbatim from the English entry and
+# kept in sync on every run (status changes when a reviewer approves or
+# declines an entry).
+REVIEW_FIELDS = (
+    "status", "status_before_review", "decline_reason", "relevance",
+    "classes", "observations", "reviewed", "compared_with",
+)
+
 BIAS_BATCH_SIZE = 1  # One entry per call — individual bias `detail` fields
                      # can be very long, and Farsi output uses more tokens
                      # than English, so batching risks mid-reply truncation.
@@ -283,7 +291,7 @@ def _translate_bias_batch(
     # across languages on future runs.
     for src, dst in zip(entries, translated):
         dst["pattern_en"] = src.get("pattern", "")
-        for key in ("date_added", "status", "example_url"):
+        for key in ("date_added", "example_url") + REVIEW_FIELDS:
             if key in src:
                 dst[key] = src[key]
     return translated
@@ -338,6 +346,14 @@ def _translate_new_biases(
         # script can be re-run later to catch them up.
         display_name = fa_source.get("display_name") or en_source.get("display_name", source_key)
         notes = fa_source.get("notes", en_source.get("notes", ""))
+
+        en_by_key = {_bias_key(b): b for b in en_source.get("biases", [])}
+        for fa_entry in fa_source.get("biases", []):
+            en_entry = en_by_key.get(_bias_key(fa_entry))
+            if en_entry:
+                for key in REVIEW_FIELDS:
+                    if key in en_entry:
+                        fa_entry[key] = en_entry[key]
 
         existing_keys = { _bias_key(b) for b in fa_source.get("biases", []) }
         to_translate = [

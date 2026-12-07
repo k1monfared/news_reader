@@ -1,0 +1,120 @@
+{%- comment -%}
+Bias page body, shared by /bias/ and /fa/bias/.
+Params: lang ("en" or "fa"). Data: source_biases(_fa).json, bias_classes.json.
+{%- endcomment -%}
+{%- assign lang = include.lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == 'fa' -%}{%- assign sources = site.data.source_biases_fa -%}{%- else -%}{%- assign sources = site.data.source_biases -%}{%- endif -%}
+{%- assign bc = site.data.bias_classes -%}
+{%- capture thead -%}
+<thead><tr><th>{{ t.bias_col_pattern }}</th><th>{{ t.bias_col_counteract }}</th><th>{{ t.bias_col_added }}</th><th>{{ t.bias_col_status }}</th></tr></thead>
+{%- endcapture -%}
+<div class="page-content bias-page" markdown="0">
+
+<h1>{{ t.bias_title }}</h1>
+
+<p>{{ t.bias_intro }}</p>
+
+<h2>{{ t.bias_how_heading }}</h2>
+<ul>
+<li>{{ t.bias_how_1 }}</li>
+<li>{{ t.bias_how_2 }}</li>
+<li>{{ t.bias_how_3 }}</li>
+<li>{{ t.bias_how_4 }}</li>
+</ul>
+
+<h2 id="review-status">{{ t.bias_status_heading }}</h2>
+<p>{{ t.bias_status_intro }}</p>
+<table class="bias-summary-table">
+<thead><tr><th>{{ t.bias_col_source }}</th><th>{{ t.bias_approved }}</th><th>{{ t.bias_pending }}</th><th>{{ t.bias_declined }}</th><th>{{ t.bias_total }}</th></tr></thead>
+<tbody>
+{%- assign sum_c = 0 -%}{%- assign sum_s = 0 -%}{%- assign sum_d = 0 -%}{%- assign sum_all = 0 -%}
+{%- for source in sources -%}
+{%- assign info = source[1] -%}
+{%- assign n_c = info.biases | where: "status", "confirmed" | size -%}
+{%- assign n_s = info.biases | where: "status", "suggested" | size -%}
+{%- assign n_d = info.biases | where: "status", "declined" | size -%}
+{%- assign n_all = info.biases | size -%}
+{%- assign sum_c = sum_c | plus: n_c -%}{%- assign sum_s = sum_s | plus: n_s -%}{%- assign sum_d = sum_d | plus: n_d -%}{%- assign sum_all = sum_all | plus: n_all -%}
+<tr><td><a href="#src-{{ source[0] }}">{{ info.display_name }}</a></td><td>{{ n_c }}</td><td>{{ n_s }}</td><td>{{ n_d }}</td><td>{{ n_all }}</td></tr>
+{%- endfor -%}
+<tr class="bias-summary-total"><td>{{ t.bias_total }}</td><td>{{ sum_c }}</td><td>{{ sum_s }}</td><td>{{ sum_d }}</td><td>{{ sum_all }}</td></tr>
+</tbody>
+</table>
+
+<h2 id="classes">{{ t.bias_classes_heading }}</h2>
+<p>{{ t.bias_classes_intro }}</p>
+<table class="bias-class-table">
+<thead><tr><th>{{ t.bias_col_class }}</th><th>{{ t.bias_col_rule }}</th><th>{{ t.bias_col_obs }}</th></tr></thead>
+<tbody>
+{%- for group in bc.groups -%}
+<tr class="bias-group-row"><td colspan="3">{% if lang == 'fa' %}{{ bc.groups_fa[group[0]] }}{% else %}{{ group[1] }}{% endif %}</td></tr>
+{%- for entry in bc.classes -%}
+{%- assign code = entry[0] -%}
+{%- assign c = entry[1] -%}
+{%- if c.group == group[0] -%}
+{%- assign n_obs = 0 -%}
+{%- for source in sources -%}
+{%- for b in source[1].biases -%}
+{%- assign m = b.observations | where: "class", code | size -%}
+{%- assign n_obs = n_obs | plus: m -%}
+{%- endfor -%}
+{%- endfor -%}
+<tr>
+<td><strong>{% if lang == 'fa' %}{{ c.label_fa }}{% else %}{{ c.label }}{% endif %}</strong><div class="bias-detail">{% if lang == 'fa' %}{{ c.description_fa }}{% else %}{{ c.description }}{% endif %}</div></td>
+<td>{% if lang == 'fa' %}{{ c.rule_fa }}{% else %}{{ c.rule }}{% endif %}</td>
+<td class="bias-num">{{ n_obs }}</td>
+</tr>
+{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
+</tbody>
+</table>
+
+<h2 id="prompt-updates">{{ t.bias_updates_heading }}</h2>
+<table class="bias-updates-table">
+<thead><tr><th>{{ t.bias_col_date }}</th><th>{{ t.bias_col_target }}</th><th>{{ t.bias_col_change }}</th></tr></thead>
+<tbody>
+{%- for u in bc.prompt_updates -%}
+<tr><td class="bias-date">{{ u.date }}</td><td><strong>{{ u.target }}</strong></td><td>{% if lang == 'fa' %}{{ u.change_fa }}{% else %}{{ u.change }}{% endif %}</td></tr>
+{%- endfor -%}
+</tbody>
+</table>
+
+<h2 id="sources">{{ t.bias_sources_heading }}</h2>
+{%- for source in sources -%}
+{%- assign key = source[0] -%}
+{%- assign info = source[1] -%}
+{%- assign approved = info.biases | where: "status", "confirmed" -%}
+{%- assign pending = info.biases | where: "status", "suggested" -%}
+{%- assign declined = info.biases | where: "status", "declined" -%}
+<details class="bias-source-section" id="src-{{ key }}">
+<summary><h3 class="bias-source-heading">{{ info.display_name }} <span class="bias-count">({{ t.bias_approved }} {{ approved | size }}, {{ t.bias_pending }} {{ pending | size }}, {{ t.bias_declined }} {{ declined | size }})</span></h3></summary>
+{% if info.notes %}<p class="bias-source-notes"><em>{{ info.notes }}</em></p>{% endif %}
+
+<h4 class="bias-subheading">{{ t.bias_approved }} ({{ approved | size }})</h4>
+{%- if approved.size > 0 %}
+<table class="bias-table">{{ thead }}<tbody>
+{%- for bias in approved -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes %}{%- endfor -%}
+</tbody></table>
+{%- else %}<p class="bias-detail">{{ t.bias_none }}</p>{%- endif %}
+
+<h4 class="bias-subheading">{{ t.bias_pending }} ({{ pending | size }})</h4>
+{%- if pending.size > 0 %}
+<table class="bias-table">{{ thead }}<tbody>
+{%- for bias in pending -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes %}{%- endfor -%}
+</tbody></table>
+{%- else %}<p class="bias-detail">{{ t.bias_none }}</p>{%- endif %}
+
+{%- if declined.size > 0 %}
+<details class="bias-declined-section">
+<summary><h4 class="bias-subheading">{{ t.bias_declined }} ({{ declined | size }})</h4></summary>
+<table class="bias-table">{{ thead }}<tbody>
+{%- for bias in declined -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes %}{%- endfor -%}
+</tbody></table>
+</details>
+{%- endif %}
+</details>
+{%- endfor %}
+
+</div>

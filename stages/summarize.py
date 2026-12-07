@@ -11,6 +11,7 @@ from models import PipelineConfig, TrackedItem, CategorizedItem
 from llm_client import AuditedLLMClient
 from audit_logger import AuditedHTTPClient
 from prompt_loader import load_prompt
+from bias_rules import build_bias_rules
 
 logger = logging.getLogger(__name__)
 
@@ -115,6 +116,7 @@ def run_summarize(
 
     system, user_msg, version = template.render(
         debias_notes=debias_notes,
+        bias_rules=build_bias_rules(),
         items=items_text,
         min_bullets=str(min_bullets),
         max_bullets=str(max_bullets),

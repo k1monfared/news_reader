@@ -1,7 +1,7 @@
 # Claude Instructions
 
 ## Project Overview
-Daily automated news digest pipeline covering the US-Israel war on Iran. Fetches from 4 sources (Al Jazeera, Reuters, France 24, Euronews), deduplicates, filters by importance, categorizes into topic buckets, produces an expandable-format blog post, reviews editorially, detects source biases, verifies links, and publishes to GitHub Pages.
+Daily automated news digest pipeline covering the US-Israel-Iran war. Fetches from 4 sources (Al Jazeera, Reuters, France 24, Euronews), deduplicates, filters by importance, categorizes into topic buckets, produces an expandable-format blog post, reviews editorially, detects source biases, verifies links, and publishes to GitHub Pages.
 
 ## Project Stage Definitions
 
@@ -84,6 +84,7 @@ All project commands are defined in `.claude/commands.env`
 - Run tests: `pytest tests/`
 - Tests use mocked LLM and HTTP clients (no network needed)
 - Golden dataset in `tests/golden/items.json`
+- Tests must not write to the repo: `sample_config` points every state file at `tmp_path`, and an autouse guard in `tests/conftest.py` fails any test that changes the working tree
 
 ## Architecture Notes
 - Pipeline stages in `stages/*.py`, each reads previous stage's JSON output
@@ -91,7 +92,9 @@ All project commands are defined in `.claude/commands.env`
 - Audit trail: `audit/llm_calls.jsonl` (includes `model` and `failed_over_from`), `audit/llm_inputs/`, `audit/llm_outputs/`, `audit/api_calls.jsonl`
 - Prompt templates in `prompts/*.yaml` with version tracking
 - Source fetchers in `stages/fetchers/` behind `BaseFetcher` interface
-- Bias tracking: `docs/_data/source_biases.json` (detected in editorial stage, displayed on About page)
+- Bias tracking: `docs/_data/source_biases.json` (detected in editorial stage, displayed on the Bias page `/bias/` via `docs/_includes/bias_page.html`). Entry `status` is `confirmed` (approved), `suggested` (pending) or `declined`; declined entries keep `status_before_review` and `decline_reason` and are never deleted or re-added. Each entry carries `relevance`, `classes` and per-observation `observations` labels.
+- Bias classes: `docs/_data/bias_classes.json` defines the ten classes, their neutral-writing `rule`s (with Farsi text) and the `prompt_updates` log shown on the Bias page. `bias_rules.py` turns them into the `{bias_rules}` block for the summarize and editorial prompts and the class menu for `detect_biases`. Bias detection only sees items the filter included, must assign a known class, and skips patterns matching declined entries.
+- Prompt templates: only `user_template` is filled by `PromptTemplate.render`. Never put `{placeholders}` in a `system` prompt (tests/test_bias_handling.py guards this).
 - LLM models and failover: `models.default` (English stages), `models.translate_fa` override, `models.fallbacks` chain tried in order on 429/5xx/empty-content; permanent provider errors (400) skip to the next model immediately. Configured via `config.yaml`.
 - Decoupled deploys by language: `publish` commits/pushes the English post on its own; `translate_fa` independently translates and commits/pushes only Farsi artifacts (`docs/_fa_posts/`, `docs/_data/source_biases_fa.json`). A translation failure never blocks the English brief.
 - Critical stages (fail the CI run with a non-zero exit): fetch (all sources down), filter, summarize, render_check, publish (English), translate_fa (Farsi). Editorial degrades to the unedited draft and records a `degraded` flag in run_meta instead of failing silently.
@@ -99,8 +102,8 @@ All project commands are defined in `.claude/commands.env`
 - Backfilled posts: `run_meta.json` records `backfill: true` for backfill runs. Publish adds `backfilled: true` frontmatter plus a "(backfilled)" title suffix; translate_fa adds the Farsi "(با تأخیر)" suffix. The post layout, index pages, and prev/next nav append the marker to displayed dates.
 
 ## Naming Convention
-- The conflict is called the "USrael war on Iran", not "Iran conflict"
-- Site title: "USrael War on Iran: Daily Brief"
+- The conflict is called the "US-Israel-Iran war". It names all three parties without assigning direction: not "war on Iran" (directional), not "Iran war" or "Iran conflict" (leaves out the US and Israel)
+- Site title: "US-Israel-Iran War: Daily Brief"
 - Post titles: "Daily Brief: {Month Day, Year}" (no redundant conflict name)
 
 ## Deploying to GitHub Pages

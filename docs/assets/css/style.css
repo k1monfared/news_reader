@@ -1191,3 +1191,113 @@ main {
   background: var(--accent, #3b82f6);
   color: #fff;
 }
+
+/* ===================================
+   Bias page: review status, classes, prompt updates
+   =================================== */
+.bias-summary-table,
+.bias-class-table,
+.bias-updates-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.bias-summary-table th,
+.bias-summary-table td,
+.bias-class-table th,
+.bias-class-table td,
+.bias-updates-table th,
+.bias-updates-table td {
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  vertical-align: top;
+  text-align: start;
+}
+
+.bias-summary-table th,
+.bias-class-table th,
+.bias-updates-table th {
+  background: var(--code-bg);
+  font-weight: 600;
+}
+
+.bias-summary-table td:not(:first-child),
+.bias-num {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.bias-summary-total td {
+  font-weight: 600;
+}
+
+.bias-group-row td {
+  background: var(--code-bg);
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.bias-class-tags {
+  margin-top: 0.25rem;
+}
+
+.bias-class-tag {
+  display: inline-block;
+  margin: 0 0.25rem 0.2rem 0;
+  padding: 0.05em 0.4em;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.bias-obs--off_topic,
+.bias-obs--not_an_observation,
+.bias-obs--unclear {
+  opacity: 0.6;
+}
+
+.bias-obs-flag {
+  font-size: 0.7rem;
+  font-style: italic;
+}
+
+.bias-status--declined {
+  background: rgba(128, 128, 128, 0.15);
+  color: var(--text-muted);
+}
+
+.bias-decline-reason {
+  margin-top: 0.2rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.bias-source-notes {
+  padding: 0.5rem 1rem 0;
+  margin: 0;
+}
+
+.bias-subheading {
+  display: inline;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.bias-source-section > .bias-subheading,
+.bias-source-section > .bias-detail {
+  display: block;
+  padding: 0.6rem 1rem 0.3rem;
+}
+
+.bias-declined-section > summary {
+  cursor: pointer;
+  padding: 0.6rem 1rem;
+}
+
+.bias-row--declined {
+  opacity: 0.75;
+}

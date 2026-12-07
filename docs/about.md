@@ -8,7 +8,7 @@ permalink: /about/
 
 # About
 
-This is an automated daily intelligence digest covering the US-Israel war on Iran. The pipeline fetches news from multiple sources with different perspectives, deduplicates events, filters for importance, categorizes by topic, and produces a concise brief.
+This is an automated daily intelligence digest covering the US-Israel-Iran war. The pipeline fetches news from multiple sources with different perspectives, deduplicates events, filters for importance, categorizes by topic, and produces a concise brief.
 
 **Sources:**
 - **Al Jazeera** (English, RSS)
