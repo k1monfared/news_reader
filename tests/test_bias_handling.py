@@ -156,3 +156,16 @@ class TestSourceNotes:
         notes = bias_rules.load_source_notes()
         text = _build_debias_notes(load_config())
         assert f"- aljazeera: {notes['aljazeera']}" in text
+
+
+def test_every_decline_reason_has_page_labels():
+    import yaml
+
+    i18n = yaml.safe_load(Path("docs/_data/i18n.yml").read_text())
+    for path in ("docs/_data/source_biases.json", "docs/_data/source_biases_fa.json"):
+        for src in json.loads(Path(path).read_text()).values():
+            for b in src["biases"]:
+                reason = b.get("decline_reason")
+                if reason:
+                    for lang in ("en", "fa"):
+                        assert i18n[lang].get(f"bias_reason_{reason}"), (lang, reason)

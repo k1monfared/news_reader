@@ -150,17 +150,23 @@
       "target": "Per-source debias notes moved to bias_classes.json",
       "change": "The per-source notes the summarizer receives now live in bias_classes.json under source_notes instead of config.yaml, so each approved pattern on this page can show the exact prompt text that addresses it.",
       "change_fa": "یادداشت‌های خنثی‌سازی ویژه هر منبع که خلاصه‌ساز دریافت می‌کند اکنون به جای config.yaml در بخش source_notes فایل bias_classes.json نگهداری می‌شوند، تا هر الگوی تأییدشده در این صفحه متن دقیق پرامپتی را که به آن می‌پردازد نشان دهد."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Bias review round 2, per-source notes, detect_biases v6",
+      "change": "Reviewed all 380 pending patterns against a stricter standard: the tilt must be in the outlet's own words or choices, shown by its example. 29 approved. 351 declined: 189 ordinary reporting, 112 wording that belongs to a quoted person, 27 unsupported by their example, 11 grab bags of unrelated observations, 6 duplicates, 6 off-topic. The per-source notes for Al Jazeera, France 24, Euronews, MEE and NPR now name the newly approved patterns. Bias detection now also treats quoted wording, question headlines, explainers and coverage that gives both sides' claims as not a bias.",
+      "change_fa": "همه ۳۸۰ الگوی در انتظار با معیاری سخت‌گیرانه‌تر بررسی شدند: جانب‌داری باید در واژه‌ها یا گزینش‌های خود رسانه باشد و نمونه آن را نشان دهد. ۲۹ مورد تأیید شد. ۳۵۱ مورد رد شد: ۱۸۹ گزارش معمول، ۱۱۲ تعبیری که از فرد دیگری نقل شده، ۲۷ مورد که نمونه‌شان ادعا را نشان نمی‌دهد، ۱۱ مجموعه مشاهده‌های نامرتبط، ۶ تکراری و ۶ نامرتبط با جنگ. یادداشت‌های ویژه الجزیره، فرانس ۲۴، یورونیوز، میدل ایست آی و ان‌پی‌آر اکنون الگوهای تازه تأییدشده را نام می‌برند. تشخیص جانب‌داری نیز اکنون تعبیرهای نقل‌قول‌شده، تیترهای پرسشی، گزارش‌های توضیحی و پوششی که ادعای هر دو طرف را می‌آورد جانب‌داری به شمار نمی‌آورد."
     }
   ],
   "source_notes": {
-    "aljazeera": "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, interpretation stated as fact, selective humanization of casualties, speculation. Attribute its analysis and verdicts to Al Jazeera and keep casualty detail equal across sides.",
+    "aljazeera": "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, interpretation stated as fact, selective humanization of casualties, speculation. Approved in round 2: motives stated as fact ('Israel is trying to fragment Lebanon'), unlabelled opinion pieces, and its 'war on Iran' wording. Attribute its analysis and verdicts to Al Jazeera, label opinion pieces as opinion, use 'US-Israel-Iran war' instead of 'war on Iran', and keep casualty detail equal across sides.",
     "reuters": "Most observed (2026-12-07 review): economic-impact amplification and a home-market lens (much of this feed arrives via Japanese market coverage). Keep economic items to their substance and drop angles that only matter to one national market.",
-    "france24": "Most observed (2026-12-07 review): dramatized language, interpretation stated as fact, asymmetric attribution, speculation, loaded labels. Strip metaphors and verdicts from its headlines and attribute any analysis to France 24 or the expert it quotes.",
-    "euronews": "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, a European lens, speculation, spillover threading. Include European angles only when they change the course of the war.",
+    "france24": "Most observed (2026-12-07 review): dramatized language, interpretation stated as fact, asymmetric attribution, speculation, loaded labels. Approved in round 2: headlines that state an analyst's verdict with no name attached, unattributed claims ('has been described as'), and loaded verbs ('mockingly pledged'). Strip metaphors and verdicts from its headlines, attribute any analysis to France 24 or the named expert, and drop a claim whose source it does not name.",
+    "euronews": "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, a European lens, speculation, spillover threading. Include European angles only when they change the course of the war. When it covers a report or finding, lead with the finding, not with a party's reaction to it.",
     "bbc": "May center UK/European diplomatic positions; compare against regional outlets",
     "jpost": "Note when Israeli government claims are reported without independent confirmation",
-    "mee": "Note when framing attributes motives to US/Israel beyond reported facts",
-    "npr": "May frame events through US domestic politics lens",
+    "mee": "Note when framing attributes motives to US/Israel beyond reported facts. Keep legal findings at the strength the body used ('reasonable grounds to believe', not 'confirmed'), and drop patron labels such as 'US-backed' unless the item is about that backing.",
+    "npr": "May frame events through US domestic politics lens. Replace loaded verbs for officials' speech ('rages') with neutral ones ('says', 'criticizes').",
     "dw": "May emphasize German/EU diplomatic positions over regional actors",
     "thehindu": "May frame Western actions through Global South critique without noting regional actor conduct"
   }

@@ -15,7 +15,8 @@
     - Fixed test leak: mailer tests appended to the real data/empty_streak.json. sample_config now redirects all state files (empty streak, stop flag, broadcast ledger, metrics, run status) into tmp_path, and an autouse guard fails any test that changes the repo working tree
     - Renamed the site from "USrael War on Iran" to "US-Israel-Iran War: Daily Brief" (Farsi: جنگ آمریکا، اسرائیل و ایران) across site title, About pages, mailer sender name and subjects, and prompt scope wording (filter v3, summarize v6, detect_biases v5, repair_editorial v2). Email addresses and the subscribe worker URL keep their old names
     - Bias page: each approved pattern has a "New prompt" fold in the counteraction column showing the per-source note (this source only) and the class rules (all sources). Approved and pending sections are now foldable (approved open by default). Per-source debias notes moved from config.yaml to bias_classes.json (source_notes) so the page and the summarizer read the same text
-    - Tests: 238 passing
+    - Bias review round 2: all 380 pending patterns decided. 29 approved (tilt in the outlet's own words, shown by its example), 351 declined: 189 ordinary reporting, 112 quoted wording, 27 unsupported, 11 mixed bundles, 6 duplicates, 6 off-topic. Per-source notes for Al Jazeera, France 24, Euronews, MEE, NPR updated. detect_biases v6 excludes quoted wording, real question headlines and two-sided coverage
+    - Tests: 239 passing
 - Averages by recorded days, EN-only story counts, backfill markers (2026-10-06)
     - Averages now divide by the number of days with data for each metric (new Days column) and add an "Est. all-time" extrapolation across the full period; footnote notes partial metrics are estimates
     - Story and link totals count the English brief only, since the Farsi edition is a translation; FA counts remain as separate breakdown charts
