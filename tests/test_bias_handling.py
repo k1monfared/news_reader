@@ -144,3 +144,15 @@ class TestBiasDetection:
         assert len(saved) == 1
         assert saved[0]["status"] == "declined"
         assert saved[0]["detail"] == "Sports hype framing"
+
+
+class TestSourceNotes:
+    def test_every_configured_source_has_a_note(self):
+        notes = bias_rules.load_source_notes()
+        for source in load_config().sources:
+            assert notes.get(source.name), source.name
+
+    def test_summarize_notes_come_from_data_file(self):
+        notes = bias_rules.load_source_notes()
+        text = _build_debias_notes(load_config())
+        assert f"- aljazeera: {notes['aljazeera']}" in text

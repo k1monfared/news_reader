@@ -11,7 +11,7 @@ from models import PipelineConfig, TrackedItem, CategorizedItem
 from llm_client import AuditedLLMClient
 from audit_logger import AuditedHTTPClient
 from prompt_loader import load_prompt
-from bias_rules import build_bias_rules
+from bias_rules import build_bias_rules, build_debias_notes
 
 logger = logging.getLogger(__name__)
 
@@ -32,12 +32,8 @@ def _build_frontmatter(config: PipelineConfig, sources_down: list[str]) -> str:
 
 
 def _build_debias_notes(config: PipelineConfig) -> str:
-    """Build debias notes from source configs."""
-    lines = []
-    for source in config.sources:
-        if source.debias_instructions:
-            lines.append(f"- {source.name}: {source.debias_instructions}")
-    return "\n".join(lines) if lines else "No specific debias notes."
+    """Debias notes for the configured sources, from bias_classes.json."""
+    return build_debias_notes([source.name for source in config.sources])
 
 
 def _load_items(run_path: Path) -> list[TrackedItem]:

@@ -1,5 +1,6 @@
 {%- comment -%}
-One bias entry as a table row. Params: bias, t (i18n strings), lang, classes.
+One bias entry as a table row. Params: bias, t (i18n strings), lang, classes,
+source (source key), notes (bias_classes.source_notes).
 {%- endcomment -%}
 {%- assign bias = include.bias -%}
 {%- assign t = include.t -%}
@@ -41,6 +42,27 @@ One bias entry as a table row. Params: bias, t (i18n strings), lang, classes.
 <summary>{{ t.bias_counteraction }}</summary>
 {{ bias.debias }}
 </details>
+{%- if bias.status == 'confirmed' %}
+<details class="bias-foldable bias-new-prompt">
+<summary>{{ t.bias_new_prompt }}</summary>
+{%- assign note = include.notes[include.source] -%}
+{%- if note %}
+<div class="bias-scope bias-scope--source">{{ t.bias_scope_source }}</div>
+<div class="bias-scope-where">{{ t.bias_scope_source_where }}</div>
+<pre class="bias-prompt" dir="ltr">- {{ include.source }}: {{ note }}</pre>
+{%- endif %}
+{%- if bias.classes and bias.classes.size > 0 %}
+<div class="bias-scope bias-scope--all">{{ t.bias_scope_all }}</div>
+<div class="bias-scope-where">{{ t.bias_scope_all_where }}</div>
+<pre class="bias-prompt" dir="ltr">
+{%- for code in bias.classes -%}
+{%- assign c = include.classes[code] %}
+- {{ c.label }}: {{ c.rule }}
+{%- endfor -%}
+</pre>
+{%- endif %}
+</details>
+{%- endif %}
 {%- if bias.unbiased_text %}
 <details class="bias-foldable">
 <summary>{{ t.bias_unbiased }}</summary>
