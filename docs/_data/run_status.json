@@ -1,102 +1,10 @@
 {
-  "run_id": "2026-12-07-024303",
+  "run_id": "2026-12-07-112352",
   "target_date": "2026-12-07",
-  "status": "failed",
-  "started_at": "2026-12-07T09:43:03Z",
-  "updated_at": "2026-12-07T09:43:52Z",
-  "current_stage": null,
+  "status": "running",
+  "started_at": "2026-12-07T18:23:59Z",
+  "updated_at": "2026-12-07T18:23:59Z",
+  "current_stage": "fetch",
   "total_stages": 13,
-  "stages": [
-    {
-      "name": "fetch",
-      "status": "completed",
-      "duration_s": 10.06,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:15Z"
-    },
-    {
-      "name": "translate",
-      "status": "completed",
-      "duration_s": 0.01,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:17Z"
-    },
-    {
-      "name": "dedup",
-      "status": "completed",
-      "duration_s": 1.02,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:20Z"
-    },
-    {
-      "name": "filter",
-      "status": "completed",
-      "duration_s": 1.23,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:23Z"
-    },
-    {
-      "name": "categorize",
-      "status": "completed",
-      "duration_s": 0.28,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:25Z"
-    },
-    {
-      "name": "track_developments",
-      "status": "completed",
-      "duration_s": 11.61,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:38Z"
-    },
-    {
-      "name": "summarize",
-      "status": "failed",
-      "duration_s": 0.35,
-      "error": "Stage summarize: all 2 models in failover chain failed: [{\"model\": \"deepseek-v4.1-flash\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model deepseek-v4.1-flash rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}, {\"model\": \"subq-savant-1.4-free\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model subq-savant-1.4-free rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}]",
-      "finished_at": "2026-12-07T09:43:40Z"
-    },
-    {
-      "name": "editorial",
-      "status": "completed",
-      "duration_s": 0.0,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:41Z"
-    },
-    {
-      "name": "verify",
-      "status": "completed",
-      "duration_s": 0.0,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:43Z"
-    },
-    {
-      "name": "render_check",
-      "status": "completed",
-      "duration_s": 0.0,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:44Z"
-    },
-    {
-      "name": "publish",
-      "status": "completed",
-      "duration_s": 0.0,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:46Z"
-    },
-    {
-      "name": "translate_fa",
-      "status": "completed",
-      "duration_s": 0.01,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:47Z"
-    },
-    {
-      "name": "mailer",
-      "status": "completed",
-      "duration_s": 1.49,
-      "error": null,
-      "finished_at": "2026-12-07T09:43:50Z"
-    }
-  ]
+  "stages": []
 }
