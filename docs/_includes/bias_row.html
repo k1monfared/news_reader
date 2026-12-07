@@ -21,11 +21,11 @@ source (source key), notes (bias_classes.source_notes).
 {%- if bias.detail_items -%}
 {%- for item in bias.detail_items -%}
 {%- assign obs = bias.observations[forloop.index0] -%}
-<li class="bias-obs bias-obs--{{ obs.relevance }}">{{ item }}{% if obs.relevance != 'on_topic' %} <span class="bias-obs-flag">{{ t['bias_rel_' | append: obs.relevance] }}</span>{% endif %}</li>
+<li class="bias-obs bias-obs--{{ obs.relevance }}">{{ item }}{% if obs.relevance != 'on_topic' %}{% assign rel_key = 'bias_rel_' | append: obs.relevance %} <span class="bias-obs-flag">{{ t[rel_key] }}</span>{% endif %}</li>
 {%- endfor -%}
 {%- else -%}
 {%- assign obs = bias.observations[0] -%}
-<li class="bias-obs bias-obs--{{ obs.relevance }}">{{ bias.detail }}{% if obs.relevance != 'on_topic' %} <span class="bias-obs-flag">{{ t['bias_rel_' | append: obs.relevance] }}</span>{% endif %}</li>
+<li class="bias-obs bias-obs--{{ obs.relevance }}">{{ bias.detail }}{% if obs.relevance != 'on_topic' %}{% assign rel_key = 'bias_rel_' | append: obs.relevance %} <span class="bias-obs-flag">{{ t[rel_key] }}</span>{% endif %}</li>
 {%- endif -%}
 </ul>
 </details>
@@ -71,5 +71,7 @@ source (source key), notes (bias_classes.source_notes).
 {%- endif %}
 </td>
 <td class="bias-date">{{ bias.date_added }}</td>
-<td><span class="bias-status bias-status--{{ bias.status }}">{{ t['bias_status_' | append: bias.status] }}</span>{% if bias.decline_reason %}<div class="bias-decline-reason">{{ t['bias_reason_' | append: bias.decline_reason] }}</div>{% endif %}</td>
+{%- assign status_key = 'bias_status_' | append: bias.status -%}
+{%- assign reason_key = 'bias_reason_' | append: bias.decline_reason -%}
+<td><span class="bias-status bias-status--{{ bias.status }}">{{ t[status_key] }}</span>{% if bias.decline_reason %}<div class="bias-decline-reason">{{ t[reason_key] }}{% if bias.duplicate_of %}: "{{ bias.duplicate_of }}"{% endif %}</div>{% endif %}{% if bias.review_round %}<div class="bias-decline-reason">{{ t.bias_round }} {{ bias.review_round }}</div>{% endif %}</td>
 </tr>

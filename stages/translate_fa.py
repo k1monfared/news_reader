@@ -41,7 +41,8 @@ FA_BACKFILLED_SUFFIX = " (با تأخیر)"
 # declines an entry).
 REVIEW_FIELDS = (
     "status", "status_before_review", "decline_reason", "relevance",
-    "classes", "observations", "reviewed", "compared_with",
+    "classes", "observations", "reviewed", "compared_with", "duplicate_of",
+    "review_round",
 )
 
 BIAS_BATCH_SIZE = 1  # One entry per call — individual bias `detail` fields
