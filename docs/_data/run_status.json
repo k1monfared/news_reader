@@ -3,8 +3,8 @@
   "target_date": "2026-12-07",
   "status": "running",
   "started_at": "2026-12-07T09:43:03Z",
-  "updated_at": "2026-12-07T09:43:40Z",
-  "current_stage": "editorial",
+  "updated_at": "2026-12-07T09:43:41Z",
+  "current_stage": "verify",
   "total_stages": 13,
   "stages": [
     {
@@ -55,6 +55,13 @@
       "duration_s": 0.35,
       "error": "Stage summarize: all 2 models in failover chain failed: [{\"model\": \"deepseek-v4.1-flash\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model deepseek-v4.1-flash rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}, {\"model\": \"subq-savant-1.4-free\", \"base_url\": \"https://opencode.ai/zen/go/v1\", \"error\": \"Model subq-savant-1.4-free rejected the request (403): {\\\"error\\\":{\\\"type\\\":\\\"permission_error\\\",\\\"message\\\":\\\"Your OpenCode Go subscription has ended. Get it back at https://opencode.ai/console/wrk_01KZC5SG15T8HT6Q9S766SPT11/go?comeback=1.\\\"},\\\"metadata\\\":{\\\"workspace\\\":\\\"wrk_01KZC5SG15T8HT6Q9S766SPT11\\\",\\\"reason\\\":\\\"ended\\\",\\\"product\\\":\\\"go\\\",\\\"action\\\":{\\\"kind\\\":\\\"renew\\\",\\\"url\\\":\\\"\"}]",
       "finished_at": "2026-12-07T09:43:40Z"
+    },
+    {
+      "name": "editorial",
+      "status": "completed",
+      "duration_s": 0.0,
+      "error": null,
+      "finished_at": "2026-12-07T09:43:41Z"
     }
   ]
 }
