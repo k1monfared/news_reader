@@ -6,7 +6,9 @@
 # Sources
 # ---------------------------------------------------------------------------
 # Each source specifies: name, type (rss/scrape), URL, language, max_items,
-# known_biases, reliability_notes, filter_instructions, debias_instructions.
+# known_biases, reliability_notes, filter_instructions. Per-source debias notes for
+# the summarizer live in docs/_data/bias_classes.json (source_notes) so the Bias
+# page can show them.
 # Adding a new source means adding a config entry and (if scrape) a fetcher class.
 sources:
   - name: aljazeera
@@ -17,7 +19,6 @@ sources:
     known_biases: "Pro-Arab, critical of Israel, editorializes framing"
     reliability_notes: "Generally reliable"
     filter_instructions: "Watch for editorialized framing of events. Must be directly about Iran war to include."
-    debias_instructions: "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, interpretation stated as fact, selective humanization of casualties, speculation. Attribute its analysis and verdicts to Al Jazeera and keep casualty detail equal across sides."
 
   - name: reuters
     type: rss
@@ -27,7 +28,6 @@ sources:
     known_biases: "Neutral wire service"
     reliability_notes: "High, fact-checked. Broad world feed, 80% not Iran-related."
     filter_instructions: "Broad world feed, include ONLY if directly about Iran war (Iran/Hormuz/IRGC). Exclude all other world news."
-    debias_instructions: "Most observed (2026-12-07 review): economic-impact amplification and a home-market lens (much of this feed arrives via Japanese market coverage). Keep economic items to their substance and drop angles that only matter to one national market."
 
   - name: france24
     type: rss
@@ -37,7 +37,6 @@ sources:
     known_biases: "French/European perspective, moderate editorial tone"
     reliability_notes: "Generally reliable, strong on diplomacy coverage. Middle-east feed has higher Iran yield."
     filter_instructions: "Good for European diplomatic angles and UN coverage. Include only Iran war items."
-    debias_instructions: "Most observed (2026-12-07 review): dramatized language, interpretation stated as fact, asymmetric attribution, speculation, loaded labels. Strip metaphors and verdicts from its headlines and attribute any analysis to France 24 or the expert it quotes."
 
   - name: euronews
     type: rss
@@ -47,7 +46,6 @@ sources:
     known_biases: "Pan-European perspective, EU-aligned framing"
     reliability_notes: "Generally reliable, but broad all-news feed. Very low Iran yield."
     filter_instructions: "Very broad feed, 90% not Iran-related. Exclude unless directly about Iran war. Do not include general Europe, tech, or disaster news without Iran link."
-    debias_instructions: "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, a European lens, speculation, spillover threading. Include European angles only when they change the course of the war."
 
   - name: bbc
     type: rss
@@ -57,7 +55,6 @@ sources:
     known_biases: "Mainstream Western public broadcaster, UK Foreign Office-aligned framing on diplomatic disputes"
     reliability_notes: "High, wire-grade editorial standards. Middle-east feed moderate Iran yield."
     filter_instructions: "Middle-east feed, but still include ONLY Iran war items. Exclude other Middle East news without Iran link."
-    debias_instructions: "May center UK/European diplomatic positions; compare against regional outlets"
 
   - name: jpost
     type: rss
@@ -67,7 +64,6 @@ sources:
     known_biases: "Israeli perspective, security-first framing, tends toward government-aligned coverage of the conflict"
     reliability_notes: "Reliable for Israeli official positions; opinion content mixed with news in feed. Broad frontpage."
     filter_instructions: "Broad frontpage, 80% not Iran-related. Include ONLY if directly about Iran war, not general Israel politics."
-    debias_instructions: "Note when Israeli government claims are reported without independent confirmation"
 
   - name: mee
     type: rss
@@ -77,7 +73,6 @@ sources:
     known_biases: "Independent regional outlet, critical of US/Israeli intervention, Gulf geopolitics skepticism"
     reliability_notes: "Strong original regional reporting, higher Iran yield."
     filter_instructions: "Higher Iran yield, but still exclude unless directly about Iran war."
-    debias_instructions: "Note when framing attributes motives to US/Israel beyond reported facts"
 
   - name: npr
     type: rss
@@ -87,7 +82,6 @@ sources:
     known_biases: "US public broadcaster, measured tone, centers American policy debate"
     reliability_notes: "High editorial standards; world feed is small and general, very low Iran yield."
     filter_instructions: "Very small general feed, expect low conflict yield. Include ONLY direct Iran war items, exclude all other US domestic/world news."
-    debias_instructions: "May frame events through US domestic politics lens"
 
   - name: dw
     type: rss
@@ -97,7 +91,6 @@ sources:
     known_biases: "German international public broadcaster, neutral tone, European diplomatic framing"
     reliability_notes: "High editorial standards; broad all-news feed, very low Iran yield like Euronews."
     filter_instructions: "Very broad feed, 90% not Iran-related. Exclude unless directly about Iran war. Do not include German domestic or non-Iran tech."
-    debias_instructions: "May emphasize German/EU diplomatic positions over regional actors"
 
   - name: thehindu
     type: rss
@@ -107,7 +100,6 @@ sources:
     known_biases: "Indian English-language daily, professional non-aligned editorial tradition, Global South perspective"
     reliability_notes: "Reliable newsroom, but international feed is broad, low Iran yield."
     filter_instructions: "Broad international feed, low Iran yield. Include ONLY direct Iran war items, exclude other world news."
-    debias_instructions: "May frame Western actions through Global South critique without noting regional actor conduct"
 
 # ---------------------------------------------------------------------------
 # Models

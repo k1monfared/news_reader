@@ -1293,7 +1293,8 @@ main {
   padding: 0.6rem 1rem 0.3rem;
 }
 
-.bias-declined-section > summary {
+.bias-declined-section > summary,
+.bias-status-section > summary {
   cursor: pointer;
   padding: 0.6rem 1rem;
 }
@@ -1301,3 +1302,12 @@ main {
 .bias-row--declined {
   opacity: 0.75;
 }
+
+/* Bias page: approved and pending sections, new-prompt fold */
+.bias-status-section > summary h4,
+.bias-declined-section > summary h4 { display: inline; }
+.bias-scope { display: inline-block; margin-top: 0.5em; padding: 0.1em 0.5em; border-radius: 3px; font-size: 0.8em; font-weight: 600; }
+.bias-scope--source { background: #fdf1dc; color: #7a4d00; }
+.bias-scope--all { background: #e3eefc; color: #1d4f91; }
+.bias-scope-where { font-size: 0.8em; color: #666; margin: 0.2em 0; }
+.bias-prompt { white-space: pre-wrap; word-break: break-word; font-size: 0.8em; background: #f6f6f6; border: 1px solid #e2e2e2; padding: 0.5em; margin: 0.3em 0 0.6em; text-align: left; direction: ltr; }

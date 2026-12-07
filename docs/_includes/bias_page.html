@@ -92,25 +92,29 @@ Params: lang ("en" or "fa"). Data: source_biases(_fa).json, bias_classes.json.
 <summary><h3 class="bias-source-heading">{{ info.display_name }} <span class="bias-count">({{ t.bias_approved }} {{ approved | size }}, {{ t.bias_pending }} {{ pending | size }}, {{ t.bias_declined }} {{ declined | size }})</span></h3></summary>
 {% if info.notes %}<p class="bias-source-notes"><em>{{ info.notes }}</em></p>{% endif %}
 
-<h4 class="bias-subheading">{{ t.bias_approved }} ({{ approved | size }})</h4>
+<details class="bias-status-section" open>
+<summary><h4 class="bias-subheading">{{ t.bias_approved }} ({{ approved | size }})</h4></summary>
 {%- if approved.size > 0 %}
 <table class="bias-table">{{ thead }}<tbody>
-{%- for bias in approved -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes %}{%- endfor -%}
+{%- for bias in approved -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes source=key notes=bc.source_notes %}{%- endfor -%}
 </tbody></table>
 {%- else %}<p class="bias-detail">{{ t.bias_none }}</p>{%- endif %}
+</details>
 
-<h4 class="bias-subheading">{{ t.bias_pending }} ({{ pending | size }})</h4>
+<details class="bias-status-section">
+<summary><h4 class="bias-subheading">{{ t.bias_pending }} ({{ pending | size }})</h4></summary>
 {%- if pending.size > 0 %}
 <table class="bias-table">{{ thead }}<tbody>
-{%- for bias in pending -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes %}{%- endfor -%}
+{%- for bias in pending -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes source=key notes=bc.source_notes %}{%- endfor -%}
 </tbody></table>
 {%- else %}<p class="bias-detail">{{ t.bias_none }}</p>{%- endif %}
+</details>
 
 {%- if declined.size > 0 %}
 <details class="bias-declined-section">
 <summary><h4 class="bias-subheading">{{ t.bias_declined }} ({{ declined | size }})</h4></summary>
 <table class="bias-table">{{ thead }}<tbody>
-{%- for bias in declined -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes %}{%- endfor -%}
+{%- for bias in declined -%}{% include bias_row.html bias=bias t=t lang=lang classes=bc.classes source=key notes=bc.source_notes %}{%- endfor -%}
 </tbody></table>
 </details>
 {%- endif %}

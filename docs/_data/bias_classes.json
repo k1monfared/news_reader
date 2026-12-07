@@ -144,6 +144,24 @@
       "target": "Site name and conflict naming (filter v3, summarize v6, detect_biases v5, repair_editorial v2)",
       "change": "The site was called 'USrael War on Iran', which uses a polemical portmanteau and the directional 'war on', the same kind of loaded naming the rules above flag in the sources. The site is now 'US-Israel-Iran War: Daily Brief', which names all three parties without assigning direction, and the prompts describe their scope the same way.",
       "change_fa": "نام سایت پیش‌تر «جنگ آمریکا و اسرائیل علیه ایران» بود که با تعبیر جهت‌دار «علیه»، همان نوع نام‌گذاری جانب‌دارانه‌ای را به کار می‌برد که قواعد بالا در منابع خبری پرچم‌گذاری می‌کنند. اکنون نام سایت «جنگ آمریکا، اسرائیل و ایران: گزارش روزانه» است که هر سه طرف را بدون تعیین جهت نام می‌برد، و پرامپت‌ها نیز دامنه خود را به همین شکل توصیف می‌کنند."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Per-source debias notes moved to bias_classes.json",
+      "change": "The per-source notes the summarizer receives now live in bias_classes.json under source_notes instead of config.yaml, so each approved pattern on this page can show the exact prompt text that addresses it.",
+      "change_fa": "یادداشت‌های خنثی‌سازی ویژه هر منبع که خلاصه‌ساز دریافت می‌کند اکنون به جای config.yaml در بخش source_notes فایل bias_classes.json نگهداری می‌شوند، تا هر الگوی تأییدشده در این صفحه متن دقیق پرامپتی را که به آن می‌پردازد نشان دهد."
     }
-  ]
+  ],
+  "source_notes": {
+    "aljazeera": "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, interpretation stated as fact, selective humanization of casualties, speculation. Attribute its analysis and verdicts to Al Jazeera and keep casualty detail equal across sides.",
+    "reuters": "Most observed (2026-12-07 review): economic-impact amplification and a home-market lens (much of this feed arrives via Japanese market coverage). Keep economic items to their substance and drop angles that only matter to one national market.",
+    "france24": "Most observed (2026-12-07 review): dramatized language, interpretation stated as fact, asymmetric attribution, speculation, loaded labels. Strip metaphors and verdicts from its headlines and attribute any analysis to France 24 or the expert it quotes.",
+    "euronews": "Most observed (2026-12-07 review): economic-impact amplification, asymmetric attribution, a European lens, speculation, spillover threading. Include European angles only when they change the course of the war.",
+    "bbc": "May center UK/European diplomatic positions; compare against regional outlets",
+    "jpost": "Note when Israeli government claims are reported without independent confirmation",
+    "mee": "Note when framing attributes motives to US/Israel beyond reported facts",
+    "npr": "May frame events through US domestic politics lens",
+    "dw": "May emphasize German/EU diplomatic positions over regional actors",
+    "thehindu": "May frame Western actions through Global South critique without noting regional actor conduct"
+  }
 }
