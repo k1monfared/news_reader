@@ -30,6 +30,15 @@
       "description_fa": "استعاره‌ها، صفات عالی و ابزارهای فوریت که تنش را فراتر از واقعیت بالا می‌برند: «در حالت اغما»، «زمان در حال اتمام است»، «گورستان»، ساختارهای «با وجود آتش‌بس»، شمارش روزها.",
       "rule_fa": "از استعاره‌های نمایشی، صفات عالی، شمارش معکوس و ساختارهای «با وجود آتش‌بس» استفاده نکن مگر در نقل قول. بگو چه رخ داد و بگذار اعداد اندازه را نشان دهند."
     },
+    "SANIT": {
+      "group": "wording",
+      "label": "Sanitized and gamified language",
+      "description": "Wording that removes the people from the war: military jargon in the outlet's own voice ('taken out', 'eliminated', 'neutralized', 'degraded', 'high-value target', 'assets'), product and marketing language (branded weapon or deal names used as plain nouns, 'gifted the world a dome'), game, sport and market metaphors ('game of endurance', 'game of chicken', 'endgame', winners and losers), and abstractions that hide people (deaths as a running tally, civilian infrastructure described only by its strategic value).",
+      "rule": "Say what physically happened and to whom: killed, wounded, destroyed, struck. Use a military's jargon (eliminated, degraded, taken out, high-value target) only inside a quote attributed to it. Do not describe the war with game, sport, market or product metaphors. When civilian infrastructure is hit, say what it serves, for example a desalination plant that supplies a city's drinking water.",
+      "label_fa": "زبان پاکیزه‌شده و بازی‌گونه",
+      "description_fa": "واژه‌هایی که انسان‌ها را از جنگ حذف می‌کنند: اصطلاحات نظامی با صدای خود رسانه («از میان برداشتن»، «حذف کردن»، «خنثی کردن»، «تضعیف توان»، «هدف پرارزش»)، زبان تبلیغاتی و تجاری (نام‌های برند سلاح یا قرارداد به‌عنوان اسم عادی)، استعاره‌های بازی، ورزش و بازار («بازی استقامت»، «بازی جوجه»، «پایان بازی»، برندگان و بازندگان)، و انتزاع‌هایی که انسان‌ها را پنهان می‌کنند (مرگ‌ها به‌صورت شمارش جاری، زیرساخت غیرنظامی فقط با ارزش راهبردی‌اش).",
+      "rule_fa": "بگو به‌طور فیزیکی چه رخ داد و برای چه کسی: کشته، زخمی، ویران، هدف قرار گرفت. اصطلاحات نظامی (حذف، تضعیف توان، از میان برداشتن، هدف پرارزش) را فقط در نقل قولی که به گوینده‌اش نسبت داده شده بیاور. جنگ را با استعاره‌های بازی، ورزش، بازار یا کالا توصیف نکن. وقتی زیرساخت غیرنظامی هدف قرار می‌گیرد، بگو به چه کاری می‌آید، مثلاً آب‌شیرین‌کنی که آب آشامیدنی یک شهر را تأمین می‌کند."
+    },
     "ATTR": {
       "group": "epistemics",
       "label": "Asymmetric sourcing and attribution",
@@ -156,6 +165,12 @@
       "target": "Bias review round 2, per-source notes, detect_biases v6",
       "change": "Reviewed all 380 pending patterns against a stricter standard: the tilt must be in the outlet's own words or choices, shown by its example. 29 approved. 351 declined: 189 ordinary reporting, 112 wording that belongs to a quoted person, 27 unsupported by their example, 11 grab bags of unrelated observations, 6 duplicates, 6 off-topic. The per-source notes for Al Jazeera, France 24, Euronews, MEE and NPR now name the newly approved patterns. Bias detection now also treats quoted wording, question headlines, explainers and coverage that gives both sides' claims as not a bias.",
       "change_fa": "همه ۳۸۰ الگوی در انتظار با معیاری سخت‌گیرانه‌تر بررسی شدند: جانب‌داری باید در واژه‌ها یا گزینش‌های خود رسانه باشد و نمونه آن را نشان دهد. ۲۹ مورد تأیید شد. ۳۵۱ مورد رد شد: ۱۸۹ گزارش معمول، ۱۱۲ تعبیری که از فرد دیگری نقل شده، ۲۷ مورد که نمونه‌شان ادعا را نشان نمی‌دهد، ۱۱ مجموعه مشاهده‌های نامرتبط، ۶ تکراری و ۶ نامرتبط با جنگ. یادداشت‌های ویژه الجزیره، فرانس ۲۴، یورونیوز، میدل ایست آی و ان‌پی‌آر اکنون الگوهای تازه تأییدشده را نام می‌برند. تشخیص جانب‌داری نیز اکنون تعبیرهای نقل‌قول‌شده، تیترهای پرسشی، گزارش‌های توضیحی و پوششی که ادعای هر دو طرف را می‌آورد جانب‌داری به شمار نمی‌آورد."
+    },
+    {
+      "date": "2026-12-08",
+      "target": "New bias class: sanitized and gamified language (detect_biases v7)",
+      "change": "Added an eleventh class for wording that removes the people from the war: military jargon in the writer's own voice ('taken out', 'eliminated', 'degraded'), marketing language, game and market metaphors, and abstractions that hide casualties. None of the ten classes covered it, so the detector had nowhere to file it. The published briefs themselves used this register ('taken out', 'game of chicken', desalination plants as 'high-value pressure points'), so the summarizer and the editor now receive its rule on every run. NPR's 'high-stakes game of endurance', declined in round 2 as ordinary reporting, is back in pending under this class.",
+      "change_fa": "دسته یازدهمی برای واژه‌هایی افزوده شد که انسان‌ها را از جنگ حذف می‌کنند: اصطلاحات نظامی با صدای خود نویسنده («از میان برداشتن»، «حذف»، «تضعیف توان»)، زبان تبلیغاتی، استعاره‌های بازی و بازار، و انتزاع‌هایی که تلفات را پنهان می‌کنند. هیچ‌یک از ده دسته پیشین آن را پوشش نمی‌داد، پس تشخیص‌دهنده جایی برای ثبت آن نداشت. خود گزارش‌های منتشرشده نیز همین زبان را به کار برده بودند («از میان برداشتن»، «بازی جوجه»، آب‌شیرین‌کن‌ها به‌عنوان «نقاط فشار پرارزش»)، پس خلاصه‌ساز و ویراستار اکنون قاعده آن را در هر اجرا دریافت می‌کنند. عبارت «بازی پرمخاطره استقامت» ان‌پی‌آر که در دور دوم به‌عنوان گزارش عادی رد شده بود، با این دسته دوباره در انتظار بررسی است."
     }
   ],
   "source_notes": {

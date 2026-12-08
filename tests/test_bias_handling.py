@@ -56,7 +56,7 @@ class TestPromptPlaceholders:
 class TestBiasClasses:
     def test_every_class_has_rule_and_translations(self):
         classes = bias_rules.load_bias_classes()
-        assert len(classes) == 10
+        assert len(classes) == 11
         for code, c in classes.items():
             for key in ("label", "description", "rule", "label_fa", "description_fa", "rule_fa", "group"):
                 assert c.get(key), (code, key)

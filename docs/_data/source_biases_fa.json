@@ -25210,25 +25210,21 @@
         "detail": "NPR منازعه آمریکا و ایران را بهعنوان یک «بازی استقامت پرمخاطره» قالببندی میکند و جنگ را به رقابت روانی میان رهبران تقلیل میدهد، بهجای آنکه آن را یک بحران انسانی و استراتژیک بداند.",
         "debias": "هنگام خلاصهسازی، تلفات غیرنظامی، تلاشهای دیپلماتیک و اقدامات نظامی را لحاظ کنید، بهجای قالببندی منازعه بهعنوان آزمونی برای اینکه چه کسی زودتر کوتاه میآید.",
         "date_added": "2026-09-22",
-        "status": "declined",
+        "status": "suggested",
         "example_text": "بیش از شش ماه از درگیری میان آمریکا و ایران میگذرد و این درگیری به یک بازی استقامت پرمخاطره تبدیل شده است.",
         "example_url": "https://www.npr.org/2026/09/22/nx-s1-5966364/war-between-u-s-and-iran-becomes-a-test-of-who-will-blink-first",
         "unbiased_text": "درگیری آمریکا و ایران وارد هفتمین ماه خود شده است و هیچ پایان روشنی در افق دیده نمیشود.",
         "pattern_en": "War Endurance Game Framing",
         "relevance": "on_topic",
         "classes": [
-          "MOTIVE"
+          "SANIT"
         ],
         "observations": [
           {
             "relevance": "on_topic",
-            "class": "MOTIVE"
+            "class": "SANIT"
           }
-        ],
-        "reviewed": "2026-12-07",
-        "status_before_review": "suggested",
-        "decline_reason": "normal_reporting",
-        "review_round": 2
+        ]
       },
       {
         "pattern": "تمرکز بر نمایش دیپلماتیک",

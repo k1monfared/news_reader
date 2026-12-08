@@ -24069,24 +24069,20 @@
         "detail": "NPR frames the U.S.-Iran conflict as a 'high-stakes game of endurance', reducing war to a psychological contest of leaders rather than a humanitarian and strategic crisis.",
         "debias": "When summarizing, include civilian casualties, diplomatic efforts and military actions instead of framing the conflict as a test of who will blink first.",
         "date_added": "2026-09-22",
-        "status": "declined",
+        "status": "suggested",
         "example_text": "More than six months into the conflict between the U.S. and Iran, it's become a high-stakes game of endurance.",
         "example_url": "https://www.npr.org/2026/09/22/nx-s1-5966364/war-between-u-s-and-iran-becomes-a-test-of-who-will-blink-first",
         "unbiased_text": "The U.S.-Iran conflict continues into its seventh month with no clear end in sight.",
         "relevance": "on_topic",
         "classes": [
-          "MOTIVE"
+          "SANIT"
         ],
         "observations": [
           {
             "relevance": "on_topic",
-            "class": "MOTIVE"
+            "class": "SANIT"
           }
-        ],
-        "reviewed": "2026-12-07",
-        "decline_reason": "normal_reporting",
-        "status_before_review": "suggested",
-        "review_round": 2
+        ]
       },
       {
         "pattern": "Diplomatic spectacle focus",
