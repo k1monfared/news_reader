@@ -43,6 +43,42 @@ permalink: /dashboard/sources/
 <p class="chart-note">No per-source funnel recorded for today's run.</p>
 {% endif %}
 
+<h2>Related stories by source</h2>
+{% assign h = d.source_history %}
+{% if h and h.sources.size > 0 %}
+<p class="chart-note">
+  Stories from each source that passed the war keyword pre-filter, per day, since per-source
+  counts were first recorded ({{ h.dates.first }}). Same approximate count as
+  <em>prefilter passed</em> above. When a date had more than one run, the latest run is used.
+  Gaps are days with no recorded run.
+</p>
+<div class="src-chart" id="source-chart">
+  <div class="chart-toolbar">
+    <div class="src-modes" role="group" aria-label="Chart view">
+      <button type="button" class="chart-btn" data-mode="multiples" aria-pressed="true">Per source</button>
+      <button type="button" class="chart-btn" data-mode="stacked" aria-pressed="false">Stacked</button>
+      <button type="button" class="chart-btn" data-mode="share" aria-pressed="false">Share (%)</button>
+    </div>
+    <span class="src-sep" aria-hidden="true"></span>
+    <button type="button" class="chart-btn" data-zoom="out" aria-label="Zoom out">-</button>
+    <button type="button" class="chart-btn" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" class="chart-btn" data-zoom="reset">Reset</button>
+  </div>
+  <fieldset class="src-pick">
+    <legend>Sources</legend>
+    <button type="button" class="chart-btn" data-pick="all">All</button>
+    <button type="button" class="chart-btn" data-pick="none">None</button>
+    <span class="src-boxes"></span>
+  </fieldset>
+  <div class="src-plot"></div>
+  <div class="chart-tip" hidden></div>
+</div>
+<script id="source-history" type="application/json">{{ h | jsonify }}</script>
+<script src="{{ '/assets/js/source_chart.js' | relative_url }}" defer></script>
+{% else %}
+<p class="chart-note">No per-source counts recorded yet.</p>
+{% endif %}
+
 <h2>Models used today</h2>
 {% if today and today.models and today.models.size > 0 %}
 <p class="chart-note">{{ today.models | join: ", " }}</p>

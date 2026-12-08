@@ -961,6 +961,17 @@ main {
   white-space: nowrap;
 }
 
+.dashboard .table-wrap.table-full {
+  max-height: none;
+  overflow-x: auto;
+}
+
+.dashboard .dash-table td.wrap {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 16rem;
+}
+
 .dashboard .dash-table thead th {
   position: sticky;
   top: 0;
@@ -981,6 +992,7 @@ main {
 .dashboard .badge-degraded { background-color: rgba(210, 153, 34, 0.18); color: #d29922; }
 .dashboard .badge-failed { background-color: rgba(248, 81, 73, 0.18); color: #f85149; }
 .dashboard .badge-unknown { background-color: var(--border-light); color: var(--text-muted); }
+.dashboard .badge-recovered { background-color: rgba(88, 166, 255, 0.18); color: #58a6ff; }
 
 /* Dashboard chart: axes + hover tooltip */
 
@@ -1135,6 +1147,12 @@ main {
 .dashboard .funnel-dur {
   color: var(--text-muted);
   margin-left: auto;
+}
+
+.dashboard .funnel-usage {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
 }
 
 .dashboard .funnel-err {
@@ -1311,3 +1329,135 @@ main {
 .bias-scope--all { background: #e3eefc; color: #1d4f91; }
 .bias-scope-where { font-size: 0.8em; color: #666; margin: 0.2em 0; }
 .bias-prompt { white-space: pre-wrap; word-break: break-word; font-size: 0.8em; background: #f6f6f6; border: 1px solid #e2e2e2; padding: 0.5em; margin: 0.3em 0 0.6em; text-align: left; direction: ltr; }
+
+/* Sources page: related stories by source chart */
+
+.dashboard .src-chart {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.dashboard .src-chart .chart-toolbar {
+  flex-wrap: wrap;
+}
+
+.dashboard .src-modes {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.dashboard .src-chart .chart-btn[aria-pressed="true"] {
+  border-color: var(--link);
+  background-color: var(--link);
+  color: var(--bg);
+}
+
+.dashboard .src-sep {
+  width: 1px;
+  align-self: stretch;
+  margin: 0 4px;
+  background-color: var(--border);
+}
+
+.dashboard .src-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.dashboard .src-pick legend {
+  padding: 0 4px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.dashboard .src-boxes {
+  display: contents;
+}
+
+.dashboard .src-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.dashboard .src-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex: 0 0 auto;
+}
+
+.dashboard .src-plot {
+  display: flex;
+  gap: 8px;
+}
+
+.dashboard .src-axis {
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.dashboard .src-axis-cell {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.dashboard .src-axis-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  align-self: center;
+  color: var(--text);
+  font-size: 0.8rem;
+}
+
+.dashboard .src-axis-ticks {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 3ch;
+  text-align: right;
+}
+
+.dashboard .src-scroll {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.dashboard .src-chart .src-row {
+  margin-bottom: 8px;
+}
+
+.dashboard .src-chart .src-col {
+  flex-direction: column-reverse;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.dashboard .src-seg {
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.dashboard .src-col.src-gap {
+  background-image: repeating-linear-gradient(
+    45deg, transparent 0 3px, var(--border-light) 3px 4px
+  );
+}
+
+.dashboard .src-chart .chart-tip {
+  white-space: pre;
+  text-align: left;
+}

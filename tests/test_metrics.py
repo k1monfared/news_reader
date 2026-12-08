@@ -497,3 +497,61 @@ class TestCostAndSources:
                  "subscribers": None, "status": "success", "empty": False,
                  "processed": None, "included": None}]
         assert recompute_totals(days, None, extra_runs=8)["cost_projected"] is None
+
+
+
+class TestSourceHistory:
+    def _rec(self, date, sources):
+        return {"target_date": date, "run_id": date + "-1", "sources": sources}
+
+    def test_daily_series_per_source(self):
+        from stages.metrics import build_source_history
+
+        by_date = {
+            # Before per-source prefilter counts existed: not part of the history.
+            "2026-12-01": self._rec("2026-12-01", [{"name": "bbc", "fetched": 30}]),
+            "2026-12-02": self._rec("2026-12-02", [
+                {"name": "bbc", "fetched": 30, "prefilter_passed": 6, "included": 1},
+                {"name": "reuters", "fetched": 0},
+            ]),
+            # 2026-12-03: no run
+            "2026-12-04": self._rec("2026-12-04", [
+                {"name": "bbc", "fetched": 32, "prefilter_passed": 4},
+                {"name": "mee", "fetched": 20, "prefilter_passed": 10},
+                {"name": "reuters", "fetched": 0},
+            ]),
+        }
+        h = build_source_history(by_date)
+        assert h["dates"] == ["2026-12-02", "2026-12-03", "2026-12-04"]
+        assert [s["name"] for s in h["sources"]] == ["bbc", "mee", "reuters"]
+        bbc, mee, reuters = h["sources"]
+        assert bbc["related"] == [6, None, 4] and bbc["total"] == 10
+        assert mee["related"] == [None, None, 10] and mee["total"] == 10
+        assert reuters["related"] == [0, None, 0] and reuters["total"] == 0
+
+    def test_none_without_per_source_counts(self):
+        from stages.metrics import build_source_history
+
+        assert build_source_history({}) is None
+        assert build_source_history(
+            {"2026-12-01": self._rec("2026-12-01", [{"name": "bbc", "fetched": 1}])}
+        ) is None
+
+
+class TestRunDuration:
+    def test_from_timestamps_not_inflated_value(self):
+        from stages.metrics import run_duration_s
+
+        rec = {
+            "started_at": "2026-12-08T04:48:38.250826-07:00",
+            "finished_at": "2026-12-08T04:56:10.273211-07:00",
+            "duration_s": 25652.27,  # old value, off by the UTC offset
+        }
+        assert run_duration_s(rec) == 452.02
+
+    def test_falls_back_to_stored_value(self):
+        from stages.metrics import run_duration_s
+
+        assert run_duration_s({"duration_s": 12.5}) == 12.5
+        assert run_duration_s({"total_duration_s": 3.0, "started_at": "bad"}) == 3.0
+        assert run_duration_s({}) is None

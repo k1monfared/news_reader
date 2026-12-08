@@ -1,0 +1,6 @@
+{%- comment -%}Format include.seconds as HH:MM:SS (hours not capped at 24).{%- endcomment -%}
+{%- assign _s = include.seconds | round -%}
+{%- assign _h = _s | divided_by: 3600 -%}
+{%- assign _m = _s | modulo: 3600 | divided_by: 60 -%}
+{%- assign _sec = _s | modulo: 60 -%}
+{%- if _h < 10 -%}0{%- endif -%}{{ _h }}:{%- if _m < 10 -%}0{%- endif -%}{{ _m }}:{%- if _sec < 10 -%}0{%- endif -%}{{ _sec }}

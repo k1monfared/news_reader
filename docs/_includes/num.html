@@ -1,0 +1,12 @@
+{%- comment -%}Format include.n (a non-negative number) as an integer with comma thousands separators.{%- endcomment -%}
+{%- assign _digits = include.n | default: 0 | round | append: "" -%}
+{%- assign _len = _digits | size -%}
+{%- assign _out = "" -%}
+{%- for _i in (1.._len) -%}
+  {%- assign _left = _len | minus: _i | plus: 1 | modulo: 3 -%}
+  {%- if _i > 1 and _left == 0 -%}{%- assign _out = _out | append: "," -%}{%- endif -%}
+  {%- assign _idx = _i | minus: 1 -%}
+  {%- assign _ch = _digits | slice: _idx -%}
+  {%- assign _out = _out | append: _ch -%}
+{%- endfor -%}
+{{ _out }}
