@@ -3,8 +3,8 @@
   "target_date": "2026-12-08",
   "status": "running",
   "started_at": "2026-12-08T11:48:38Z",
-  "updated_at": "2026-12-08T11:53:56Z",
-  "current_stage": "editorial",
+  "updated_at": "2026-12-08T11:55:44Z",
+  "current_stage": "verify",
   "total_stages": 13,
   "stages": [
     {
@@ -55,6 +55,13 @@
       "duration_s": 27.66,
       "error": null,
       "finished_at": "2026-12-08T11:53:56Z"
+    },
+    {
+      "name": "editorial",
+      "status": "completed",
+      "duration_s": 106.57,
+      "error": null,
+      "finished_at": "2026-12-08T11:55:44Z"
     }
   ]
 }
