@@ -335,11 +335,14 @@ def run_pipeline(
         progress.finish("failed" if meta.errors else "completed")
 
     # Finalize run metadata
-    meta.finished_at = datetime.now(tz).isoformat()
+    finished = datetime.now(tz)
+    meta.finished_at = finished.isoformat()
     meta.total_cost_usd = llm_client.total_cost
-    meta.total_duration_s = round(time.time() - time.mktime(
-        datetime.fromisoformat(meta.started_at).timetuple()
-    ), 2)
+    # Subtract aware datetimes: time.mktime() would read the started_at wall
+    # clock in the runner's local zone (UTC on CI) and add the UTC offset.
+    meta.total_duration_s = round(
+        (finished - datetime.fromisoformat(meta.started_at)).total_seconds(), 2
+    )
     meta.prompt_versions = llm_client.prompt_versions_used
 
     meta_path = run_dir / "run_meta.json"

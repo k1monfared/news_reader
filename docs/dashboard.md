@@ -24,7 +24,7 @@ permalink: /dashboard/
     <li class="funnel-step funnel-{{ stage.status }}">
       <span class="funnel-name">{{ stage.name | replace: "_", " " }}</span>
       <span class="funnel-status">{{ stage.status }}</span>
-      {% if stage.duration_s != nil %}<span class="funnel-dur">{{ stage.duration_s }}s</span>{% endif %}
+      {% if stage.duration_s != nil %}<span class="funnel-dur" title="hh:mm:ss">{% include duration.html seconds=stage.duration_s %}</span>{% endif %}
       {% if stage.error %}<span class="funnel-err">{{ stage.error | truncate: 100 }}</span>{% endif %}
     </li>
     {% endfor %}
@@ -49,8 +49,8 @@ permalink: /dashboard/
     {% if today.failed_stages.size > 0 %}<span class="card-sub">failed: {{ today.failed_stages | join: ", " }}</span>{% elsif today.degraded_stages.size > 0 %}<span class="card-sub">degraded: {{ today.degraded_stages | join: ", " }}</span>{% endif %}
   </div>
   <div class="card">
-    <span class="card-value">{{ today.duration_s | default: "—" }}</span>
-    <span class="card-label">Duration (s)</span>
+    <span class="card-value">{% if today.duration_s != nil %}{% include duration.html seconds=today.duration_s %}{% else %}not recorded{% endif %}</span>
+    <span class="card-label">Duration (hh:mm:ss)</span>
   </div>
   <div class="card">
     <span class="card-value">{{ today.funnel.fetched | default: "—" }}</span>
@@ -76,9 +76,9 @@ permalink: /dashboard/
     <span class="card-label">Subscribers</span>
   </div>
   <div class="card">
-    <span class="card-value">{{ today.tokens.total.input | default: "—" }}</span>
+    <span class="card-value">{% if today.tokens.total.input != nil %}{% include num.html n=today.tokens.total.input %}{% else %}not recorded{% endif %}</span>
     <span class="card-label">Input tokens</span>
-    <span class="card-sub">{{ today.tokens.total.output | default: 0 }} out · {{ today.tokens.total.thinking | default: 0 }} think</span>
+    <span class="card-sub">{% include num.html n=today.tokens.total.output %} out · {% include num.html n=today.tokens.total.thinking %} think</span>
   </div>
   <div class="card">
     <span class="card-value">{% if today.cost_usd %}${{ today.cost_usd | round: 2 }}{% else %}$0.00{% endif %}</span>
@@ -93,7 +93,9 @@ permalink: /dashboard/
   <li class="funnel-step funnel-{{ stage.status }}{% if stage.degraded %} funnel-degraded{% endif %}">
     <span class="funnel-name">{{ stage.name | replace: "_", " " }}</span>
     <span class="funnel-status">{{ stage.status }}{% if stage.degraded %} · degraded{% endif %}</span>
-    {% if stage.duration_s != nil %}<span class="funnel-dur">{{ stage.duration_s }}s</span>{% endif %}
+    {% assign tk = today.tokens.by_stage[stage.name] %}
+    {% if tk %}<span class="funnel-usage">${{ tk.cost_usd | default: 0 | round: 4 }} · {% include num.html n=tk.input %} in · {% include num.html n=tk.output %} out · {% include num.html n=tk.thinking %} think</span>{% endif %}
+    {% if stage.duration_s != nil %}<span class="funnel-dur" title="hh:mm:ss">{% include duration.html seconds=stage.duration_s %}</span>{% endif %}
     {% if stage.error %}<span class="funnel-err">{{ stage.error | truncate: 140 }}</span>{% endif %}
   </li>
   {% endfor %}
@@ -128,10 +130,23 @@ permalink: /dashboard/
 
 <h2>Source health</h2>
 {% if today and today.sources and today.sources.size > 0 %}
-<p class="chart-note">
-  Per-source funnel for today's run only (no trend across days):
-  {% for src in today.sources %}<strong>{{ src.name }}</strong>: {{ src.fetched | default: 0 }} fetched, {% if src.prefilter_passed == nil %}prefilter not recorded{% else %}{{ src.prefilter_passed }} passed prefilter{% endif %}, {{ src.included | default: 0 }} included{% unless forloop.last %} &middot; {% endunless %}{% endfor %}
-</p>
+<p class="chart-note">Per-source funnel for today's run only. The trend across days is on the <a href="{{ '/dashboard/sources/' | relative_url }}">Sources</a> tab.</p>
+<div class="table-wrap">
+<table class="dash-table">
+  <thead><tr><th>Source</th><th>Fetched</th><th>Passed prefilter</th><th>Included</th><th>Health</th></tr></thead>
+  <tbody>
+  {% for src in today.sources %}
+    <tr>
+      <td>{{ src.name }}</td>
+      <td>{{ src.fetched | default: 0 }}</td>
+      <td>{% if src.prefilter_passed == nil %}not recorded{% else %}{{ src.prefilter_passed }}{% endif %}</td>
+      <td>{{ src.included | default: 0 }}</td>
+      <td>{% if src.down or src.fetched == nil or src.fetched == 0 %}<span class="badge badge-failed">nothing fetched</span>{% elsif src.prefilter_passed == nil or src.prefilter_passed == 0 %}<span class="badge badge-degraded">no prefilter pass</span>{% else %}<span class="badge badge-success">ok</span>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
 {% assign flagged_sources = "" %}
 {% for src in today.sources %}
 {% if src.fetched > 0 %}

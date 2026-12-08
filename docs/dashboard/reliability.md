@@ -41,34 +41,42 @@ permalink: /dashboard/reliability/
 <h2>Failures</h2>
 {% if f %}
 <p class="chart-note">
+  <strong>Last updated {{ f.generated_at | date: "%b %-d, %Y" }}.</strong>
+  Every failed or degraded run on record. <em>Failed</em> means no regular run that day
+  succeeded, <em>recovered same day</em> means a later run that day succeeded, and
+  <em>degraded</em> means the brief shipped with a degraded stage.
   {{ f.counts.failed | default: 0 }} failed day(s),
   {{ f.counts.backfilled | default: 0 }} backfilled,
   {{ f.counts.failed_and_backfilled | default: 0 }} repaired.
   Full detail on the <a href="{{ '/failures/' | relative_url }}">failure log</a>.
 </p>
 
-{% if f.failed_dates and f.failed_dates.size > 0 %}
-<div class="table-wrap">
+{% if f.problems and f.problems.size > 0 %}
+<div class="table-wrap table-full">
 <table class="dash-table">
-  <thead><tr><th>Date</th><th>What failed</th><th>Run</th><th>Backfilled</th><th>Fix</th></tr></thead>
+  <thead><tr><th>Date</th><th>Result</th><th>What went wrong</th><th>Run</th><th>Backfilled</th><th>Fix</th></tr></thead>
   <tbody>
-  {% for day in f.failed_dates %}
+  {% for row in f.problems %}
     <tr>
-      <td>{{ day.date }}</td>
+      <td>{{ row.date }}</td>
       <td>
-        {{ day.failed_stages | join: ", " | default: "—" }}
-        {% if day.errors.size > 0 %}<br><span class="funnel-err">{{ day.errors | join: "; " | truncate: 160 }}</span>{% endif %}
+        {% if row.kind == "recovered" %}<span class="badge badge-recovered">recovered same day</span>{% else %}<span class="badge badge-{{ row.kind }}">{{ row.kind }}</span>{% endif %}
+        {% if row.backfill %}<br><span class="card-sub">backfill run</span>{% endif %}
       </td>
-      <td>{% if day.run_url %}<a href="{{ day.run_url }}" rel="noopener">run {{ day.run_id }}</a>{% else %}—{% endif %}</td>
-      <td>{% if day.backfilled %}yes{% else %}no{% endif %}</td>
-      <td>{% if day.backfill_commit %}<a href="{{ day.backfill_commit.url }}" rel="noopener">{{ day.backfill_commit.short }}</a>{% else %}—{% endif %}</td>
+      <td class="wrap">
+        {% if row.stages.size > 0 %}{{ row.stages | join: ", " }}{% else %}not recorded{% endif %}
+        {% if row.errors.size > 0 %}<br><span class="funnel-err">{{ row.errors | join: "; " | truncate: 160 }}</span>{% endif %}
+      </td>
+      <td>{% if row.run_url %}<a href="{{ row.run_url }}" rel="noopener">{{ row.run_id | default: "run" }}</a>{% else %}{{ row.run_id }}{% endif %}</td>
+      <td>{% if row.kind == "failed" %}{% if row.backfilled %}yes{% else %}no{% endif %}{% endif %}</td>
+      <td>{% if row.backfill_commit %}<a href="{{ row.backfill_commit.url }}" rel="noopener">{{ row.backfill_commit.short }}</a>{% endif %}</td>
     </tr>
   {% endfor %}
   </tbody>
 </table>
 </div>
 {% else %}
-<p class="chart-note">No failed days recorded.</p>
+<p class="chart-note">No failed or degraded runs recorded.</p>
 {% endif %}
 
 {% if f.counts.failed_not_backfilled.size > 0 %}
@@ -82,25 +90,5 @@ permalink: /dashboard/reliability/
 {% else %}
 <p class="chart-note">No failure data yet. See the <a href="{{ '/failures/' | relative_url }}">failure log</a>.</p>
 {% endif %}
-
-<h2>Days with a recorded status</h2>
-<p class="chart-note">Days before run tracking began show as "unknown" and are omitted. Statuses are success, degraded, and failed. Days that failed before run tracking appear above, from the failure log.</p>
-<div class="table-wrap">
-<table class="dash-table">
-  <thead><tr><th>Date</th><th>Status</th><th>Failed stages</th><th>Degraded stages</th></tr></thead>
-  <tbody>
-  {% for day in d.days reversed %}
-    {% if day.status == "success" or day.status == "degraded" or day.status == "failed" %}
-    <tr>
-      <td>{{ day.date }}</td>
-      <td><span class="badge badge-{{ day.status }}">{{ day.status }}</span></td>
-      <td>{{ day.failed_stages | join: ", " | default: "—" }}</td>
-      <td>{{ day.degraded_stages | join: ", " | default: "—" }}</td>
-    </tr>
-    {% endif %}
-  {% endfor %}
-  </tbody>
-</table>
-</div>
 
 </div>

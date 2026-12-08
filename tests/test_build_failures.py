@@ -87,3 +87,49 @@ class TestBuildPayload:
         )
         assert payload["counts"]["failed"] == 1
         assert payload["failed_dates"][0]["run_url"] is None
+
+
+class TestBuildProblems:
+    def test_failed_recovered_degraded_and_gh_only(self):
+        from scripts.build_failures import build_problems
+
+        records = [
+            # Failed, then a later regular run the same day succeeded.
+            {"target_date": "2026-12-07", "run_id": "2026-12-07-024303", "status": "failed",
+             "failed_stages": ["summarize"], "errors": ["boom"]},
+            {"target_date": "2026-12-07", "run_id": "2026-12-07-112352", "status": "success"},
+            # Failed, only a later backfill run succeeded: still a failed day.
+            {"target_date": "2026-11-26", "run_id": "2026-11-26-151612", "status": "failed",
+             "failed_stages": ["translate_fa"]},
+            {"target_date": "2026-11-26", "run_id": "2026-11-27-090000", "status": "success",
+             "backfill": True},
+            {"target_date": "2026-11-23", "run_id": "2026-11-23-100000", "status": "degraded",
+             "degraded_stages": ["editorial"]},
+            {"target_date": "2026-11-22", "run_id": "2026-11-22-100000", "status": "success"},
+        ]
+        failed_dates = [{"date": "2026-11-26", "backfilled": True, "backfill_commit": {"short": "abc"}}]
+        gh = {
+            "2026-11-26": {"url": "u1", "createdAt": "2026-11-26T22:16:12Z"},
+            # No record at all (aborted before recording).
+            "2026-10-05": {"url": "u2", "createdAt": "2026-10-05T16:00:00Z"},
+        }
+        rows = build_problems(failed_dates, gh, records)
+        assert [(r["date"], r["kind"]) for r in rows] == [
+            ("2026-12-07", "recovered"),
+            ("2026-11-26", "failed"),
+            ("2026-11-23", "degraded"),
+            ("2026-10-05", "failed"),
+        ]
+        assert rows[0]["stages"] == ["summarize"] and rows[0]["errors"] == ["boom"]
+        assert rows[1]["run_url"] == "u1" and rows[1]["backfilled"] is True
+        assert rows[1]["backfill_commit"] == {"short": "abc"}
+        assert rows[2]["stages"] == ["editorial"]
+        assert rows[3]["run_url"] == "u2" and rows[3]["run_id"] == "2026-10-05-090000"
+
+    def test_gh_only_failure_recovered_by_later_run(self):
+        from scripts.build_failures import build_problems
+
+        records = [{"target_date": "2026-10-05", "run_id": "2026-10-05-120000", "status": "success"}]
+        gh = {"2026-10-05": {"url": "u", "createdAt": "2026-10-05T16:00:00Z"}}
+        rows = build_problems([], gh, records)
+        assert [r["kind"] for r in rows] == ["recovered"]

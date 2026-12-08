@@ -145,12 +145,97 @@ def fix_commits_for_date(date_str: str, limit: int = 3) -> list[dict]:
     return commits
 
 
+def _local_run_stamp(created_at: str, tz_offset_hours: int = -7) -> str | None:
+    """A GitHub run's created_at as a run_id-style local stamp (YYYY-MM-DD-HHMMSS)."""
+    try:
+        dt = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+    except (AttributeError, ValueError):
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone(timedelta(hours=tz_offset_hours))).strftime("%Y-%m-%d-%H%M%S")
+
+
+def build_problems(
+    failed_dates: list[dict],
+    failed_runs_by_date: dict[str, dict],
+    records: list[dict],
+) -> list[dict]:
+    """Every failed or degraded run, all time, newest first (pure).
+
+    One row per failed or degraded run in the run database, plus one row per
+    failed GitHub run on a date with no failed record (runs that aborted before
+    recording). ``kind`` is ``failed`` when no later regular (non-backfill) run
+    that day succeeded, ``recovered`` when one did, and ``degraded`` for runs
+    that shipped with a degraded stage. Backfill info comes from ``failed_dates``.
+    """
+    by_date = {d["date"]: d for d in failed_dates}
+    ok_runs: dict[str, list[str]] = {}
+    for rec in records:
+        if rec.get("status") in ("success", "degraded") and not rec.get("backfill"):
+            ok_runs.setdefault(rec.get("target_date"), []).append(rec.get("run_id") or "")
+
+    def recovered(date_str: str, stamp: str | None) -> bool:
+        return bool(stamp) and any(r > stamp for r in ok_runs.get(date_str, []))
+
+    def backfill_fields(date_str: str) -> dict:
+        day = by_date.get(date_str) or {}
+        return {
+            "backfilled": bool(day.get("backfilled")),
+            "backfill_commit": day.get("backfill_commit"),
+        }
+
+    rows: list[dict] = []
+    failed_record_dates: dict[str, list[dict]] = {}
+    for rec in records:
+        status = rec.get("status")
+        date_str = rec.get("target_date")
+        if status not in ("failed", "degraded") or not date_str:
+            continue
+        run_id = rec.get("run_id")
+        if status == "degraded":
+            row = {
+                "date": date_str, "run_id": run_id, "kind": "degraded",
+                "stages": rec.get("degraded_stages", []), "errors": rec.get("errors", []),
+                "run_url": None, "backfill": bool(rec.get("backfill")),
+                "backfilled": False, "backfill_commit": None,
+            }
+        else:
+            row = {
+                "date": date_str, "run_id": run_id,
+                "kind": "recovered" if recovered(date_str, run_id) else "failed",
+                "stages": rec.get("failed_stages", []), "errors": rec.get("errors", []),
+                "run_url": None, "backfill": bool(rec.get("backfill")),
+                **backfill_fields(date_str),
+            }
+            failed_record_dates.setdefault(date_str, []).append(row)
+        rows.append(row)
+
+    for date_str, run in failed_runs_by_date.items():
+        recorded = failed_record_dates.get(date_str)
+        if recorded:
+            # Link the GitHub run to the latest failed record of that date.
+            max(recorded, key=lambda r: r["run_id"] or "")["run_url"] = run.get("url")
+            continue
+        stamp = _local_run_stamp(run.get("createdAt", ""))
+        rows.append({
+            "date": date_str, "run_id": stamp,
+            "kind": "recovered" if recovered(date_str, stamp) else "failed",
+            "stages": [], "errors": [], "run_url": run.get("url"), "backfill": False,
+            **backfill_fields(date_str),
+        })
+
+    rows.sort(key=lambda r: (r["date"], r["run_id"] or ""), reverse=True)
+    return rows
+
+
 def build_payload(
     failed_runs_by_date: dict[str, dict],
     records_by_date: dict[str, dict],
     backfilled_by_date: dict[str, list[str]],
     commit_lookup,
     fix_lookup,
+    records: list[dict] | None = None,
 ) -> dict:
     """Assemble the failures view from prepared inputs (pure)."""
     failed_dates: list[dict] = []
@@ -194,6 +279,11 @@ def build_payload(
         },
         "failed_dates": failed_dates,
         "backfilled_dates": backfilled_dates,
+        "problems": build_problems(
+            failed_dates,
+            failed_runs_by_date,
+            records if records is not None else list(records_by_date.values()),
+        ),
     }
 
 
@@ -226,6 +316,7 @@ def main() -> int:
         backfilled,
         commit_lookup=commit_for_path,
         fix_lookup=fix_commits_for_date,
+        records=records,
     )
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)

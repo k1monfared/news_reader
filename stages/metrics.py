@@ -19,7 +19,7 @@ import json
 import logging
 import os
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from models import PipelineConfig
@@ -148,6 +148,22 @@ def read_audit(run_dir: str) -> dict:
     }
 
 
+def run_duration_s(rec: dict) -> float | None:
+    """Wall-clock run duration from started_at/finished_at, else the stored value.
+
+    Older records stored a duration inflated by the UTC offset (the pipeline
+    read the zoned start time as runner-local time), so the timestamps win.
+    """
+    try:
+        start = datetime.fromisoformat(rec["started_at"])
+        end = datetime.fromisoformat(rec["finished_at"])
+        if (start.tzinfo is None) == (end.tzinfo is None):
+            return round((end - start).total_seconds(), 2)
+    except (KeyError, TypeError, ValueError):
+        pass
+    return rec.get("duration_s", rec.get("total_duration_s"))
+
+
 def _stage_list(meta: dict) -> list[dict]:
     stages = meta.get("stages", {}) if isinstance(meta.get("stages"), dict) else {}
     out = []
@@ -258,7 +274,7 @@ def build_run_record(
         "backfill": bool(meta.get("backfill")),
         "started_at": meta.get("started_at"),
         "finished_at": meta.get("finished_at"),
-        "duration_s": meta.get("total_duration_s"),
+        "duration_s": run_duration_s(meta),
         "status": status,
         "failed_stages": failed,
         "degraded_stages": degraded,
@@ -718,6 +734,61 @@ def _today_from_day(day: dict) -> dict:
     }
 
 
+def build_source_history(by_date: dict[str, dict]) -> dict | None:
+    """Daily related-story counts per source, for every date since per-source data began.
+
+    "Related" is the filter stage's ``prefilter_passed`` count: stories that
+    survived the deterministic Iran-war keyword pre-filter. Uses the same run
+    per date as the rest of the dashboard (latest run for each target date).
+    Dates run from the first run that recorded per-source counts to the last
+    recorded run, one entry per calendar day. A value is ``None`` when that
+    day has no recorded run or the run did not record that source. A source
+    present in a run without a ``prefilter_passed`` count had zero related
+    stories (the filter only records non-zero counts). Sources are ordered by
+    total related stories, largest first.
+    """
+    recorded = sorted(
+        date for date, rec in by_date.items()
+        if any("prefilter_passed" in s for s in rec.get("sources") or [])
+    )
+    if not recorded:
+        return None
+    try:
+        start = datetime.strptime(recorded[0], "%Y-%m-%d")
+        end = datetime.strptime(max(by_date), "%Y-%m-%d")
+    except ValueError:
+        return None
+    dates = [
+        (start + timedelta(days=i)).strftime("%Y-%m-%d")
+        for i in range((end - start).days + 1)
+    ]
+
+    names: list[str] = []
+    for date in dates:
+        for src in (by_date.get(date) or {}).get("sources") or []:
+            name = src.get("name")
+            if name and name not in names:
+                names.append(name)
+
+    sources = []
+    for name in names:
+        related: list[int | None] = []
+        for date in dates:
+            rec = by_date.get(date)
+            src = next(
+                (s for s in (rec or {}).get("sources") or [] if s.get("name") == name),
+                None,
+            )
+            related.append(None if src is None else (src.get("prefilter_passed") or 0))
+        sources.append({
+            "name": name,
+            "related": related,
+            "total": sum(v for v in related if v is not None),
+        })
+    sources.sort(key=lambda s: (-s["total"], s["name"]))
+    return {"dates": dates, "sources": sources}
+
+
 def build_dashboard(
     records: list[dict],
     en_dir: Path,
@@ -742,9 +813,18 @@ def build_dashboard(
     elif by_date:
         today = dict(by_date[max(by_date)])
         today["recorded"] = True
+    if today is not None and today.get("recorded"):
+        today["duration_s"] = run_duration_s(today)
     elif days:
         today = _today_from_day(days[-1])
-    return {"generated_at": totals["generated_at"], "today": today, "days": days, "totals": totals}
+    source_history = build_source_history(by_date)
+    return {
+        "generated_at": totals["generated_at"],
+        "today": today,
+        "days": days,
+        "totals": totals,
+        "source_history": source_history,
+    }
 
 
 # ---------------------------------------------------------------------------
