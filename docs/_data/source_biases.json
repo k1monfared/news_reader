@@ -8307,6 +8307,26 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "War-as-sole-economic-cause",
+        "detail": "The headline attributes Qatar's wider 2027 budget deficit entirely to the Iran war hitting revenue, presenting a fiscal policy choice as a direct war casualty without other cited factors.",
+        "debias": "Note that the deficit target is a government budget decision and separate war-related revenue effects from other fiscal drivers, attributing the causal claim to the finance minister.",
+        "date_added": "2026-12-10",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ECON"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ECON"
+          }
+        ],
+        "example_text": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
+        "example_url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
+        "unbiased_text": "Qatar projects a wider 2027 budget deficit; the finance minister says public finances face their hardest period in decades"
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
@@ -24907,6 +24927,26 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "War authorship attribution",
+        "detail": "In its own voice, the outlet labels the conflict 'Trump's war with Iran', assigning personal authorship of the war to one leader rather than describing it neutrally.",
+        "debias": "Refer to the conflict neutrally as the US-Israel-Iran war, or attribute ownership language to whoever used it.",
+        "date_added": "2026-12-10",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "spending linked to President Donald Trump’s war with Iran",
+        "example_url": "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
+        "unbiased_text": "spending linked to the US-Israel-Iran war"
       }
     ]
   }
