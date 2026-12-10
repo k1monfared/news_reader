@@ -8725,6 +8725,27 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "جنگ به‌عنوان تنها علت اقتصادی",
+        "detail": "این تیتر کسری بودجه گسترده‌تر قطر در سال ۲۰۲۷ را تماماً به تأثیر جنگ ایران بر درآمدها نسبت می‌دهد و یک انتخاب سیاست مالی را بدون اشاره به عوامل دیگر، قربانی مستقیم جنگ جلوه می‌دهد.",
+        "debias": "توجه داشته باشید که هدف کسری بودجه تصمیمی در حوزه بودجه دولت است؛ اثرات درآمدی مرتبط با جنگ را از دیگر محرک‌های مالی جدا کنید و ادعای علّی را به وزیر دارایی نسبت دهید.",
+        "date_added": "2026-12-10",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ECON"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ECON"
+          }
+        ],
+        "example_text": "قطر برای سال ۲۰۲۷ کسری بودجه بزرگ‌تری را هدف گذاشته است، در حالی که جنگ ایران به درآمدها آسیب زده است",
+        "example_url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
+        "unbiased_text": "قطر کسری بودجه بزرگ‌تری برای سال ۲۰۲۷ پیش‌بینی می‌کند؛ وزیر دارایی می‌گوید مالیه عمومی با سخت‌ترین دوره خود در چند دهه گذشته روبه‌روست",
+        "pattern_en": "War-as-sole-economic-cause"
       }
     ]
   },
@@ -26087,6 +26108,27 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "انتساب مسئولیت جنگ",
+        "detail": "این رسانه با صدای خود، درگیری را «جنگ ترامپ با ایران» می‌نامد و مسئولیت شخصی جنگ را به یک رهبر نسبت می‌دهد، نه اینکه آن را بی‌طرفانه توصیف کند.",
+        "debias": "به درگیری به‌صورت بی‌طرفانه با عنوان جنگ آمریکا-اسرائیل-ایران اشاره کنید، یا زبان مالکیت را به کسی که آن را به کار برده نسبت دهید.",
+        "date_added": "2026-12-10",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "هزینه‌هایی مرتبط با جنگ رئیس‌جمهور دونالد ترامپ با ایران",
+        "example_url": "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
+        "unbiased_text": "هزینه‌هایی مرتبط با جنگ آمریکا-اسرائیل-ایران",
+        "pattern_en": "War authorship attribution"
       }
     ]
   }
