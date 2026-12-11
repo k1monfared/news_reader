@@ -1944,5 +1944,12 @@
       "recipients": 8,
       "sent_at": "2026-12-10T15:24:11Z"
     }
+  },
+  "2026-12-11": {
+    "en": {
+      "broadcast_id": "7055f7e8-100a-4b08-b0d4-b5b959eb0dfc",
+      "recipients": 8,
+      "sent_at": "2026-12-11T16:25:08Z"
+    }
   }
 }
