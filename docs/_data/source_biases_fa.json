@@ -25150,6 +25150,30 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "حکم علّی درباره رأی انتخاباتی",
+        "detail": "MEE به عنوان واقعیت بیان می‌کند که شکست‌های جمهوری‌خواهان در انتخابات میاندوره‌ای «بازتاب نارضایتی رأی‌دهندگان از درگیری بود»، و بدین ترتیب خوانشی علّی و اثبات‌نشده از رأی را به‌عنوان زمینهٔ تثبیت‌شدهٔ قطعنامهٔ اختیارات جنگی مجلس نمایندگان ارائه می‌دهد.",
+        "debias": "رأی و شکست‌های انتخاباتی پیش از آن را بدون ادعا درباره اینکه چه چیزی باعث آن‌ها شد گزارش کنید، یا هر پیوند علّی را به تحلیلگران یا نظرسنجی‌ها نسبت دهید.",
+        "date_added": "2026-12-11",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "MOTIVE"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "MOTIVE"
+          }
+        ],
+        "compared_with": [
+          "thehindu"
+        ],
+        "example_text": "هفته‌ها پس از شکست‌های همه‌جانبه جمهوری‌خواهان در انتخابات میاندوره‌ای که بازتاب نارضایتی رأی‌دهندگان از درگیری بود",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
+        "unbiased_text": "هفته‌ها پس از شکست‌های همه‌جانبه جمهوری‌خواهان در انتخابات میاندوره‌ای، در میان نارضایتی عمومی از درگیری",
+        "pattern_en": "Election mandate causal verdict"
       }
     ]
   },
