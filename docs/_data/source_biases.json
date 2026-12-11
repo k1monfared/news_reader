@@ -24011,6 +24011,29 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "Election mandate causal verdict",
+        "detail": "MEE states as fact that the Republican midterm defeats 'reflected voters' frustration with the conflict', presenting an unproven causal reading of the vote as the established backdrop to the House war-powers resolution.",
+        "debias": "Report the vote and the preceding electoral losses without asserting what drove them, or attribute any causal link to analysts or polling.",
+        "date_added": "2026-12-11",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "MOTIVE"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "MOTIVE"
+          }
+        ],
+        "compared_with": [
+          "thehindu"
+        ],
+        "example_text": "weeks after sweeping Republican defeats in midterm elections that reflected voters' frustration with the conflict",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
+        "unbiased_text": "weeks after sweeping Republican defeats in midterm elections, amid public frustration with the conflict"
       }
     ]
   },
