@@ -25174,6 +25174,27 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
         "unbiased_text": "هفته‌ها پس از شکست‌های همه‌جانبه جمهوری‌خواهان در انتخابات میاندوره‌ای، در میان نارضایتی عمومی از درگیری",
         "pattern_en": "Election mandate causal verdict"
+      },
+      {
+        "pattern": "نام‌گذاری جنگ به‌عنوان تجاوز",
+        "detail": "MEE به‌طور پیوسته این درگیری را «جنگ آمریکا و اسرائیل علیه ایران» می‌نامد و چارچوب ایران را که این جنگ را حمله‌ای تحمیل‌شده بر آن کشور می‌داند، می‌پذیرد، نه ارجاعی بی‌طرفانه به جنگ.",
+        "debias": "به‌طور بی‌طرفانه از «جنگ با ایران» یا «جنگی که در فوریه آغاز شد» استفاده کنید، به‌جای آنکه چارچوب یکی از طرف‌ها دربارهٔ آغازگری را به صدای خود رسانه منتقل کنید.",
+        "date_added": "2026-12-12",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "حدود ۵۰ درصد از ظرفیت تولید گاز که از آغاز جنگ آمریکا و اسرائیل علیه ایران در فوریه آسیب دیده بود، احیا شده است",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/50-percent-irans-gas-production-capacity-restored-after-damage-during",
+        "unbiased_text": "حدود ۵۰ درصد از ظرفیت تولید گاز که از آغاز جنگ در فوریه آسیب دیده بود، احیا شده است",
+        "pattern_en": "War-as-aggression naming"
       }
     ]
   },
