@@ -24034,6 +24034,26 @@
         "example_text": "weeks after sweeping Republican defeats in midterm elections that reflected voters' frustration with the conflict",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
         "unbiased_text": "weeks after sweeping Republican defeats in midterm elections, amid public frustration with the conflict"
+      },
+      {
+        "pattern": "War-as-aggression naming",
+        "detail": "MEE consistently names the conflict 'the US-Israeli war on Iran', adopting Iran's framing of the war as an attack waged upon it rather than a neutral reference to the war.",
+        "debias": "Refer neutrally to 'the war with Iran' or 'the war, which began in February' instead of carrying one side's framing of authorship into the outlet's own voice.",
+        "date_added": "2026-12-12",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "around 50 percent of the gas production capacity damaged since the start of the US-Israeli war on Iran in February has been restored",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/50-percent-irans-gas-production-capacity-restored-after-damage-during",
+        "unbiased_text": "around 50 percent of the gas production capacity damaged since the start of the war in February has been restored"
       }
     ]
   },
