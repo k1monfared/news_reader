@@ -25195,6 +25195,27 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/50-percent-irans-gas-production-capacity-restored-after-damage-during",
         "unbiased_text": "حدود ۵۰ درصد از ظرفیت تولید گاز که از آغاز جنگ در فوریه آسیب دیده بود، احیا شده است",
         "pattern_en": "War-as-aggression naming"
+      },
+      {
+        "pattern": "شمارش سرنگونی پهپادها با برچسب قیمت",
+        "detail": "میدل ایست آی سرنگونی گزارش‌شده را به یک تابلوی امتیاز متحرک از هواپیماهای آمریکایی منهدم‌شده با ارزش دلاری تبدیل می‌کند و یک تشدید تنش نظامی زنده را به دفتر ثبت زیان دارایی‌ها بدل می‌سازد، نه یک رخداد خطرناک.",
+        "debias": "سرنگونی را به عنوان ادعای سپاه پاسداران گزارش کنید و شمار تجمعی ادعاشده را به سپاه نسبت دهید و از ارزیابی دلاری خسارت تجهیزات صرف‌نظر کنید.",
+        "date_added": "2026-12-13",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SANIT"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SANIT"
+          }
+        ],
+        "example_text": "سپاه پاسداران در بیانیه‌ای که خبرگزاری جمهوری اسلامی منتشر کرد اعلام کرد این پنجاه‌ونهمین پهپاد MQ-9 بود که هر یک ۳۰ تا ۵۰ میلیون دلار قیمت دارد و از آغاز جنگ در فوریه سرنگون شده است.",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down",
+        "unbiased_text": "سپاه پاسداران در بیانیه‌ای که خبرگزاری جمهوری اسلامی آن را منتشر کرد اعلام کرد این پهپاد پنجاه‌ونهمین پهپادی است که به ادعای این نهاد از فوریه تاکنون سرنگون کرده است.",
+        "pattern_en": "Drone kill tally with price tags"
       }
     ]
   },
