@@ -24054,6 +24054,26 @@
         "example_text": "around 50 percent of the gas production capacity damaged since the start of the US-Israeli war on Iran in February has been restored",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/50-percent-irans-gas-production-capacity-restored-after-damage-during",
         "unbiased_text": "around 50 percent of the gas production capacity damaged since the start of the war in February has been restored"
+      },
+      {
+        "pattern": "Drone kill tally with price tags",
+        "detail": "Middle East Eye turns the reported shootdown into a running scoreboard of destroyed US aircraft valued in dollars, recasting a live military escalation as an asset-loss ledger rather than a dangerous incident.",
+        "debias": "Report the shootdown as an IRGC claim with the claimed cumulative count attributed to the IRGC, and drop the dollar valuation of hardware losses.",
+        "date_added": "2026-12-13",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SANIT"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SANIT"
+          }
+        ],
+        "example_text": "It was the 59th MQ-9 drone, which cost $30-$50 million a piece, shot down since the war began in February, the IRGC said in a statement published by the Islamic Republic News Agency.",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down",
+        "unbiased_text": "The IRGC said in a statement carried by the Islamic Republic News Agency that the drone was the 59th it claims to have shot down since February."
       }
     ]
   },
