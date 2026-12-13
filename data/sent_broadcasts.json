@@ -1958,5 +1958,12 @@
       "recipients": 8,
       "sent_at": "2026-12-12T15:37:01Z"
     }
+  },
+  "2026-12-13": {
+    "en": {
+      "broadcast_id": "9faf9fe3-3c96-47aa-b25e-d2b197075763",
+      "recipients": 8,
+      "sent_at": "2026-12-13T14:37:52Z"
+    }
   }
 }
