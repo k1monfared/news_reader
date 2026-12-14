@@ -1965,5 +1965,12 @@
       "recipients": 8,
       "sent_at": "2026-12-13T14:37:52Z"
     }
+  },
+  "2026-12-14": {
+    "en": {
+      "broadcast_id": "dbfe89d9-2043-45f2-8e1b-191a7eef127c",
+      "recipients": 8,
+      "sent_at": "2026-12-14T15:42:52Z"
+    }
   }
 }
