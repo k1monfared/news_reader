@@ -25216,6 +25216,27 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down",
         "unbiased_text": "سپاه پاسداران در بیانیه‌ای که خبرگزاری جمهوری اسلامی آن را منتشر کرد اعلام کرد این پهپاد پنجاه‌ونهمین پهپادی است که به ادعای این نهاد از فوریه تاکنون سرنگون کرده است.",
         "pattern_en": "Drone kill tally with price tags"
+      },
+      {
+        "pattern": "گیومه‌های تردیدآمیز پیرامون چارچوب‌بندی اسرائیل",
+        "detail": "MEE عبارت «تهدید ایرانی» را در تیتر خود در گیومه‌های تردیدآمیز و فاصله‌گذارنده قرار می‌دهد و بدین‌سان نسبت به توصیف اسرائیل ابراز تردید می‌کند، حتی اینکه متن خبر پیش‌تر این عبارت را به لیبرمن نسبت داده است.",
+        "debias": "گیومه‌های تردیدآمیز را از تیتر حذف کنید و بگذارید اسناد صریح در متن، توصیف را منتقل کند تا رسانه درباره چارچوب‌بندی تهدید از سوی اسرائیل موضع‌گیری تحریریه‌ای نکند.",
+        "date_added": "2026-12-15",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "وزیر دفاع جدید اسرائیل و فرستاده آمریکا درباره «تهدید ایرانی» گفت‌وگو کردند",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat",
+        "unbiased_text": "وزیر دفاع جدید اسرائیل و فرستاده آمریکا درباره ایران، غزه و همکاری امنیتی گفت‌وگو کردند",
+        "pattern_en": "Scare quotes around Israeli framing"
       }
     ]
   },
