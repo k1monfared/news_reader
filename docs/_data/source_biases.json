@@ -24074,6 +24074,26 @@
         "example_text": "It was the 59th MQ-9 drone, which cost $30-$50 million a piece, shot down since the war began in February, the IRGC said in a statement published by the Islamic Republic News Agency.",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down",
         "unbiased_text": "The IRGC said in a statement carried by the Islamic Republic News Agency that the drone was the 59th it claims to have shot down since February."
+      },
+      {
+        "pattern": "Scare quotes around Israeli framing",
+        "detail": "MEE places the phrase 'Iranian threat' in distancing scare quotes in its own headline, signaling skepticism toward Israel's characterization even though the body already attributes the wording to Lieberman.",
+        "debias": "Drop the scare quotes in the headline and let the explicit attribution in the text carry the characterization, so the outlet does not editorialize on Israel's threat framing.",
+        "date_added": "2026-12-15",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "Israel’s new defence minister, US envoy discuss ‘Iranian threat’",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat",
+        "unbiased_text": "Israel’s new defence minister, US envoy discuss Iran, Gaza and security cooperation"
       }
     ]
   },
