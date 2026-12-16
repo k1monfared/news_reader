@@ -24076,6 +24076,27 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "بازتعریف حملات به‌عنوان خطر فراگیر",
+        "detail": "متن اصلی حملات به کشتیرانی را «ریسک‌هایی» توصیف می‌کند که نفتکش‌ها «با آن روبه‌رو هستند»، در حالی که تیتر منفعلِ «نفتکش دیگری هدف اصابت قرار گرفت» مهاجم و خشونت را از قاب بیرون می‌گذارد.",
+        "debias": "تصریح کنید که نفتکش‌ها هدف حمله قرار گرفته‌اند و مسئولیت را به عامل مشخص نسبت دهید یا اشاره کنید که مسئولیت روشن نیست، به‌جای تقلیل حملات به یک خطر کلی.",
+        "date_added": "2026-12-16",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SANIT"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SANIT"
+          }
+        ],
+        "example_text": "نفتکش‌ها هنگام عبور از تنگه هرمز برای رسیدن به خریداران در اروپا و آسیا همچنان با ریسک‌هایی روبه‌رو هستند.",
+        "example_url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+        "unbiased_text": "نفتکش‌هایی که از تنگه هرمز برای رسیدن به خریداران در اروپا و آسیا عبور می‌کنند همچنان هدف اصابت قرار می‌گیرند و در معرض حمله باقی می‌مانند.",
+        "pattern_en": "Attacks recast as ambient risk"
       }
     ]
   },
@@ -24735,6 +24756,27 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "تشدید تهدید در تیتر",
+        "detail": "این تیتر هشدار منتسب به رضایی را تندتر می‌کند که تهران می‌تواند درگیری را به تهدیدی مستقیم علیه «ناوهای جنگی آمریکا» گسترش دهد؛ هدفی که در متن مقاله مشخص نشده است.",
+        "debias": "از فعل منتسب در مقاله («هشدار داد») استفاده کنید و از افزودن هدفی مشخص که متن از آن پشتیبانی نمی‌کند بپرهیزید.",
+        "date_added": "2026-12-16",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "RHET"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "RHET"
+          }
+        ],
+        "example_text": "ایران از عملیات برای شکستن محاصره دریایی آمریکا خبر داد، رضایی ناوهای جنگی آمریکا را تهدید کرد",
+        "example_url": "https://www.jpost.com/middle-east/iran-news/article-918364",
+        "unbiased_text": "ایران می‌گوید برای به چالش کشیدن محدودیت‌های دریایی آمریکا اقدام خواهد کرد؛ رضایی هشدار می‌دهد تهران می‌تواند درگیری را فراتر از منطقه گسترش دهد",
+        "pattern_en": "Headline threat escalation"
       }
     ]
   },
