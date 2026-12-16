@@ -22983,6 +22983,26 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "Attacks recast as ambient risk",
+        "detail": "The body describes attacks on shipping as 'risks' tankers 'face', while the headline's passive 'another tanker is hit' leaves the attacker and the violence out of the frame.",
+        "debias": "State that tankers have been struck and attribute responsibility or note it is unclear, rather than reducing attacks to generic risk.",
+        "date_added": "2026-12-16",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SANIT"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SANIT"
+          }
+        ],
+        "example_text": "tankers still face risks passing through the Strait of Hormuz to reach buyers in Europe and Asia.",
+        "example_url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+        "unbiased_text": "tankers passing through the Strait of Hormuz to reach buyers in Europe and Asia continue to be hit and remain exposed to attack."
       }
     ],
     "notes": "Reliable but limited conflict coverage"
@@ -23614,6 +23634,26 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "Headline threat escalation",
+        "detail": "The headline sharpens Rezaei's attributed warning that Tehran could expand the conflict into a direct threat against 'American warships', a target not specified in the article text.",
+        "debias": "Use the article's attributed verb ('warned') and avoid adding a specific target not supported by the text.",
+        "date_added": "2026-12-16",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "RHET"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "RHET"
+          }
+        ],
+        "example_text": "Iran announces operations to break US naval blockade, Rezaei threatens American warships",
+        "example_url": "https://www.jpost.com/middle-east/iran-news/article-918364",
+        "unbiased_text": "Iran says it will act to challenge US naval restrictions; Rezaei warns Tehran could expand the conflict beyond the region"
       }
     ]
   },
