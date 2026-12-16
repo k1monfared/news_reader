@@ -3,8 +3,8 @@
   "target_date": "2026-12-16",
   "status": "running",
   "started_at": "2026-12-16T12:13:54Z",
-  "updated_at": "2026-12-16T12:14:08Z",
-  "current_stage": "dedup",
+  "updated_at": "2026-12-16T12:14:11Z",
+  "current_stage": "filter",
   "total_stages": 13,
   "stages": [
     {
@@ -20,6 +20,13 @@
       "duration_s": 0.01,
       "error": null,
       "finished_at": "2026-12-16T12:14:08Z"
+    },
+    {
+      "name": "dedup",
+      "status": "completed",
+      "duration_s": 1.52,
+      "error": null,
+      "finished_at": "2026-12-16T12:14:11Z"
     }
   ]
 }
