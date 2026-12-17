@@ -24134,6 +24134,29 @@
         "example_text": "Israel’s new defence minister, US envoy discuss ‘Iranian threat’",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat",
         "unbiased_text": "Israel’s new defence minister, US envoy discuss Iran, Gaza and security cooperation"
+      },
+      {
+        "pattern": "War as sole cause of energy crisis",
+        "detail": "MEE states without attribution that Iran's winter power cuts and energy shortage are 'a result of the US war and naval blockade,' presenting the war as the sole economic cause and omitting winter demand and domestic energy mismanagement.",
+        "debias": "Note that the war and blockade are one factor among several in Iran's power cuts, alongside winter cold and domestic energy management, as France 24's framing indicates.",
+        "date_added": "2026-12-17",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ECON"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ECON"
+          }
+        ],
+        "compared_with": [
+          "france24"
+        ],
+        "example_text": "Iran announced on Wednesday two hours of scheduled daily power cuts for households amid an energy shortage during winter as a result of the US war and naval blockade on the country.",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-winter-power-cuts-address-energy-crisis",
+        "unbiased_text": "Iran announced on Wednesday two hours of scheduled daily power cuts for households amid a winter energy shortage that comes as the country faces a US naval blockade and war-related fuel constraints."
       }
     ]
   },
