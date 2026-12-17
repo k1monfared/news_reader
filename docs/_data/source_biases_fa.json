@@ -25279,6 +25279,30 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat",
         "unbiased_text": "وزیر دفاع جدید اسرائیل و فرستاده آمریکا درباره ایران، غزه و همکاری امنیتی گفت‌وگو کردند",
         "pattern_en": "Scare quotes around Israeli framing"
+      },
+      {
+        "pattern": "جنگ به‌عنوان تنها علت بحران انرژی",
+        "detail": "MEE بدون ذکر منبع می‌گوید که قطعی‌های برق زمستانی و کمبود انرژی ایران «نتیجه جنگ و محاصره دریایی آمریکا» است، و جنگ را به‌عنوان تنها علت اقتصادی معرفی می‌کند و تقاضای زمستانی و مدیریت نادرست انرژی داخلی را نادیده می‌گیرد.",
+        "debias": "توجه داشته باشید که جنگ و محاصره یکی از چند عامل در قطعی‌های برق ایران هستند، در کنار سرمای زمستان و مدیریت انرژی داخلی، چنان‌که چارچوب‌بندی France 24 نشان می‌دهد.",
+        "date_added": "2026-12-17",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ECON"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ECON"
+          }
+        ],
+        "compared_with": [
+          "france24"
+        ],
+        "example_text": "ایران روز چهارشنبه دو ساعت قطعی برق برنامه‌ریزی‌شده روزانه برای خانوارها را در میانه کمبود انرژی در زمستان در نتیجه جنگ و محاصره دریایی آمریکا علیه این کشور اعلام کرد.",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-winter-power-cuts-address-energy-crisis",
+        "unbiased_text": "ایران روز چهارشنبه دو ساعت قطعی برق برنامه‌ریزی‌شده روزانه برای خانوارها را در میانه کمبود انرژی زمستانی اعلام کرد که در شرایطی رخ می‌دهد که این کشور با محاصره دریایی آمریکا و محدودیت‌های سوخت مرتبط با جنگ روبه‌رو است.",
+        "pattern_en": "War as sole cause of energy crisis"
       }
     ]
   },
