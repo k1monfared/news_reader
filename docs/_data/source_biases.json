@@ -23654,6 +23654,26 @@
         "example_text": "Iran announces operations to break US naval blockade, Rezaei threatens American warships",
         "example_url": "https://www.jpost.com/middle-east/iran-news/article-918364",
         "unbiased_text": "Iran says it will act to challenge US naval restrictions; Rezaei warns Tehran could expand the conflict beyond the region"
+      },
+      {
+        "pattern": "US budget fight framed as Israel threat",
+        "detail": "The Jerusalem Post frames a US congressional vote on its annual defense bill primarily through the consequence for Israeli defense programs, an Israeli-audience hook placed in the headline while the underlying legislative dispute is left unexplained.",
+        "debias": "Describe the blocked defense bill as a US budget and policy fight tied to the Iran war, noting the effect on Israeli programs only as one downstream consequence among several.",
+        "date_added": "2026-12-18",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "LENS"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "LENS"
+          }
+        ],
+        "example_text": "House sinks $1.15 trillion NDAA for third time over Iran war, threatening Israel defense programs",
+        "example_url": "https://www.jpost.com/american-politics/article-918615",
+        "unbiased_text": "US House blocks $1.15 trillion defense policy bill for third time over Iran war provisions"
       }
     ]
   },
