@@ -8746,6 +8746,30 @@
         "example_url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
         "unbiased_text": "قطر کسری بودجه بزرگ‌تری برای سال ۲۰۲۷ پیش‌بینی می‌کند؛ وزیر دارایی می‌گوید مالیه عمومی با سخت‌ترین دوره خود در چند دهه گذشته روبه‌روست",
         "pattern_en": "War-as-sole-economic-cause"
+      },
+      {
+        "pattern": "اتهام محتاطانه، ضبط بهعنوان امر مسلم",
+        "detail": "تیتر خبر، ادعای ایران درباره مسلحکردن مخالفان توسط آمریکا را با احتیاط بیان میکند («تهران متهم میکند»)، اما ادعای خود ایران درباره ضبط سلاحها را بهعنوان واقعیتی مسلم گزارش میدهد، حال آنکه هر دو از یک اعلامیه واحد ایرانی سرچشمه میگیرند.",
+        "debias": "دامنه انتساب را به هر دو ادعا تعمیم دهید: بگویید ایران از ضبط سلاحها خبر داد و آمریکا را به مسلحکردن متهم کرد، نه اینکه ضبط سلاحها را تأییدشدهای مستقل تلقی کنید.",
+        "date_added": "2026-12-19",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "mee"
+        ],
+        "example_text": "جنگ ایران، پوشش زنده: تهران آمریکا را به مسلحکردن مخالفان متهم کرد و سلاحها را ضبط کرد",
+        "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+        "unbiased_text": "جنگ ایران، پوشش زنده: تهران میگوید آمریکا مخالفان را مسلح میکند و مدعی ضبط نزدیک به ۵۰۰ قبضه سلاح است",
+        "pattern_en": "Hedged Accusation, Asserted Seizure"
       }
     ]
   },
@@ -26009,6 +26033,27 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "چارچوب‌بندی دیپلماسی آلمان برای اختلال هرمز",
+        "detail": "اختلال ناشی از جنگ در ناوبری تنگه هرمز از دریچه نشست هشت‌کشوری وزیر خارجه آلمان ارائه شده است؛ به‌گونه‌ای که ابتکار دیپلماتیک برلین، به‌جای خودِ اختلال، بهانه خبری شده است.",
+        "debias": "با اختلال ناوبری هرمز و علت جنگی آن آغاز کنید، سپس نشست آلمان را به‌عنوان یکی از واکنش‌ها ذکر کنید.",
+        "date_added": "2026-12-19",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "LENS"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "LENS"
+          }
+        ],
+        "example_text": "آلمان در میان جنگ‌های اوکراین و ایران خواستار «مسیرهای دریایی امن» شد",
+        "example_url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-xml-mrss",
+        "unbiased_text": "نشست هشت‌کشوری که آلمان آن را برگزار می‌کند، به اختلال‌های آزادی ناوبری در تنگه هرمز، دریای سیاه و باب‌المندب می‌پردازد.",
+        "pattern_en": "German Diplomacy Frames Hormuz Disruption"
       }
     ]
   },
