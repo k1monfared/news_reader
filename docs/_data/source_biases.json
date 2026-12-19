@@ -8327,6 +8327,29 @@
         "example_text": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
         "example_url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
         "unbiased_text": "Qatar projects a wider 2027 budget deficit; the finance minister says public finances face their hardest period in decades"
+      },
+      {
+        "pattern": "Hedged Accusation, Asserted Seizure",
+        "detail": "The headline hedges Iran's claim about US arming ('Tehran accuses') but reports Iran's own weapons-seizure claim as an accomplished fact, even though both come from the same Iranian announcement.",
+        "debias": "Scope the attribution over both claims: say Iran announced the seizure and alleged US arming, rather than treating the seizure as independently confirmed.",
+        "date_added": "2026-12-19",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "mee"
+        ],
+        "example_text": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+        "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+        "unbiased_text": "Iran war live: Tehran says US is arming dissidents and claims seizure of nearly 500 weapons"
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
@@ -24832,6 +24855,26 @@
         "reviewed": "2026-12-07",
         "status_before_review": "suggested",
         "decline_reason": "off_topic"
+      },
+      {
+        "pattern": "German Diplomacy Frames Hormuz Disruption",
+        "detail": "The war-driven disruption to Strait of Hormuz navigation is presented through the German foreign minister's eight-nation summit, making Berlin's diplomatic initiative the news hook rather than the disruption itself.",
+        "debias": "Lead with the Hormuz navigation disruption and its war cause, then note Germany's summit as one response.",
+        "date_added": "2026-12-19",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "LENS"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "LENS"
+          }
+        ],
+        "example_text": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+        "example_url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-xml-mrss",
+        "unbiased_text": "Eight-nation summit convened by Germany addresses freedom-of-navigation disruptions in the Strait of Hormuz, Black Sea and Bab el-Mandeb"
       }
     ]
   },
