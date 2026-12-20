@@ -2000,5 +2000,12 @@
       "recipients": 8,
       "sent_at": "2026-12-19T06:08:47Z"
     }
+  },
+  "2026-12-19": {
+    "en": {
+      "broadcast_id": "faeb1704-df44-4442-9516-df120d1e93da",
+      "recipients": 8,
+      "sent_at": "2026-12-20T06:06:21Z"
+    }
   }
 }
