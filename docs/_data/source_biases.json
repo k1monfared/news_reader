@@ -23697,6 +23697,26 @@
         "example_text": "House sinks $1.15 trillion NDAA for third time over Iran war, threatening Israel defense programs",
         "example_url": "https://www.jpost.com/american-politics/article-918615",
         "unbiased_text": "US House blocks $1.15 trillion defense policy bill for third time over Iran war provisions"
+      },
+      {
+        "pattern": "Hypothetical capability as headline",
+        "detail": "The headline elevates an unconfirmed intelligence assessment of an Iranian radiological ('dirty bomb') and chemical threat to Washington as top-line news, giving a speculative capability the weight of an established threat.",
+        "debias": "Frame it as an attributed, unverified intelligence assessment and note that no public evidence or Iranian response is cited, rather than presenting the threat capability as the headline fact.",
+        "date_added": "2026-12-20",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SPEC"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SPEC"
+          }
+        ],
+        "example_text": "Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report",
+        "example_url": "https://www.jpost.com/international/article-918708",
+        "unbiased_text": "Report: Israeli intelligence shared with the US an assessment alleging a possible Iranian radiological or chemical threat to Washington; the claim is unverified and no Iranian response is cited."
       }
     ]
   },
