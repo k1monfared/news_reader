@@ -8350,6 +8350,29 @@
         "example_text": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
         "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
         "unbiased_text": "Iran war live: Tehran says US is arming dissidents and claims seizure of nearly 500 weapons"
+      },
+      {
+        "pattern": "Unattributed suspect in headline",
+        "detail": "Al Jazeera's headline states 'Israel suspected' and labels the victim a 'scientist', while the accompanying text attributes only the phrase 'targeted assassination' to unnamed Iranian officials and names no suspect or source for the suspicion.",
+        "debias": "Say that Iran is investigating the killing of two people outside Tehran and that no source has publicly accused Israel, keeping any suspicion explicitly attributed.",
+        "date_added": "2026-12-21",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "thehindu"
+        ],
+        "example_text": "Israel suspected in Iranian scientist assassination",
+        "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+        "unbiased_text": "Iranian officials investigate killing of two people outside Tehran, which they call an assassination"
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
@@ -24220,6 +24243,29 @@
         "example_text": "Iran announced on Wednesday two hours of scheduled daily power cuts for households amid an energy shortage during winter as a result of the US war and naval blockade on the country.",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-winter-power-cuts-address-energy-crisis",
         "unbiased_text": "Iran announced on Wednesday two hours of scheduled daily power cuts for households amid a winter energy shortage that comes as the country faces a US naval blockade and war-related fuel constraints."
+      },
+      {
+        "pattern": "'Naval blockade' as settled fact",
+        "detail": "MEE adopts the legally loaded term 'naval blockade' for US measures against Iran as established fact in its own voice, a characterization that frames the measures as an act of war rather than sanctions or interdiction.",
+        "debias": "Describe the measures neutrally as US sanctions and naval restrictions affecting Iranian exports, and attribute 'blockade' to whoever uses it.",
+        "date_added": "2026-12-21",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "compared_with": [
+          "aljazeera"
+        ],
+        "example_text": "Iran is facing a US naval blockade that has affected its export capabilities",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+        "unbiased_text": "Iran is facing US sanctions and naval restrictions that have affected its export capabilities"
       }
     ]
   },
