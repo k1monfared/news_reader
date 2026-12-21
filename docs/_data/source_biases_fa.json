@@ -8770,6 +8770,30 @@
         "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
         "unbiased_text": "جنگ ایران، پوشش زنده: تهران میگوید آمریکا مخالفان را مسلح میکند و مدعی ضبط نزدیک به ۵۰۰ قبضه سلاح است",
         "pattern_en": "Hedged Accusation, Asserted Seizure"
+      },
+      {
+        "pattern": "مظنون بدون منبع در تیتر",
+        "detail": "تیتر الجزیره می‌گوید «اسرائیل مظنون است» و قربانی را «دانشمند» می‌نامد، در حالی که متن همراه فقط عبارت «ترور هدفمند» را به مقامات ناشناس ایرانی نسبت می‌دهد و هیچ مظنون یا منبعی برای این ظن نام نمی‌برد.",
+        "debias": "بگویید ایران در حال بررسی قتل دو نفر در بیرون تهران است و هیچ منبعی علناً اسرائیل را متهم نکرده است، و هرگونه ظن را به‌صراحت به منبع آن نسبت دهید.",
+        "date_added": "2026-12-21",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "thehindu"
+        ],
+        "example_text": "اسرائیل مظنون به ترور دانشمند ایرانی",
+        "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+        "unbiased_text": "مقامات ایرانی قتل دو نفر در بیرون تهران را که آن را ترور می‌نامند بررسی می‌کنند",
+        "pattern_en": "Unattributed suspect in headline"
       }
     ]
   },
@@ -25369,6 +25393,30 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-winter-power-cuts-address-energy-crisis",
         "unbiased_text": "ایران روز چهارشنبه دو ساعت قطعی برق برنامه‌ریزی‌شده روزانه برای خانوارها را در میانه کمبود انرژی زمستانی اعلام کرد که در شرایطی رخ می‌دهد که این کشور با محاصره دریایی آمریکا و محدودیت‌های سوخت مرتبط با جنگ روبه‌رو است.",
         "pattern_en": "War as sole cause of energy crisis"
+      },
+      {
+        "pattern": "«محاصره دریایی» به‌عنوان واقعیت مسلم",
+        "detail": "MEE اصطلاح حقوقی‌بار «محاصره دریایی» را برای اقدامات آمریکا علیه ایران به‌عنوان واقعیتی مسلم و با صدای خود به کار می‌ببرد؛ توصیفی که این اقدامات را به‌جای تحریم یا توقیف دریایی، عملی جنگی قالب می‌زند.",
+        "debias": "اقدامات را به‌طور بی‌طرفانه به‌عنوان تحریم‌های آمریکا و محدودیت‌های دریایی مؤثر بر صادرات ایران توصیف کنید و کاربرد «محاصره» را به هر کسی که آن را به کار می‌برد نسبت دهید.",
+        "date_added": "2026-12-21",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "compared_with": [
+          "aljazeera"
+        ],
+        "example_text": "ایران با محاصره دریایی آمریکا روبه‌روست که توان صادراتی آن را تحت تأثیر قرار داده است",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+        "unbiased_text": "ایران با تحریم‌ها و محدودیت‌های دریایی آمریکا روبه‌روست که توان صادراتی آن را تحت تأثیر قرار داده است",
+        "pattern_en": "'Naval blockade' as settled fact"
       }
     ]
   },
