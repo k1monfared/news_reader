@@ -24266,6 +24266,29 @@
         "example_text": "Iran is facing a US naval blockade that has affected its export capabilities",
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
         "unbiased_text": "Iran is facing US sanctions and naval restrictions that have affected its export capabilities"
+      },
+      {
+        "pattern": "Unverified claim asserted in headline",
+        "detail": "MEE's headline states the UAE's 'role in US war' as established fact, while the underlying claim comes from a single ex-commander and the body offers no verification caveat.",
+        "debias": "Attribute the UAE's alleged role to the ex-commander's claim and note it remains unverified and uncorroborated by the UAE.",
+        "date_added": "2026-12-22",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "euronews"
+        ],
+        "example_text": "Iran will refer UAE to UN Security Council over role in US war",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
+        "unbiased_text": "Iran says it will refer UAE to UN Security Council over ex-commander's unverified claim of a role in US attacks on Iran"
       }
     ]
   },
@@ -25222,6 +25245,29 @@
         "example_text": "spending linked to President Donald Trump’s war with Iran",
         "example_url": "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
         "unbiased_text": "spending linked to the US-Israel-Iran war"
+      },
+      {
+        "pattern": "Passive crossfire euphemism for attacks",
+        "detail": "The Hindu describes Gulf states as 'caught in the crossfire', a euphemism that removes Iran as the party striking them, in contrast to outlets that name the attacker.",
+        "debias": "Name Iran as the party launching missiles and drones at Gulf states hosting US facilities rather than casting the Gulf as a passive bystander.",
+        "date_added": "2026-12-22",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "compared_with": [
+          "aljazeera"
+        ],
+        "example_text": "has seen the Gulf states caught in the crossfire, with American military facilities and energy installations on their territory targeted",
+        "example_url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
+        "unbiased_text": "has drawn Gulf states into the fighting, with Iranian missiles and drones targeting American military facilities and energy installations on their territory"
       }
     ]
   }
