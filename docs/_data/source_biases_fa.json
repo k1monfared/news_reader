@@ -25417,6 +25417,30 @@
         "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
         "unbiased_text": "ایران با تحریم‌ها و محدودیت‌های دریایی آمریکا روبه‌روست که توان صادراتی آن را تحت تأثیر قرار داده است",
         "pattern_en": "'Naval blockade' as settled fact"
+      },
+      {
+        "pattern": "ادعای تأییدنشده بهعنوان واقعیت در تیتر",
+        "detail": "تیتر MEE نقش امارات در «جنگ آمریکا» را بهعنوان واقعیت مسلم بیان میکند، در حالی که ادعای زیربنایی از یک فرمانده سابق است و متن اصلی هیچ هشدار یا احتیاطی درباره تأییدنشده بودن آن ارائه نمیدهد.",
+        "debias": "نقش ادعایی امارات را به ادعای فرمانده سابق نسبت دهید و یادآوری کنید که این ادعا تأییدنشده است و امارات آن را تأیید نکرده است.",
+        "date_added": "2026-12-22",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "euronews"
+        ],
+        "example_text": "ایران امارات را به دلیل نقش در جنگ آمریکا به شورای امنیت سازمان ملل ارجاع میدهد",
+        "example_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
+        "unbiased_text": "ایران میگوید امارات را به دلیل ادعای تأییدنشده یک فرمانده سابق درباره نقش در حملات آمریکا به ایران، به شورای امنیت سازمان ملل ارجاع میدهد",
+        "pattern_en": "Unverified claim asserted in headline"
       }
     ]
   },
@@ -26417,6 +26441,30 @@
         "example_url": "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
         "unbiased_text": "هزینه‌هایی مرتبط با جنگ آمریکا-اسرائیل-ایران",
         "pattern_en": "War authorship attribution"
+      },
+      {
+        "pattern": "حسن تعبیر منفعلانهٔ «گرفتار در آتش متقابل» برای حملات",
+        "detail": "The Hindu کشورهای خلیج فارس را «گرفتار در آتش متقابل» توصیف می‌کند؛ این حسن تعبیری است که ایران را به‌عنوان طرف حمله‌کننده حذف می‌کند، برخلاف رسانه‌هایی که مهاجم را نام می‌برند.",
+        "debias": "ایران را به‌عنوان طرفی که موشک و پهپاد به سوی کشورهای خلیج فارسِ میزبان تأسیسات آمریکا پرتاب می‌کند نام ببرید، نه اینکه خلیج فارس را تماشاگر منفعل جلوه دهید.",
+        "date_added": "2026-12-22",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "compared_with": [
+          "aljazeera"
+        ],
+        "example_text": "شاهد گرفتار شدن کشورهای خلیج فارس در آتش متقابل بوده است، در حالی که تأسیسات نظامی آمریکا و تأسیسات انرژی در قلمرو آن‌ها هدف قرار گرفته‌اند",
+        "example_url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
+        "unbiased_text": "کشورهای خلیج فارس را به درگیری کشانده است، در حالی که موشک‌ها و پهپادهای ایرانی تأسیسات نظامی آمریکا و تأسیسات انرژی در قلمرو آن‌ها را هدف قرار می‌دهند",
+        "pattern_en": "Passive crossfire euphemism for attacks"
       }
     ]
   }
