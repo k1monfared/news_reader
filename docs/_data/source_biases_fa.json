@@ -24867,6 +24867,31 @@
         "example_url": "https://www.jpost.com/international/article-918708",
         "unbiased_text": "گزارش: اطلاعات اسرائیل ارزیابی‌ای را با آمریکا به اشتراک گذاشت که مدعی تهدید احتمالی رادیولوژیکی یا شیمیایی ایران علیه واشنگتن است؛ این ادعا تأییدنشده است و هیچ پاسخ ایرانی نقل نشده است.",
         "pattern_en": "Hypothetical capability as headline"
+      },
+      {
+        "pattern": "طرح ادعای مقام رسمی بهعنوان واقعیت",
+        "detail": "Jpost روایت آیزنکوت از یک تصمیم مشترک آمریکا و اسرائیل برای جلوگیری از توسعه سلاحهای شیمیایی توسط ایران را با صدای خود و در تیتر خبر، بهعنوان واقعیتی آشکارشده ارائه میکند، بدون آنکه تأییدیه آمریکا وجود داشته باشد.",
+        "debias": "این تصمیم مشترک را تنها به آیزنکوت نسبت دهید و یادآوری کنید که واشینگتن آن را تأیید نکرده بود.",
+        "date_added": "2026-12-23",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "france24",
+          "thehindu"
+        ],
+        "example_text": "نخستوزیر گفت که از نتانیاهو درباره توافقش با ترامپ توضیح خواهد خواست و در همان حال از تصمیم مشترک آمریکا و اسرائیل برای جلوگیری از توسعه سلاحهای شیمیایی توسط ایران خبر داد.",
+        "example_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919075",
+        "unbiased_text": "آیزنکوت گفت اسرائیل و آمریکا توافق کردهاند از توسعه سلاحهای شیمیایی توسط ایران جلوگیری کنند؛ هیچ تأیید فوری از سوی آمریکا درباره این ادعا وجود نداشت.",
+        "pattern_en": "Official claim asserted as fact"
       }
     ]
   },
@@ -26465,6 +26490,27 @@
         "example_url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
         "unbiased_text": "کشورهای خلیج فارس را به درگیری کشانده است، در حالی که موشک‌ها و پهپادهای ایرانی تأسیسات نظامی آمریکا و تأسیسات انرژی در قلمرو آن‌ها را هدف قرار می‌دهند",
         "pattern_en": "Passive crossfire euphemism for attacks"
+      },
+      {
+        "pattern": "واژگان محاصره‌کننده پذیرفته شده است",
+        "detail": "تیتر خودِ روزنامه The Hindu اقدام بازدارنده ایالات متحده را با اصطلاحات محاصره‌کننده چارچوب‌بندی می‌کند و آن را «محاصره بنادر ایران» می‌نامد که کشتی «تلاش کرد آن را نقض کند»؛ این چارچوب‌بندی محاصره را طبیعی جلوه می‌دهد و کشتی را ناقض محسوب می‌کند.",
+        "debias": "این رویداد را به‌شکلی بی‌طرفانه توصیف کنید: عملیات ایالات متحده برای از کار انداختن یک کشتی که پس از خروج از بندرعباس کوشید از نیروهای آمریکایی بگریزد.",
+        "date_added": "2026-12-23",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "آمریکا می‌گوید کشتی‌ای را که تلاش کرد محاصره بنادر ایران را نقض کند از کار انداخت",
+        "example_url": "https://www.thehindu.com/news/international/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade/article71847829.ece",
+        "unbiased_text": "آمریکا می‌گوید کشتی‌ای را که کوشید از محاصره بنادر ایران بگریزد از کار انداخت",
+        "pattern_en": "Blockader's vocabulary adopted"
       }
     ]
   }
