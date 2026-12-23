@@ -3,8 +3,8 @@
   "target_date": "2026-12-23",
   "status": "running",
   "started_at": "2026-12-23T07:03:38Z",
-  "updated_at": "2026-12-23T07:14:58Z",
-  "current_stage": "translate_fa",
+  "updated_at": "2026-12-23T07:15:46Z",
+  "current_stage": "mailer",
   "total_stages": 13,
   "stages": [
     {
@@ -83,6 +83,13 @@
       "duration_s": 1.6,
       "error": null,
       "finished_at": "2026-12-23T07:14:58Z"
+    },
+    {
+      "name": "translate_fa",
+      "status": "completed",
+      "duration_s": 46.46,
+      "error": null,
+      "finished_at": "2026-12-23T07:15:46Z"
     }
   ]
 }
