@@ -23740,6 +23740,30 @@
         "example_text": "Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report",
         "example_url": "https://www.jpost.com/international/article-918708",
         "unbiased_text": "Report: Israeli intelligence shared with the US an assessment alleging a possible Iranian radiological or chemical threat to Washington; the claim is unverified and no Iranian response is cited."
+      },
+      {
+        "pattern": "Official claim asserted as fact",
+        "detail": "Jpost presents Eisenkot's account of a joint US-Israel decision to block Iran's chemical weapons development as a revealed fact in its own voice and headline, with no US confirmation.",
+        "debias": "Attribute the joint decision to Eisenkot alone and note that Washington had not confirmed it.",
+        "date_added": "2026-12-23",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "france24",
+          "thehindu"
+        ],
+        "example_text": "The prime minister said he would seek clarification from Netanyahu on his agreement with Trump, while revealing a joint US-Israel decision to prevent Iran from developing chemical weapons.",
+        "example_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919075",
+        "unbiased_text": "Eisenkot said Israel and the US had agreed to prevent Iran from developing chemical weapons; there was no immediate US confirmation of the claim."
       }
     ]
   },
@@ -25268,6 +25292,26 @@
         "example_text": "has seen the Gulf states caught in the crossfire, with American military facilities and energy installations on their territory targeted",
         "example_url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
         "unbiased_text": "has drawn Gulf states into the fighting, with Iranian missiles and drones targeting American military facilities and energy installations on their territory"
+      },
+      {
+        "pattern": "Blockader's vocabulary adopted",
+        "detail": "The Hindu's own headline frames the US interdiction in the blockader's terms, calling it an 'Iran ports blockade' that the vessel 'tried to violate', which naturalizes the blockade and casts the ship as a violator.",
+        "debias": "Describe the incident neutrally as a US operation to disable a ship that tried to evade US forces after leaving Bandar Abbas.",
+        "date_added": "2026-12-23",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "US says it disabled ship that tried to violate Iran ports blockade",
+        "example_url": "https://www.thehindu.com/news/international/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade/article71847829.ece",
+        "unbiased_text": "US says it disabled a ship that tried to evade its blockade of Iranian ports"
       }
     ]
   }
