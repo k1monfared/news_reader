@@ -8794,6 +8794,27 @@
         "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
         "unbiased_text": "مقامات ایرانی قتل دو نفر در بیرون تهران را که آن را ترور می‌نامند بررسی می‌کنند",
         "pattern_en": "Unattributed suspect in headline"
+      },
+      {
+        "pattern": "بیش‌نمایی دراماتیک نبرد در تیتر لایووبلاگ",
+        "detail": "تیتر لایووبلاگ عبارت دراماتیک «در حالی که نبرد شعله می‌کشد» را می‌افزاید و لحن یک گزارش معمول درباره رهگیری عربستان و ادعاهای حوثی‌ها را داغ‌تر می‌کند.",
+        "debias": "عبارت دراماتیک را حذف کنید و رهگیری گزارش‌شده و حملات ادعایی حوثی‌ها را به‌سادگی بیان کنید.",
+        "date_added": "2026-12-24",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "RHET"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "RHET"
+          }
+        ],
+        "example_text": "جنگ ایران لایو: عربستان موشک و پهپاد حوثی‌ها را در حالی که نبرد شدت گرفته سرنگون کرد",
+        "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+        "unbiased_text": "جنگ ایران لایو: عربستان می‌گوید موشک و پهپادهای حوثی را سرنگون کرده است؛ این گروه مدعی حملاتی به سه تأسیسات انرژی است",
+        "pattern_en": "Liveblog combat drama inflation"
       }
     ]
   },
@@ -24145,6 +24166,27 @@
         "example_url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
         "unbiased_text": "نفتکش‌هایی که از تنگه هرمز برای رسیدن به خریداران در اروپا و آسیا عبور می‌کنند همچنان هدف اصابت قرار می‌گیرند و در معرض حمله باقی می‌مانند.",
         "pattern_en": "Attacks recast as ambient risk"
+      },
+      {
+        "pattern": "برجسته‌سازی منبع ناشناس یک‌طرفه",
+        "detail": "تیتر خبر، طرح تشدید تنش حزب‌الله را تنها بر پایه «منابعی نزدیک به حزب‌الله» که نامشان ذکر نشده به‌عنوان خبر ارائه می‌کند، بدون هیچ راستی‌آزمایی مستقل یا پاسخ رسمی اسرائیل/لبنان در چارچوب خبر.",
+        "debias": "ادعای تشدید تنش را به منابع ناشناس نزدیک به حزب‌الله نسبت دهید و یادآوری کنید که این ادعا تأییدنشده است و مقام‌های اسرائیلی یا لبنانی آن را تأیید نکرده‌اند.",
+        "date_added": "2026-12-24",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "example_text": "منابع به Euronews می‌گویند حزب‌الله در میانه هشدارهای اسرائیل در پی تشدید بیشتر تنش است",
+        "example_url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
+        "unbiased_text": "منابعی نزدیک به حزب‌الله به Euronews می‌گویند این گروه بسیج شده و ممکن است تنش را بیشتر کند؛ این ادعا تأییدنشده است و هیچ پاسخ رسمی از سوی اسرائیل یا لبنان ذکر نشده است.",
+        "pattern_en": "Single-side anonymous sourcing elevated"
       }
     ]
   },
