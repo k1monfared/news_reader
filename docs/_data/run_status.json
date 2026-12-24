@@ -3,8 +3,8 @@
   "target_date": "2026-12-24",
   "status": "running",
   "started_at": "2026-12-24T07:17:23Z",
-  "updated_at": "2026-12-24T07:22:53Z",
-  "current_stage": "mailer",
+  "updated_at": "2026-12-24T07:22:58Z",
+  "current_stage": null,
   "total_stages": 13,
   "stages": [
     {
@@ -90,6 +90,13 @@
       "duration_s": 41.54,
       "error": null,
       "finished_at": "2026-12-24T07:22:53Z"
+    },
+    {
+      "name": "mailer",
+      "status": "completed",
+      "duration_s": 3.65,
+      "error": null,
+      "finished_at": "2026-12-24T07:22:58Z"
     }
   ]
 }
