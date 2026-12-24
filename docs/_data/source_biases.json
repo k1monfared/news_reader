@@ -8373,6 +8373,26 @@
         "example_text": "Israel suspected in Iranian scientist assassination",
         "example_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
         "unbiased_text": "Iranian officials investigate killing of two people outside Tehran, which they call an assassination"
+      },
+      {
+        "pattern": "Liveblog combat drama inflation",
+        "detail": "The liveblog headline appends the dramatizing clause 'as fighting rages', raising the temperature of a routine update on a Saudi interception and Houthi claims.",
+        "debias": "Drop the dramatic clause and state the reported interception and the Houthis' claimed attacks plainly.",
+        "date_added": "2026-12-24",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "RHET"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "RHET"
+          }
+        ],
+        "example_text": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
+        "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+        "unbiased_text": "Iran war live: Saudi Arabia says it downed a Houthi missile and drones; the group claims attacks on three energy sites"
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
@@ -23049,6 +23069,26 @@
         "example_text": "tankers still face risks passing through the Strait of Hormuz to reach buyers in Europe and Asia.",
         "example_url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
         "unbiased_text": "tankers passing through the Strait of Hormuz to reach buyers in Europe and Asia continue to be hit and remain exposed to attack."
+      },
+      {
+        "pattern": "Single-side anonymous sourcing elevated",
+        "detail": "The headline presents a Hezbollah escalation plan as news on the strength of unnamed 'sources close to Hezbollah' alone, with no independent verification or Israeli/Lebanese official response in the framing.",
+        "debias": "Attribute the escalation claim to unnamed pro-Hezbollah sources and note that it is unverified and not confirmed by Israeli or Lebanese officials.",
+        "date_added": "2026-12-24",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "example_text": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+        "example_url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
+        "unbiased_text": "Sources close to Hezbollah tell Euronews the group has mobilised and could escalate further; the claim is unverified and no Israeli or Lebanese official response is cited."
       }
     ],
     "notes": "Reliable but limited conflict coverage"
