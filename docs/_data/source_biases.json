@@ -23804,6 +23804,26 @@
         "example_text": "The prime minister said he would seek clarification from Netanyahu on his agreement with Trump, while revealing a joint US-Israel decision to prevent Iran from developing chemical weapons.",
         "example_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919075",
         "unbiased_text": "Eisenkot said Israel and the US had agreed to prevent Iran from developing chemical weapons; there was no immediate US confirmation of the claim."
+      },
+      {
+        "pattern": "Adversary title adopted unattributed",
+        "detail": "The headline presents an Israeli designation of the slain Iranian as a plain, unqualified identifier, with no attribution of who applied the label or who carried out the killing.",
+        "debias": "Attribute the job title to the party that asserted it and state who claimed responsibility for the strike.",
+        "date_added": "2026-12-25",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "example_text": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
+        "example_url": "https://www.jpost.com/israel-news/defense-news/article-919321",
+        "unbiased_text": "After an Iranian described by Israel as its chemical weapons chief was killed, Liberman says: 'We will do what needs to be done'"
       }
     ]
   },
