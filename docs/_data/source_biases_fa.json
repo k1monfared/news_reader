@@ -8815,6 +8815,27 @@
         "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
         "unbiased_text": "جنگ ایران لایو: عربستان می‌گوید موشک و پهپادهای حوثی را سرنگون کرده است؛ این گروه مدعی حملاتی به سه تأسیسات انرژی است",
         "pattern_en": "Liveblog combat drama inflation"
+      },
+      {
+        "pattern": "تیتر ادعا را قطعی بیان می‌کند، متن آن را مشروط می‌کند",
+        "detail": "تیتر Al Jazeera این را به‌عنوان واقعیتی مسلم بیان می‌کند که اسرائیل رئیس ستاد حزب‌الله را کشته است، در حالی که متن همراه همان ادعا را به ارتش اسرائیل نسبت می‌دهد («ادعا می‌کند»)؛ بنابراین خوانندگانی که تنها تیتر را می‌بینند با ادعای بی‌قید و شرط ارتش اسرائیل روبه‌رو می‌شوند.",
+        "debias": "کشتن را در خود تیتر به ادعای ارتش اسرائیل نسبت دهید («اسرائیل می‌گوید ... را کشته است») و یادآور شوید که حزب‌الله آن را تأیید نکرده است.",
+        "date_added": "2026-12-27",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "example_text": "جنگ ایران، پوشش زنده: اسرائیل رئیس ستاد حزب‌الله را در حمله‌ای نزدیک بیروت کشت",
+        "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+        "unbiased_text": "جنگ ایران، پوشش زنده: اسرائیل می‌گوید رئیس ستاد حزب‌الله را در حمله‌ای نزدیک بیروت کشته است",
+        "pattern_en": "Headline asserts claim, body hedges"
       }
     ]
   },
