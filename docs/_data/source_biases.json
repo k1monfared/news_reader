@@ -8393,6 +8393,26 @@
         "example_text": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
         "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
         "unbiased_text": "Iran war live: Saudi Arabia says it downed a Houthi missile and drones; the group claims attacks on three energy sites"
+      },
+      {
+        "pattern": "Headline asserts claim, body hedges",
+        "detail": "Al Jazeera's headline states as settled fact that Israel killed the Hezbollah chief of staff, while the accompanying text attributes the same claim to Israel's military ('claims'), so readers of the headline alone receive an unhedged IDF assertion.",
+        "debias": "Attribute the killing to the IDF claim in the headline itself ('Israel says it killed...') and note that Hezbollah has not confirmed.",
+        "date_added": "2026-12-27",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "example_text": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+        "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+        "unbiased_text": "Iran war live: Israel says it killed Hezbollah chief of staff in strike near Beirut"
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
