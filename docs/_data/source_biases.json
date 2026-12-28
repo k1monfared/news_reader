@@ -25392,6 +25392,26 @@
         "example_text": "US says it disabled ship that tried to violate Iran ports blockade",
         "example_url": "https://www.thehindu.com/news/international/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade/article71847829.ece",
         "unbiased_text": "US says it disabled a ship that tried to evade its blockade of Iranian ports"
+      },
+      {
+        "pattern": "Unattributed hidden-stockpile insinuation",
+        "detail": "The report states in its own voice that near-weapons-grade uranium 'remains unaccounted for', insinuating a concealed Iranian capability without attributing the finding to the IAEA or any named body.",
+        "debias": "Attribute the unaccounted-for material claim to the specific body that assessed it (e.g., the IAEA) and avoid implying deliberate concealment beyond what that body has said.",
+        "date_added": "2026-12-28",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SPEC"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SPEC"
+          }
+        ],
+        "example_text": "Tehran has not disclosed what happened to its stock of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+        "example_url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+        "unbiased_text": "Iran has not disclosed the status of its highly enriched uranium stock; the IAEA has said material close to weapons grade remains unaccounted for."
       }
     ]
   }
