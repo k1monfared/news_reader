@@ -26595,6 +26595,27 @@
         "example_url": "https://www.thehindu.com/news/international/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade/article71847829.ece",
         "unbiased_text": "آمریکا می‌گوید کشتی‌ای را که کوشید از محاصره بنادر ایران بگریزد از کار انداخت",
         "pattern_en": "Blockader's vocabulary adopted"
+      },
+      {
+        "pattern": "تلویح به ذخیره پنهان بدون انتساب منبع",
+        "detail": "این گزارش به زبان خود می‌گوید که اورانیوم نزدیک به درجه تسلیحاتی «نامشخص» باقی مانده است و بدون انتساب این یافته به آژانس بین‌المللی انرژی اتمی یا هیچ نهاد نام‌برده‌شده‌ای، توانمندی پنهان ایرانی را تلویح می‌کند.",
+        "debias": "ادعای مواد نامشخص را به نهاد مشخصی که آن را ارزیابی کرده است (مثلاً آژانس بین‌المللی انرژی اتمی) منتسب کنید و از تلویح پنهان‌کاری عمدی فراتر از آنچه آن نهاد گفته است بپرهیزید.",
+        "date_added": "2026-12-28",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SPEC"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SPEC"
+          }
+        ],
+        "example_text": "تهران فاش نکرده است که چه بر سر ذخیره اورانیوم غنی‌شده‌اش آمده است؛ ذخیره‌ای که شامل موادی نزدیک به درجه تسلیحاتی بود که همچنان نامشخص باقی مانده است",
+        "example_url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+        "unbiased_text": "ایران وضعیت ذخیره اورانیوم غنی‌شده خود را فاش نکرده است؛ آژانس بین‌المللی انرژی اتمی گفته است موادی نزدیک به درجه تسلیحاتی همچنان نامشخص باقی مانده است.",
+        "pattern_en": "Unattributed hidden-stockpile insinuation"
       }
     ]
   }
