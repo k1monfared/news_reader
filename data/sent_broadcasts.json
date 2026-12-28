@@ -2056,5 +2056,12 @@
       "recipients": 8,
       "sent_at": "2026-12-27T07:07:21Z"
     }
+  },
+  "2026-12-28": {
+    "en": {
+      "broadcast_id": "e06c2b55-6c7f-4299-a2d0-1ac39f8984bc",
+      "recipients": 8,
+      "sent_at": "2026-12-28T08:00:20Z"
+    }
   }
 }
