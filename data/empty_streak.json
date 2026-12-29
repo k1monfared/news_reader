@@ -1,6 +1,6 @@
 {
   "consecutive_empty": 0,
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "last_empty_date": "2026-11-26",
   "notifications_sent": [],
   "stopped": false,
@@ -1087,6 +1087,11 @@
     },
     {
       "date": "2026-12-28",
+      "empty": false,
+      "consecutive": 0
+    },
+    {
+      "date": "2026-12-29",
       "empty": false,
       "consecutive": 0
     }
