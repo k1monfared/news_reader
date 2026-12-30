@@ -8413,6 +8413,29 @@
         "example_text": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
         "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
         "unbiased_text": "Iran war live: Israel says it killed Hezbollah chief of staff in strike near Beirut"
+      },
+      {
+        "pattern": "Deployment rationale stated as fact",
+        "detail": "Al Jazeera's brief presents South Korea's stated purpose for extending its naval mandate ('to aid ship transits') as plain fact while reducing Iran's objection to a bare warning with no substance, unlike MEE, which quotes Tehran's actual accusation.",
+        "debias": "Attribute the 'aid ship transits' rationale to Seoul as its stated justification and include Iran's stated objection to the deployment.",
+        "date_added": "2026-12-30",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "mee"
+        ],
+        "example_text": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+        "example_url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+        "unbiased_text": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman, a move Seoul says is meant to protect shipping; Iran condemned the decision as a violation of international law."
       }
     ],
     "notes": "Generally reliable on facts, but editorializes framing"
@@ -25412,6 +25435,26 @@
         "example_text": "Tehran has not disclosed what happened to its stock of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
         "example_url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
         "unbiased_text": "Iran has not disclosed the status of its highly enriched uranium stock; the IAEA has said material close to weapons grade remains unaccounted for."
+      },
+      {
+        "pattern": "Iraqi order framed as US-driven",
+        "detail": "In its own voice, The Hindu casts the Iraqi prime minister's order to dismantle a Tehran-aligned brigade as a function of US pressure, without attributing the pressure claim or stating Baghdad's own stated rationale.",
+        "debias": "Report the Iraqi order on its own terms and attribute any US pressure to named officials or documents rather than asserting it as context.",
+        "date_added": "2026-12-30",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "MOTIVE"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "MOTIVE"
+          }
+        ],
+        "example_text": "The order is the latest move against a Tehran-backed faction as the United States pressures Iraq to curb Iranian influence and rein in such groups in the country.",
+        "example_url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+        "unbiased_text": "The order targets an Iran-aligned militia; US officials have pressed Baghdad to curb such groups, though Iraqi officials described the move in their own terms."
       }
     ]
   }
