@@ -8836,6 +8836,30 @@
         "example_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
         "unbiased_text": "جنگ ایران، پوشش زنده: اسرائیل می‌گوید رئیس ستاد حزب‌الله را در حمله‌ای نزدیک بیروت کشته است",
         "pattern_en": "Headline asserts claim, body hedges"
+      },
+      {
+        "pattern": "توجیه استقرار به‌عنوان واقعیت بیان شده",
+        "detail": "گزارش کوتاه Al Jazeera هدف اعلام‌شده کره جنوبی از تمدید مأموریت دریایی‌اش («برای کمک به عبور کشتی‌ها») را به‌عنوان واقعیت محض ارائه می‌کند و در همان حال اعتراض ایران را به یک هشدار صرف و بی‌پشتوانه فرو می‌کاهد، برخلاف MEE که اتهام واقعی تهران را نقل می‌کند.",
+        "debias": "دلیل «کمک به عبور کشتی‌ها» را به‌عنوان توجیه اعلام‌شده سئول به آن نسبت دهید و اعتراض اعلام‌شده ایران به این استقرار را نیز بیاورید.",
+        "date_added": "2026-12-30",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "ATTR"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "ATTR"
+          }
+        ],
+        "compared_with": [
+          "mee"
+        ],
+        "example_text": "پارلمان کره جنوبی به تمدید مأموریت یگان دریایی این کشور در آب‌های جنوب عمان برای کمک به عبور کشتی‌ها رأی داد.",
+        "example_url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+        "unbiased_text": "پارلمان کره جنوبی به تمدید مأموریت یگان دریایی این کشور در آب‌های جنوب عمان رأی داد؛ اقدامی که به گفته سئول برای حفاظت از کشتیرانی است. ایران این تصمیم را نقض حقوق بین‌الملل محکوم کرد.",
+        "pattern_en": "Deployment rationale stated as fact"
       }
     ]
   },
@@ -26616,6 +26640,27 @@
         "example_url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
         "unbiased_text": "ایران وضعیت ذخیره اورانیوم غنی‌شده خود را فاش نکرده است؛ آژانس بین‌المللی انرژی اتمی گفته است موادی نزدیک به درجه تسلیحاتی همچنان نامشخص باقی مانده است.",
         "pattern_en": "Unattributed hidden-stockpile insinuation"
+      },
+      {
+        "pattern": "دستور عراق به‌عنوان اقدامی آمریکایی‌محور بازنمایی می‌شود",
+        "detail": "هندو در صدای خود، دستور نخست‌وزیر عراق برای انحلال یک تیپ هم‌سو با تهران را تابعی از فشار آمریکا جلوه می‌دهد، بی‌آنکه ادعای فشار را به منبعی نسبت دهد یا دلیل اعلام‌شده از سوی بغداد را بیان کند.",
+        "debias": "دستور عراق را بر اساس چارچوب خودش گزارش کنید و هر فشار آمریکایی را به مقامات یا اسناد مشخص نسبت دهید، نه اینکه آن را به‌عنوان زمینه مسلم بیان کنید.",
+        "date_added": "2026-12-30",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "MOTIVE"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "MOTIVE"
+          }
+        ],
+        "example_text": "این دستور تازه‌ترین اقدام علیه یک جناح مورد حمایت تهران است، در حالی که ایالات متحده بر عراق فشار می‌آورد تا نفوذ ایران را مهار کند و چنین گروه‌هایی را در این کشور کنترل کند.",
+        "example_url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+        "unbiased_text": "این دستور یک شبه‌نظامی هم‌سو با ایران را هدف گرفته است؛ مقام‌های آمریکایی از بغداد خواسته‌اند چنین گروه‌هایی را مهار کند، هرچند مقام‌های عراقی این اقدام را با چارچوب خودشان توصیف کرده‌اند.",
+        "pattern_en": "Iraqi order framed as US-driven"
       }
     ]
   }
