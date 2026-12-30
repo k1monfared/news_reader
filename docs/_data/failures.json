@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-29T15:55:31Z",
+  "generated_at": "2026-12-30T15:29:27Z",
   "counts": {
-    "failed": 26,
+    "failed": 25,
     "backfilled": 22,
     "failed_and_backfilled": 17,
     "failed_not_backfilled": [
-      "2026-04-28",
       "2026-08-24",
       "2026-08-25",
       "2026-08-30",
@@ -24,17 +23,6 @@
     ]
   },
   "failed_dates": [
-    {
-      "date": "2026-04-28",
-      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/25058984190",
-      "run_id": 25058984190,
-      "created_at": "2026-04-28T14:30:55Z",
-      "failed_stages": [],
-      "errors": [],
-      "backfilled": false,
-      "backfill_commit": null,
-      "fix_commits": []
-    },
     {
       "date": "2026-08-24",
       "run_url": "https://github.com/k1monfared/news_reader/actions/runs/32730306810",
@@ -1612,17 +1600,6 @@
       "stages": [],
       "errors": [],
       "run_url": "https://github.com/k1monfared/news_reader/actions/runs/32730306810",
-      "backfill": false,
-      "backfilled": false,
-      "backfill_commit": null
-    },
-    {
-      "date": "2026-04-28",
-      "run_id": "2026-04-28-073055",
-      "kind": "failed",
-      "stages": [],
-      "errors": [],
-      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/25058984190",
       "backfill": false,
       "backfilled": false,
       "backfill_commit": null
