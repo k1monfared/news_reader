@@ -25025,6 +25025,30 @@
         "example_url": "https://www.jpost.com/israel-news/defense-news/article-919321",
         "unbiased_text": "پس از کشته شدن فردی که اسرائیل او را رئیس سلاح‌های شیمیایی ایران توصیف کرده بود، لیبرمن می‌گوید: «آنچه باید انجام شود را انجام خواهیم داد»",
         "pattern_en": "Adversary title adopted unattributed"
+      },
+      {
+        "pattern": "سرتیترشدن گمانه‌زنی درباره مرگ رهبر",
+        "detail": "این تیتر برجسته‌ترین جایگاه را به باور تأییدنشده یک مقام آمریکایی بی‌نام می‌دهد که رهبر معظم ایران کشته شده است و گمانه‌زنی درباره مرگ یک رهبر را به ادعای محوری تیتر تبدیل می‌کند.",
+        "debias": "با خود حمله تأییدشده آغاز کنید و ادعای مرگ خامنه‌ای را صریحاً به‌عنوان گمانه‌زنی تک‌منبعی و تأییدنشده علامت‌گذاری کنید.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SPEC"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SPEC"
+          }
+        ],
+        "compared_with": [
+          "aljazeera"
+        ],
+        "example_text": "اسرائیل و آمریکا رهبر ایران، مجتبی خامنه‌ای را در مشهد هدف قرار دادند؛ یک مقام آمریکایی باور دارد او کشته شده است",
+        "example_url": "https://www.jpost.com/middle-east/iran-news/article-920072",
+        "unbiased_text": "اسرائیل و آمریکا به مشهد حمله کردند؛ یک مقام آمریکایی می‌گوید خامنه‌ای ممکن است کشته شده باشد، ادعایی که مستقلاً تأیید نشده است",
+        "pattern_en": "Leader-death speculation headlined"
       }
     ]
   },
