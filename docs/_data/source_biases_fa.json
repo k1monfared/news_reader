@@ -24232,6 +24232,31 @@
         "example_url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
         "unbiased_text": "منابعی نزدیک به حزب‌الله به Euronews می‌گویند این گروه بسیج شده و ممکن است تنش را بیشتر کند؛ این ادعا تأییدنشده است و هیچ پاسخ رسمی از سوی اسرائیل یا لبنان ذکر نشده است.",
         "pattern_en": "Single-side anonymous sourcing elevated"
+      },
+      {
+        "pattern": "استفاده از نام رمز عملیات به عنوان یک اسم عام",
+        "detail": "Euronews نام رمز عملیات مشترک آمریکا و اسرائیل، یعنی «عملیات اتحاد راستین» (Operation True Alliance)، را با صدای خود و به عنوان توصیفی بی‌طرف از حمله به کار می‌برد و برندسازی طرف‌های درگیر جنگ را به متن تیتر وارد می‌کند.",
+        "debias": "نام رمز عملیات را با توصیفی بی‌طرف مانند «موج جدیدی از حملات آمریکا و اسرائیل» جایگزین کنید و نام رمز را تنها در صورتی ذکر کنید که به طرف اعلام‌کننده نسبت داده شود.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "compared_with": [
+          "jpost",
+          "npr"
+        ],
+        "example_text": "ایران از وقوع انفجارهایی در سراسر کشور خبر می‌دهد، همزمان با آغاز «عملیات اتحاد راستین» از سوی آمریکا و اسرائیل که رهبری ارشد ایران را نیز هدف قرار می‌دهد.",
+        "example_url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+        "unbiased_text": "ایران از وقوع انفجارهایی در سراسر کشور خبر می‌دهد، همزمان با آغاز موج جدیدی از حملات از سوی آمریکا و اسرائیل که رهبری ارشد ایران را نیز هدف قرار می‌دهد.",
+        "pattern_en": "Operation code name adopted as plain noun"
       }
     ]
   },
@@ -26661,6 +26686,57 @@
         "example_url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
         "unbiased_text": "این دستور یک شبه‌نظامی هم‌سو با ایران را هدف گرفته است؛ مقام‌های آمریکایی از بغداد خواسته‌اند چنین گروه‌هایی را مهار کند، هرچند مقام‌های عراقی این اقدام را با چارچوب خودشان توصیف کرده‌اند.",
         "pattern_en": "Iraqi order framed as US-driven"
+      },
+      {
+        "pattern": "جزئیات احساسی مختص طرف اسرائیلی",
+        "detail": "The Hindu غیرنظامیان اسرائیلی را با جزئیاتی مشخص از سبک زندگی انسانی‌سازی می‌کند (شرکت‌کنندگان در مهمانی ریو که در پارکینگ خودرو پناه گرفته‌اند)، در حالی که کشته‌شدگان ایرانی در سایر بخش‌های پوشش خبری این رسانه تنها به‌صورت آمار رسمی خام ارائه می‌شوند؛ در نتیجه همدلی خواننده به سمت قربانیان یک طرف هدایت می‌شود.",
+        "debias": "غیرنظامیان هر دو طرف را با لحنی یکسان توصیف کنید: اگر پناه گرفتن اسرائیلی‌ها با صحنه‌ای انسانی تصویر می‌شود، به تلفات ایرانی نیز زمینه روزمره مشابهی بدهید، نه فقط یک عدد.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "HUM"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "HUM"
+          }
+        ],
+        "compared_with": [
+          "jpost",
+          "mee"
+        ],
+        "example_text": "در مرکز شهر، موشک‌های ورودی شرکت‌کنندگان مهمانی را که امید داشتند در یک ریو شرکت کنند مجبور کرد به زیر زمین و داخل یک پارکینگ خودرو پناه ببرند",
+        "example_url": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece",
+        "unbiased_text": "ساکنان مرکز تل‌آویو هنگام به صدا درآمدن هشدارهای حمله هوایی بر اثر موشک‌های ورودی، در پارکینگ‌های زیرزمینی خودرو پناه گرفتند.",
+        "pattern_en": "Emotive detail reserved for Israeli side"
+      },
+      {
+        "pattern": "درج حکم سیاسی در تیتر خبر",
+        "detail": "تیتر خبر با لحن خود رسانه، جنگ را «نامحبوب» توصیف می‌کند و آن را امری مسلم جلوه می‌دهد، بدون هیچ انتساب یا اشاره به نظرسنجی؛ و کارزار تازه را تلاشی سیاسی و محکوم به شکست قاب می‌بندد.",
+        "debias": "حکم را از تیتر حذف کنید یا آن را به منبعی نسبت دهید، مثلاً «نظرسنجی‌ها نشان می‌دهند جنگ در میان آمریکایی‌ها نامحبوب است»، و تیتر را به خود رویداد محدود کنید.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "MOTIVE"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "MOTIVE"
+          }
+        ],
+        "compared_with": [
+          "npr",
+          "dw",
+          "france24"
+        ],
+        "example_text": "آمریکا و اسرائیل کارزار مشترکی علیه ایران آغاز کردند در حالی که جنگ نامحبوب بار دیگر شدت می‌گیرد",
+        "example_url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+        "unbiased_text": "آمریکا و اسرائیل کارزار مشترکی علیه ایران آغاز کردند در حالی که درگیری‌ها بار دیگر شدت می‌گیرد",
+        "pattern_en": "Political verdict inserted in headline"
       }
     ]
   }
