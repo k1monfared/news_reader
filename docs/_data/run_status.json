@@ -1,9 +1,9 @@
 {
   "run_id": "2027-01-02-004022",
   "target_date": "2027-01-02",
-  "status": "running",
+  "status": "completed",
   "started_at": "2027-01-02T07:40:22Z",
-  "updated_at": "2027-01-02T07:52:21Z",
+  "updated_at": "2027-01-02T07:52:22Z",
   "current_stage": null,
   "total_stages": 13,
   "stages": [
