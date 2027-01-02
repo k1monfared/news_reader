@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T15:29:27Z",
+  "generated_at": "2027-01-02T14:45:55Z",
   "counts": {
-    "failed": 25,
-    "backfilled": 22,
-    "failed_and_backfilled": 17,
+    "failed": 26,
+    "backfilled": 24,
+    "failed_and_backfilled": 18,
     "failed_not_backfilled": [
       "2026-08-24",
       "2026-08-25",
@@ -19,7 +19,8 @@
       "2026-08-17",
       "2026-08-18",
       "2026-08-19",
-      "2026-08-20"
+      "2026-08-20",
+      "2026-10-03"
     ]
   },
   "failed_dates": [
@@ -87,33 +88,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "09ec1f7f6e830a27dcba246f0ecde8a08557e608",
-          "short": "09ec1f7f",
+          "hash": "de9c0589dfbd744e6ec565af2c844d6abd08943e",
+          "short": "de9c0589",
           "message": "Daily brief: 2026-09-07 (fa)",
           "date": "2026-09-16T18:12:44Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/09ec1f7f6e830a27dcba246f0ecde8a08557e608"
+          "url": "https://github.com/k1monfared/news_reader/commit/de9c0589dfbd744e6ec565af2c844d6abd08943e"
         },
         {
-          "hash": "1f60dc67208e8b020241b3c43ba70bc79e07221c",
-          "short": "1f60dc67",
+          "hash": "9c3cb5a8c03215e780aefa1e886ca690a98b0185",
+          "short": "9c3cb5a8",
           "message": "Daily brief: 2026-09-07",
           "date": "2026-09-16T18:12:30Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/1f60dc67208e8b020241b3c43ba70bc79e07221c"
+          "url": "https://github.com/k1monfared/news_reader/commit/9c3cb5a8c03215e780aefa1e886ca690a98b0185"
         },
         {
-          "hash": "dbc3868f7b27dafc6e6e235d214987799663f9b8",
-          "short": "dbc3868f",
+          "hash": "b70ef11975c222d7a88aac639d6f0ce109d48c21",
+          "short": "b70ef119",
           "message": "Update empty streak: 2026-09-07 empty=False consecutive=0",
           "date": "2026-09-07T17:43:02Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/dbc3868f7b27dafc6e6e235d214987799663f9b8"
+          "url": "https://github.com/k1monfared/news_reader/commit/b70ef11975c222d7a88aac639d6f0ce109d48c21"
         }
       ]
     },
@@ -126,33 +127,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "5d6c28d7fd2727ad953ca2df52682d58f9ac7ab3",
-          "short": "5d6c28d7",
+          "hash": "79a7b5616e96921728e92cab363057d18496a238",
+          "short": "79a7b561",
           "message": "Daily brief: 2026-09-08 (fa)",
           "date": "2026-09-16T18:18:15Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/5d6c28d7fd2727ad953ca2df52682d58f9ac7ab3"
+          "url": "https://github.com/k1monfared/news_reader/commit/79a7b5616e96921728e92cab363057d18496a238"
         },
         {
-          "hash": "ad85ca5515c6200a539252e052ec51dd3641a561",
-          "short": "ad85ca55",
+          "hash": "838d5436ac487ddbe12df2d157276646f5837846",
+          "short": "838d5436",
           "message": "Daily brief: 2026-09-08",
           "date": "2026-09-16T18:15:59Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/ad85ca5515c6200a539252e052ec51dd3641a561"
+          "url": "https://github.com/k1monfared/news_reader/commit/838d5436ac487ddbe12df2d157276646f5837846"
         },
         {
-          "hash": "ec952507a086f3cff63e842ead05389d0cb9ec2f",
-          "short": "ec952507",
+          "hash": "23edb1ae19e52e6e23fe080ed632e36337eefdf6",
+          "short": "23edb1ae",
           "message": "Update empty streak: 2026-09-08 empty=False consecutive=0",
           "date": "2026-09-08T16:30:36Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/ec952507a086f3cff63e842ead05389d0cb9ec2f"
+          "url": "https://github.com/k1monfared/news_reader/commit/23edb1ae19e52e6e23fe080ed632e36337eefdf6"
         }
       ]
     },
@@ -165,33 +166,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "683c2ae9d8d04da745f6cf24944af42042d35c25",
-          "short": "683c2ae9",
+          "hash": "a276a56d4ca4de92583043949920a70e2c278ef2",
+          "short": "a276a56d",
           "message": "Daily brief: 2026-09-09 (fa)",
           "date": "2026-09-16T18:20:47Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/683c2ae9d8d04da745f6cf24944af42042d35c25"
+          "url": "https://github.com/k1monfared/news_reader/commit/a276a56d4ca4de92583043949920a70e2c278ef2"
         },
         {
-          "hash": "33a0bd2e2e34c216ff3a8b6c8bb6e56b0bcc66fa",
-          "short": "33a0bd2e",
+          "hash": "2eb79f37c97f8e308c24d4d9c79131e073c44790",
+          "short": "2eb79f37",
           "message": "Daily brief: 2026-09-09",
           "date": "2026-09-16T18:19:47Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/33a0bd2e2e34c216ff3a8b6c8bb6e56b0bcc66fa"
+          "url": "https://github.com/k1monfared/news_reader/commit/2eb79f37c97f8e308c24d4d9c79131e073c44790"
         },
         {
-          "hash": "4c104930e3f45692be9bf857f9680763dcc8767a",
-          "short": "4c104930",
+          "hash": "72dab6b95201c5a454e90b867b2b9d0713694c08",
+          "short": "72dab6b9",
           "message": "Update empty streak: 2026-09-09 empty=False consecutive=0",
           "date": "2026-09-09T16:27:22Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/4c104930e3f45692be9bf857f9680763dcc8767a"
+          "url": "https://github.com/k1monfared/news_reader/commit/72dab6b95201c5a454e90b867b2b9d0713694c08"
         }
       ]
     },
@@ -204,33 +205,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "1d8126c443caffeb1f6a000979054e447bb553ee",
-          "short": "1d8126c4",
+          "hash": "6d1cb2a520aee8ee60a5f10a1661f8fe2026d4cc",
+          "short": "6d1cb2a5",
           "message": "Daily brief: 2026-09-10 (fa)",
           "date": "2026-09-16T18:28:52Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/1d8126c443caffeb1f6a000979054e447bb553ee"
+          "url": "https://github.com/k1monfared/news_reader/commit/6d1cb2a520aee8ee60a5f10a1661f8fe2026d4cc"
         },
         {
-          "hash": "1de7cda714a96decd3f2859586813d8390a5b967",
-          "short": "1de7cda7",
+          "hash": "dc5b64c4ddebd43ab9234d304fc16d47edca170b",
+          "short": "dc5b64c4",
           "message": "Daily brief: 2026-09-10",
           "date": "2026-09-16T18:24:23Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/1de7cda714a96decd3f2859586813d8390a5b967"
+          "url": "https://github.com/k1monfared/news_reader/commit/dc5b64c4ddebd43ab9234d304fc16d47edca170b"
         },
         {
-          "hash": "df9919b9b682c85ae0927344c522d8c9a1743993",
-          "short": "df9919b9",
+          "hash": "46a5cbad30e458e8200045186627df34328ecc1a",
+          "short": "46a5cbad",
           "message": "Update empty streak: 2026-09-10 empty=False consecutive=0",
           "date": "2026-09-10T16:17:29Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/df9919b9b682c85ae0927344c522d8c9a1743993"
+          "url": "https://github.com/k1monfared/news_reader/commit/46a5cbad30e458e8200045186627df34328ecc1a"
         }
       ]
     },
@@ -243,33 +244,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "c4e5560b362170ca390405503108904e253b9348",
-          "short": "c4e5560b",
+          "hash": "f21ff824461b2e4cf872aec76d79459b87708725",
+          "short": "f21ff824",
           "message": "Daily brief: 2026-09-11 (fa)",
           "date": "2026-09-16T18:48:14Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/c4e5560b362170ca390405503108904e253b9348"
+          "url": "https://github.com/k1monfared/news_reader/commit/f21ff824461b2e4cf872aec76d79459b87708725"
         },
         {
-          "hash": "8f93bb938c4da507dba1344aa133bb1c565005f7",
-          "short": "8f93bb93",
+          "hash": "3da800ccd2e8ee4bed5dc98ece27708ac2aab8ca",
+          "short": "3da800cc",
           "message": "Daily brief: 2026-09-11",
           "date": "2026-09-16T18:45:07Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/8f93bb938c4da507dba1344aa133bb1c565005f7"
+          "url": "https://github.com/k1monfared/news_reader/commit/3da800ccd2e8ee4bed5dc98ece27708ac2aab8ca"
         },
         {
-          "hash": "3318afe69b17dae2b94a7577738090924ece7ddb",
-          "short": "3318afe6",
+          "hash": "7dde0b0faade97bdbcd7505023ce80d521377b35",
+          "short": "7dde0b0f",
           "message": "Update empty streak: 2026-09-11 empty=False consecutive=0",
           "date": "2026-09-11T16:20:50Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/3318afe69b17dae2b94a7577738090924ece7ddb"
+          "url": "https://github.com/k1monfared/news_reader/commit/7dde0b0faade97bdbcd7505023ce80d521377b35"
         }
       ]
     },
@@ -282,33 +283,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "fb4b6a73a988edddef1a359ca34b98229462e9c1",
-          "short": "fb4b6a73",
+          "hash": "ce8174b4c1c0686925822a8409708e68d64617e9",
+          "short": "ce8174b4",
           "message": "Daily brief: 2026-09-12 (fa)",
           "date": "2026-09-16T18:57:44Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/fb4b6a73a988edddef1a359ca34b98229462e9c1"
+          "url": "https://github.com/k1monfared/news_reader/commit/ce8174b4c1c0686925822a8409708e68d64617e9"
         },
         {
-          "hash": "b6d517403245bd626c2609f02d93a64270759423",
-          "short": "b6d51740",
+          "hash": "6aeb4fc6729beaf22efd7dcdfde6b7f1702dd327",
+          "short": "6aeb4fc6",
           "message": "Daily brief: 2026-09-12",
           "date": "2026-09-16T18:54:40Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/b6d517403245bd626c2609f02d93a64270759423"
+          "url": "https://github.com/k1monfared/news_reader/commit/6aeb4fc6729beaf22efd7dcdfde6b7f1702dd327"
         },
         {
-          "hash": "3ee1b167fd04558dccf62a5dc00e1387ecbfdf78",
-          "short": "3ee1b167",
+          "hash": "511bfebf39076efae1ebda11710badf106c2b034",
+          "short": "511bfebf",
           "message": "Update empty streak: 2026-09-12 empty=False consecutive=0",
           "date": "2026-09-12T15:28:24Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/3ee1b167fd04558dccf62a5dc00e1387ecbfdf78"
+          "url": "https://github.com/k1monfared/news_reader/commit/511bfebf39076efae1ebda11710badf106c2b034"
         }
       ]
     },
@@ -321,33 +322,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "2b5a6aaaf1b107c2a8ce23c206b191af94157549",
-          "short": "2b5a6aaa",
+          "hash": "d1520b657439ce18a210985fdbca3f9583f3ef50",
+          "short": "d1520b65",
           "message": "Daily brief: 2026-09-13 (fa)",
           "date": "2026-09-16T19:07:28Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/2b5a6aaaf1b107c2a8ce23c206b191af94157549"
+          "url": "https://github.com/k1monfared/news_reader/commit/d1520b657439ce18a210985fdbca3f9583f3ef50"
         },
         {
-          "hash": "19b8ad16c56925d2e9781b7afaa3e52ec4bcf9e3",
-          "short": "19b8ad16",
+          "hash": "dc5b982197f899421d9ce3520f305650eaa64ecd",
+          "short": "dc5b9821",
           "message": "Daily brief: 2026-09-13",
           "date": "2026-09-16T19:06:07Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/19b8ad16c56925d2e9781b7afaa3e52ec4bcf9e3"
+          "url": "https://github.com/k1monfared/news_reader/commit/dc5b982197f899421d9ce3520f305650eaa64ecd"
         },
         {
-          "hash": "ed2db1778401cfa4f83ede631b3224e302c16e47",
-          "short": "ed2db177",
+          "hash": "a1e5dec1bc6597970641917f896c3e8603ba6611",
+          "short": "a1e5dec1",
           "message": "Update empty streak: 2026-09-13 empty=False consecutive=0",
           "date": "2026-09-13T16:06:06Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/ed2db1778401cfa4f83ede631b3224e302c16e47"
+          "url": "https://github.com/k1monfared/news_reader/commit/a1e5dec1bc6597970641917f896c3e8603ba6611"
         }
       ]
     },
@@ -360,33 +361,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "21f17f986cc3a06fa039bcf5c4d71e7bb2f42568",
-          "short": "21f17f98",
+          "hash": "218a43fa7984c3796b2692b9c0d0b3c87631ff5d",
+          "short": "218a43fa",
           "message": "Daily brief: 2026-09-14 (fa)",
           "date": "2026-09-16T19:19:46Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/21f17f986cc3a06fa039bcf5c4d71e7bb2f42568"
+          "url": "https://github.com/k1monfared/news_reader/commit/218a43fa7984c3796b2692b9c0d0b3c87631ff5d"
         },
         {
-          "hash": "337c1c7936cfe17ef8abada5897c43480a92cf39",
-          "short": "337c1c79",
+          "hash": "6e097b38ee2811ef83ee15a8fa4de775e0f2d787",
+          "short": "6e097b38",
           "message": "Daily brief: 2026-09-14",
           "date": "2026-09-16T19:16:44Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/337c1c7936cfe17ef8abada5897c43480a92cf39"
+          "url": "https://github.com/k1monfared/news_reader/commit/6e097b38ee2811ef83ee15a8fa4de775e0f2d787"
         },
         {
-          "hash": "dceda33accfbf305636fa9e4750466840746620f",
-          "short": "dceda33a",
+          "hash": "ac85f369b3185fe42575ebd3a01d663a96cf2e1b",
+          "short": "ac85f369",
           "message": "Update empty streak: 2026-09-14 empty=False consecutive=0",
           "date": "2026-09-14T18:00:10Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/dceda33accfbf305636fa9e4750466840746620f"
+          "url": "https://github.com/k1monfared/news_reader/commit/ac85f369b3185fe42575ebd3a01d663a96cf2e1b"
         }
       ]
     },
@@ -399,33 +400,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       },
       "fix_commits": [
         {
-          "hash": "b7cec09325fa078d25a19961e08ae53bfeb05fb1",
-          "short": "b7cec093",
+          "hash": "14b6717ff63bd65f67a66b779f5a8cbe3d2252db",
+          "short": "14b6717f",
           "message": "Daily brief: 2026-09-15 (fa)",
           "date": "2026-09-16T19:36:05Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/b7cec09325fa078d25a19961e08ae53bfeb05fb1"
+          "url": "https://github.com/k1monfared/news_reader/commit/14b6717ff63bd65f67a66b779f5a8cbe3d2252db"
         },
         {
-          "hash": "3d26d3d6b4f449ab6894eb83939b099e7cd8239c",
-          "short": "3d26d3d6",
+          "hash": "ed1043e312f984b817a8422865e63a30b6880c23",
+          "short": "ed1043e3",
           "message": "Daily brief: 2026-09-15",
           "date": "2026-09-16T19:31:18Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/3d26d3d6b4f449ab6894eb83939b099e7cd8239c"
+          "url": "https://github.com/k1monfared/news_reader/commit/ed1043e312f984b817a8422865e63a30b6880c23"
         },
         {
-          "hash": "69187d1854a8976c42157b09609d812f5eaedfd0",
-          "short": "69187d18",
+          "hash": "14cf0a2e8410f28caf65c59750b4210577a70e76",
+          "short": "14cf0a2e",
           "message": "Update empty streak: 2026-09-15 empty=False consecutive=0",
           "date": "2026-09-15T16:45:33Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/69187d1854a8976c42157b09609d812f5eaedfd0"
+          "url": "https://github.com/k1monfared/news_reader/commit/14cf0a2e8410f28caf65c59750b4210577a70e76"
         }
       ]
     },
@@ -441,45 +442,6 @@
       "fix_commits": []
     },
     {
-      "date": "2026-10-03",
-      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/37135478638",
-      "run_id": 37135478638,
-      "created_at": "2026-10-03T16:03:59Z",
-      "failed_stages": [],
-      "errors": [],
-      "backfilled": true,
-      "backfill_commit": {
-        "hash": "7e8bf072887c6844797dcdc92464721cc5692468",
-        "short": "7e8bf072",
-        "message": "Averages by recorded days, EN-only story counts, backfill markers",
-        "date": "2026-10-06T10:06:29-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/7e8bf072887c6844797dcdc92464721cc5692468"
-      },
-      "fix_commits": [
-        {
-          "hash": "8f09341fb70509cad0f16879467fe9e90f8d51b4",
-          "short": "8f09341f",
-          "message": "Daily brief: 2026-10-03 (fa)",
-          "date": "2026-10-05T20:30:47Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/8f09341fb70509cad0f16879467fe9e90f8d51b4"
-        },
-        {
-          "hash": "8dacd5c4be284f810405a90ed158b108d9770826",
-          "short": "8dacd5c4",
-          "message": "Update empty streak: 2026-10-03 empty=False consecutive=0",
-          "date": "2026-10-03T16:14:22Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/8dacd5c4be284f810405a90ed158b108d9770826"
-        },
-        {
-          "hash": "9fc574632e6b81ed41de248138817cd9ba7cada4",
-          "short": "9fc57463",
-          "message": "Daily brief: 2026-10-03",
-          "date": "2026-10-03T16:13:50Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/9fc574632e6b81ed41de248138817cd9ba7cada4"
-        }
-      ]
-    },
-    {
       "date": "2026-10-04",
       "run_url": "https://github.com/k1monfared/news_reader/actions/runs/37217829229",
       "run_id": 37217829229,
@@ -488,33 +450,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "7e8bf072887c6844797dcdc92464721cc5692468",
-        "short": "7e8bf072",
+        "hash": "6e414d9271ade970de812d6535beb9795dacbb3d",
+        "short": "6e414d92",
         "message": "Averages by recorded days, EN-only story counts, backfill markers",
         "date": "2026-10-06T10:06:29-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/7e8bf072887c6844797dcdc92464721cc5692468"
+        "url": "https://github.com/k1monfared/news_reader/commit/6e414d9271ade970de812d6535beb9795dacbb3d"
       },
       "fix_commits": [
         {
-          "hash": "39517d5d472fb91403e5c43dd5879a866bf57179",
-          "short": "39517d5d",
+          "hash": "5e61a2629ba0575d8a6c8b36eb814385607c3d93",
+          "short": "5e61a262",
           "message": "Daily brief: 2026-10-04 (fa)",
           "date": "2026-10-05T19:03:59Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/39517d5d472fb91403e5c43dd5879a866bf57179"
+          "url": "https://github.com/k1monfared/news_reader/commit/5e61a2629ba0575d8a6c8b36eb814385607c3d93"
         },
         {
-          "hash": "205ff35538d230d8000f088b6788b7a8fafdc9bc",
-          "short": "205ff355",
+          "hash": "51a8a35f499e0ec522bdf933f397fb33f8d39e76",
+          "short": "51a8a35f",
           "message": "Daily brief: 2026-10-04",
           "date": "2026-10-05T19:02:53Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/205ff35538d230d8000f088b6788b7a8fafdc9bc"
+          "url": "https://github.com/k1monfared/news_reader/commit/51a8a35f499e0ec522bdf933f397fb33f8d39e76"
         },
         {
-          "hash": "f919ff4e943d8fe28f1acfdb998c7b63ef2f4696",
-          "short": "f919ff4e",
+          "hash": "d2b7fce69b57fcb3382406661405857ebea012c3",
+          "short": "d2b7fce6",
           "message": "Update empty streak: 2026-10-04 empty=False consecutive=0",
           "date": "2026-10-04T16:44:35Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/f919ff4e943d8fe28f1acfdb998c7b63ef2f4696"
+          "url": "https://github.com/k1monfared/news_reader/commit/d2b7fce69b57fcb3382406661405857ebea012c3"
         }
       ]
     },
@@ -549,33 +511,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "e62ec66bf8f36e795cc9131abe2cfcd70b592f78",
-        "short": "e62ec66b",
+        "hash": "a08104cfd4d78f38d7dc2829b6c48a20094fc201",
+        "short": "a08104cf",
         "message": "Daily brief: 2026-10-17",
         "date": "2026-10-21T19:54:46Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/e62ec66bf8f36e795cc9131abe2cfcd70b592f78"
+        "url": "https://github.com/k1monfared/news_reader/commit/a08104cfd4d78f38d7dc2829b6c48a20094fc201"
       },
       "fix_commits": [
         {
-          "hash": "07304db2f94ea2cd09bee70da36ccd89d8145188",
-          "short": "07304db2",
+          "hash": "12f811a6820b9a104c15bd37848c9d94954d997f",
+          "short": "12f811a6",
           "message": "Retry editorial with larger token budget when output is truncated",
           "date": "2026-10-21T13:14:55-07:00",
-          "url": "https://github.com/k1monfared/news_reader/commit/07304db2f94ea2cd09bee70da36ccd89d8145188"
+          "url": "https://github.com/k1monfared/news_reader/commit/12f811a6820b9a104c15bd37848c9d94954d997f"
         },
         {
-          "hash": "b3d0cba1d3de45504a1d017e7aefaa2d6494ff28",
-          "short": "b3d0cba1",
+          "hash": "79da31450ff2b7d699ba2ebf893ee47c1fc34ef6",
+          "short": "79da3145",
           "message": "Refresh model list: 2026-10-17",
           "date": "2026-10-21T19:55:17Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/b3d0cba1d3de45504a1d017e7aefaa2d6494ff28"
+          "url": "https://github.com/k1monfared/news_reader/commit/79da31450ff2b7d699ba2ebf893ee47c1fc34ef6"
         },
         {
-          "hash": "76e48c59faedc539ccb8c71aa068ef8373666330",
-          "short": "76e48c59",
+          "hash": "646406d5b9f433846b8efed672c8a404a9bc509f",
+          "short": "646406d5",
           "message": "Update dashboard: 2026-10-17",
           "date": "2026-10-21T19:55:16Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/76e48c59faedc539ccb8c71aa068ef8373666330"
+          "url": "https://github.com/k1monfared/news_reader/commit/646406d5b9f433846b8efed672c8a404a9bc509f"
         }
       ]
     },
@@ -588,33 +550,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "dce853e3ff7ba5e63c16bcee295cbc701374b5af",
-        "short": "dce853e3",
+        "hash": "f32c029e2befcb77be9fb9a49704ca73561fbeae",
+        "short": "f32c029e",
         "message": "Daily brief: 2026-10-18",
         "date": "2026-10-21T19:44:25Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/dce853e3ff7ba5e63c16bcee295cbc701374b5af"
+        "url": "https://github.com/k1monfared/news_reader/commit/f32c029e2befcb77be9fb9a49704ca73561fbeae"
       },
       "fix_commits": [
         {
-          "hash": "fff608c98414169f0ff2be4e66b2e57e1eef908b",
-          "short": "fff608c9",
+          "hash": "81418e3d6d50d1e37049439dd0f1417a6be54d0a",
+          "short": "81418e3d",
           "message": "Refresh model list: 2026-10-18",
           "date": "2026-10-21T19:44:55Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/fff608c98414169f0ff2be4e66b2e57e1eef908b"
+          "url": "https://github.com/k1monfared/news_reader/commit/81418e3d6d50d1e37049439dd0f1417a6be54d0a"
         },
         {
-          "hash": "1cb3b5cd53247f756d95f4f6544107ae0008de99",
-          "short": "1cb3b5cd",
+          "hash": "da34f6677fbf7ee5b6ce89c6e77aabdd101c397a",
+          "short": "da34f667",
           "message": "Update dashboard: 2026-10-18",
           "date": "2026-10-21T19:44:54Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/1cb3b5cd53247f756d95f4f6544107ae0008de99"
+          "url": "https://github.com/k1monfared/news_reader/commit/da34f6677fbf7ee5b6ce89c6e77aabdd101c397a"
         },
         {
-          "hash": "a3e0d56ef48970b280582452992059d184076fe8",
-          "short": "a3e0d56e",
+          "hash": "42b75ef7d0b165cc2b3b4862f445a43a2206d336",
+          "short": "42b75ef7",
           "message": "Record run metrics: 2026-10-18",
           "date": "2026-10-21T19:44:53Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/a3e0d56ef48970b280582452992059d184076fe8"
+          "url": "https://github.com/k1monfared/news_reader/commit/42b75ef7d0b165cc2b3b4862f445a43a2206d336"
         }
       ]
     },
@@ -627,33 +589,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3",
-        "short": "d28e4cb5",
+        "hash": "fd1a5c72a71aeab9be9b869522a6f06eae62cd18",
+        "short": "fd1a5c72",
         "message": "Daily brief: 2026-10-19",
         "date": "2026-10-21T19:56:38Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3"
+        "url": "https://github.com/k1monfared/news_reader/commit/fd1a5c72a71aeab9be9b869522a6f06eae62cd18"
       },
       "fix_commits": [
         {
-          "hash": "14125da0fc6be9d0da0b7ec2336b1811d2e39f15",
-          "short": "14125da0",
+          "hash": "bad060b3763b3969d75ab7b99b774c60d065eac1",
+          "short": "bad060b3",
           "message": "Refresh model list: 2026-10-19",
           "date": "2026-10-21T19:56:54Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/14125da0fc6be9d0da0b7ec2336b1811d2e39f15"
+          "url": "https://github.com/k1monfared/news_reader/commit/bad060b3763b3969d75ab7b99b774c60d065eac1"
         },
         {
-          "hash": "d7cb66f30136e09634f907a3e663a2457191e132",
-          "short": "d7cb66f3",
+          "hash": "2d6cce79843b078db272cee65e976029bc97b09b",
+          "short": "2d6cce79",
           "message": "Update dashboard: 2026-10-19",
           "date": "2026-10-21T19:56:53Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/d7cb66f30136e09634f907a3e663a2457191e132"
+          "url": "https://github.com/k1monfared/news_reader/commit/2d6cce79843b078db272cee65e976029bc97b09b"
         },
         {
-          "hash": "af181ca31124ff5229c49901b2ab374747b71079",
-          "short": "af181ca3",
+          "hash": "17b6a37d327db955bf769830b1cd31890051c7f5",
+          "short": "17b6a37d",
           "message": "Record run metrics: 2026-10-19",
           "date": "2026-10-21T19:56:50Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/af181ca31124ff5229c49901b2ab374747b71079"
+          "url": "https://github.com/k1monfared/news_reader/commit/17b6a37d327db955bf769830b1cd31890051c7f5"
         }
       ]
     },
@@ -666,33 +628,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "b3d41402e2018c8845b5be2fde1f2001e38e2719",
-        "short": "b3d41402",
+        "hash": "a68950035d3db41431314e758d4ad2275e59aebb",
+        "short": "a6895003",
         "message": "Daily brief: 2026-10-20",
         "date": "2026-10-21T19:48:33Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/b3d41402e2018c8845b5be2fde1f2001e38e2719"
+        "url": "https://github.com/k1monfared/news_reader/commit/a68950035d3db41431314e758d4ad2275e59aebb"
       },
       "fix_commits": [
         {
-          "hash": "1f3ab34e6b4c10f0f3e255e29e61672d7f91b25f",
-          "short": "1f3ab34e",
+          "hash": "562d6c8f0a041d7b99821c8107d6d5c9c4cfae09",
+          "short": "562d6c8f",
           "message": "Refresh model list: 2026-10-20",
           "date": "2026-10-21T19:49:02Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/1f3ab34e6b4c10f0f3e255e29e61672d7f91b25f"
+          "url": "https://github.com/k1monfared/news_reader/commit/562d6c8f0a041d7b99821c8107d6d5c9c4cfae09"
         },
         {
-          "hash": "cb6ea03494421fec49dfa324f59b276f4c74997b",
-          "short": "cb6ea034",
+          "hash": "1c2def912340fde9165d6118f111f8c185930517",
+          "short": "1c2def91",
           "message": "Update dashboard: 2026-10-20",
           "date": "2026-10-21T19:49:01Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/cb6ea03494421fec49dfa324f59b276f4c74997b"
+          "url": "https://github.com/k1monfared/news_reader/commit/1c2def912340fde9165d6118f111f8c185930517"
         },
         {
-          "hash": "12f1a90b4c3a50a569abcef1dac2a6c0bada494f",
-          "short": "12f1a90b",
+          "hash": "c1c561a1629206b39f6a103f35b5ab7a3d6412ee",
+          "short": "c1c561a1",
           "message": "Record run metrics: 2026-10-20",
           "date": "2026-10-21T19:48:59Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/12f1a90b4c3a50a569abcef1dac2a6c0bada494f"
+          "url": "https://github.com/k1monfared/news_reader/commit/c1c561a1629206b39f6a103f35b5ab7a3d6412ee"
         }
       ]
     },
@@ -705,33 +667,33 @@
       "errors": [],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "5511e2317f970efffbfc98e2db1338fc068bd213",
-        "short": "5511e231",
+        "hash": "e25755943938ac334d7170d21d6258a58ddd726f",
+        "short": "e2575594",
         "message": "Daily brief: 2026-10-21",
         "date": "2026-10-21T19:52:09Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/5511e2317f970efffbfc98e2db1338fc068bd213"
+        "url": "https://github.com/k1monfared/news_reader/commit/e25755943938ac334d7170d21d6258a58ddd726f"
       },
       "fix_commits": [
         {
-          "hash": "7cac72dc3a0defca1a5b8b94031ad75f49e6148e",
-          "short": "7cac72dc",
+          "hash": "24f3b8013043013002de7faf97acf36d8cf4c093",
+          "short": "24f3b801",
           "message": "Refresh model list: 2026-10-21",
           "date": "2026-10-21T19:52:43Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/7cac72dc3a0defca1a5b8b94031ad75f49e6148e"
+          "url": "https://github.com/k1monfared/news_reader/commit/24f3b8013043013002de7faf97acf36d8cf4c093"
         },
         {
-          "hash": "66a229c2076824e71b6f6a7dc6814729a659a0f6",
-          "short": "66a229c2",
+          "hash": "1508e221903c0dfd36d2b462a6f12036f7f5c154",
+          "short": "1508e221",
           "message": "Update dashboard: 2026-10-21",
           "date": "2026-10-21T19:52:41Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/66a229c2076824e71b6f6a7dc6814729a659a0f6"
+          "url": "https://github.com/k1monfared/news_reader/commit/1508e221903c0dfd36d2b462a6f12036f7f5c154"
         },
         {
-          "hash": "f8479552c7a7df19ae0f73195aab1efd32ab94e9",
-          "short": "f8479552",
+          "hash": "1943374540bbb29dda6ab13bf783fdb5462e7c10",
+          "short": "19433745",
           "message": "Record run metrics: 2026-10-21",
           "date": "2026-10-21T19:52:40Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/f8479552c7a7df19ae0f73195aab1efd32ab94e9"
+          "url": "https://github.com/k1monfared/news_reader/commit/1943374540bbb29dda6ab13bf783fdb5462e7c10"
         }
       ]
     },
@@ -748,33 +710,111 @@
       ],
       "backfilled": true,
       "backfill_commit": {
-        "hash": "026ea8662995e51627a1c4119a5a7fe71bb5c25f",
-        "short": "026ea866",
+        "hash": "21baa50f2b65014c032c197815c281e0e448aa48",
+        "short": "21baa50f",
         "message": "Daily brief: 2026-11-26 (fa)",
         "date": "2026-11-26T22:49:31Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/026ea8662995e51627a1c4119a5a7fe71bb5c25f"
+        "url": "https://github.com/k1monfared/news_reader/commit/21baa50f2b65014c032c197815c281e0e448aa48"
       },
       "fix_commits": [
         {
-          "hash": "026ea8662995e51627a1c4119a5a7fe71bb5c25f",
-          "short": "026ea866",
+          "hash": "21baa50f2b65014c032c197815c281e0e448aa48",
+          "short": "21baa50f",
           "message": "Daily brief: 2026-11-26 (fa)",
           "date": "2026-11-26T22:49:31Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/026ea8662995e51627a1c4119a5a7fe71bb5c25f"
+          "url": "https://github.com/k1monfared/news_reader/commit/21baa50f2b65014c032c197815c281e0e448aa48"
         },
         {
-          "hash": "338c6baa842a85654640f69eb3d020e7fb63869f",
-          "short": "338c6baa",
+          "hash": "4516731d9b7441dc3684d58019eb2960ad9f51f6",
+          "short": "4516731d",
           "message": "Retry empty reasoning-only replies with a bigger token budget; schedule run early to offset GitHub delay",
           "date": "2026-11-26T15:46:52-07:00",
-          "url": "https://github.com/k1monfared/news_reader/commit/338c6baa842a85654640f69eb3d020e7fb63869f"
+          "url": "https://github.com/k1monfared/news_reader/commit/4516731d9b7441dc3684d58019eb2960ad9f51f6"
         },
         {
-          "hash": "63929cfb8b287a964f7411fa8d1c45144240f76c",
-          "short": "63929cfb",
+          "hash": "b89de3e678e4a5c8500813b1bb60ce7809a139cf",
+          "short": "b89de3e6",
           "message": "Refresh model list: 2026-11-26",
           "date": "2026-11-26T22:26:08Z",
-          "url": "https://github.com/k1monfared/news_reader/commit/63929cfb8b287a964f7411fa8d1c45144240f76c"
+          "url": "https://github.com/k1monfared/news_reader/commit/b89de3e678e4a5c8500813b1bb60ce7809a139cf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/52926562225",
+      "run_id": 52926562225,
+      "created_at": "2026-12-31T07:51:15Z",
+      "failed_stages": [],
+      "errors": [],
+      "backfilled": true,
+      "backfill_commit": {
+        "hash": "93fd4dd9cf548c61b9ed2def9bc592f15f116bcc",
+        "short": "93fd4dd9",
+        "message": "Daily brief: 2026-12-31",
+        "date": "2027-01-02T05:34:58Z",
+        "url": "https://github.com/k1monfared/news_reader/commit/93fd4dd9cf548c61b9ed2def9bc592f15f116bcc"
+      },
+      "fix_commits": [
+        {
+          "hash": "7670963f8c656910a03db5b12c01a59dda06f153",
+          "short": "7670963f",
+          "message": "Update dashboard: 2026-12-31",
+          "date": "2027-01-02T05:35:09Z",
+          "url": "https://github.com/k1monfared/news_reader/commit/7670963f8c656910a03db5b12c01a59dda06f153"
+        },
+        {
+          "hash": "bb8ffd9e51faac4ec5cfa864794957f84316b955",
+          "short": "bb8ffd9e",
+          "message": "Record run metrics: 2026-12-31",
+          "date": "2027-01-02T05:35:07Z",
+          "url": "https://github.com/k1monfared/news_reader/commit/bb8ffd9e51faac4ec5cfa864794957f84316b955"
+        },
+        {
+          "hash": "6383458799042a9ca0fae339a498ce224e4a1e25",
+          "short": "63834587",
+          "message": "Run progress: 2026-12-31-223416 completed",
+          "date": "2027-01-02T05:35:05Z",
+          "url": "https://github.com/k1monfared/news_reader/commit/6383458799042a9ca0fae339a498ce224e4a1e25"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/53110361805",
+      "run_id": 53110361805,
+      "created_at": "2027-01-01T08:01:45Z",
+      "failed_stages": [],
+      "errors": [],
+      "backfilled": true,
+      "backfill_commit": {
+        "hash": "c013019ed7dbce5c0acddc3afa04b1fe53ddeb95",
+        "short": "c013019e",
+        "message": "Daily brief: 2027-01-01",
+        "date": "2027-01-02T07:19:31Z",
+        "url": "https://github.com/k1monfared/news_reader/commit/c013019ed7dbce5c0acddc3afa04b1fe53ddeb95"
+      },
+      "fix_commits": [
+        {
+          "hash": "9e8f2540cbd92f13559f8ce449c401f2e2607740",
+          "short": "9e8f2540",
+          "message": "Update dashboard: 2027-01-01",
+          "date": "2027-01-02T07:21:00Z",
+          "url": "https://github.com/k1monfared/news_reader/commit/9e8f2540cbd92f13559f8ce449c401f2e2607740"
+        },
+        {
+          "hash": "4dc78f28e4c3ba62a3c798dc58af6cc1fece0236",
+          "short": "4dc78f28",
+          "message": "Record run metrics: 2027-01-01",
+          "date": "2027-01-02T07:20:59Z",
+          "url": "https://github.com/k1monfared/news_reader/commit/4dc78f28e4c3ba62a3c798dc58af6cc1fece0236"
+        },
+        {
+          "hash": "5b0469287fa9667bfd9c2be06684a2cd7a5d15ec",
+          "short": "5b046928",
+          "message": "Run progress: 2027-01-01-000546 completed",
+          "date": "2027-01-02T07:20:58Z",
+          "url": "https://github.com/k1monfared/news_reader/commit/5b0469287fa9667bfd9c2be06684a2cd7a5d15ec"
         }
       ]
     }
@@ -787,11 +827,11 @@
         "docs/_fa_posts/2026-08-16-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -801,11 +841,11 @@
         "docs/_fa_posts/2026-08-17-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -815,11 +855,11 @@
         "docs/_fa_posts/2026-08-18-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -829,11 +869,11 @@
         "docs/_fa_posts/2026-08-19-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -843,11 +883,11 @@
         "docs/_fa_posts/2026-08-20-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -857,11 +897,11 @@
         "docs/_fa_posts/2026-09-07-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -871,11 +911,11 @@
         "docs/_fa_posts/2026-09-08-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -885,11 +925,11 @@
         "docs/_fa_posts/2026-09-09-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -899,11 +939,11 @@
         "docs/_fa_posts/2026-09-10-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -913,11 +953,11 @@
         "docs/_fa_posts/2026-09-11-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -927,11 +967,11 @@
         "docs/_fa_posts/2026-09-12-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -941,11 +981,11 @@
         "docs/_fa_posts/2026-09-13-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -955,11 +995,11 @@
         "docs/_fa_posts/2026-09-14-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -969,11 +1009,11 @@
         "docs/_fa_posts/2026-09-15-daily-brief.md"
       ],
       "commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -982,11 +1022,11 @@
         "docs/_fa_posts/2026-10-03-daily-brief.md"
       ],
       "commit": {
-        "hash": "7e8bf072887c6844797dcdc92464721cc5692468",
-        "short": "7e8bf072",
+        "hash": "6e414d9271ade970de812d6535beb9795dacbb3d",
+        "short": "6e414d92",
         "message": "Averages by recorded days, EN-only story counts, backfill markers",
         "date": "2026-10-06T10:06:29-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/7e8bf072887c6844797dcdc92464721cc5692468"
+        "url": "https://github.com/k1monfared/news_reader/commit/6e414d9271ade970de812d6535beb9795dacbb3d"
       }
     },
     {
@@ -996,11 +1036,11 @@
         "docs/_fa_posts/2026-10-04-daily-brief.md"
       ],
       "commit": {
-        "hash": "7e8bf072887c6844797dcdc92464721cc5692468",
-        "short": "7e8bf072",
+        "hash": "6e414d9271ade970de812d6535beb9795dacbb3d",
+        "short": "6e414d92",
         "message": "Averages by recorded days, EN-only story counts, backfill markers",
         "date": "2026-10-06T10:06:29-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/7e8bf072887c6844797dcdc92464721cc5692468"
+        "url": "https://github.com/k1monfared/news_reader/commit/6e414d9271ade970de812d6535beb9795dacbb3d"
       }
     },
     {
@@ -1010,11 +1050,11 @@
         "docs/_fa_posts/2026-10-17-daily-brief.md"
       ],
       "commit": {
-        "hash": "e62ec66bf8f36e795cc9131abe2cfcd70b592f78",
-        "short": "e62ec66b",
+        "hash": "a08104cfd4d78f38d7dc2829b6c48a20094fc201",
+        "short": "a08104cf",
         "message": "Daily brief: 2026-10-17",
         "date": "2026-10-21T19:54:46Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/e62ec66bf8f36e795cc9131abe2cfcd70b592f78"
+        "url": "https://github.com/k1monfared/news_reader/commit/a08104cfd4d78f38d7dc2829b6c48a20094fc201"
       }
     },
     {
@@ -1024,11 +1064,11 @@
         "docs/_fa_posts/2026-10-18-daily-brief.md"
       ],
       "commit": {
-        "hash": "dce853e3ff7ba5e63c16bcee295cbc701374b5af",
-        "short": "dce853e3",
+        "hash": "f32c029e2befcb77be9fb9a49704ca73561fbeae",
+        "short": "f32c029e",
         "message": "Daily brief: 2026-10-18",
         "date": "2026-10-21T19:44:25Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/dce853e3ff7ba5e63c16bcee295cbc701374b5af"
+        "url": "https://github.com/k1monfared/news_reader/commit/f32c029e2befcb77be9fb9a49704ca73561fbeae"
       }
     },
     {
@@ -1038,11 +1078,11 @@
         "docs/_fa_posts/2026-10-19-daily-brief.md"
       ],
       "commit": {
-        "hash": "d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3",
-        "short": "d28e4cb5",
+        "hash": "fd1a5c72a71aeab9be9b869522a6f06eae62cd18",
+        "short": "fd1a5c72",
         "message": "Daily brief: 2026-10-19",
         "date": "2026-10-21T19:56:38Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3"
+        "url": "https://github.com/k1monfared/news_reader/commit/fd1a5c72a71aeab9be9b869522a6f06eae62cd18"
       }
     },
     {
@@ -1052,11 +1092,11 @@
         "docs/_fa_posts/2026-10-20-daily-brief.md"
       ],
       "commit": {
-        "hash": "b3d41402e2018c8845b5be2fde1f2001e38e2719",
-        "short": "b3d41402",
+        "hash": "a68950035d3db41431314e758d4ad2275e59aebb",
+        "short": "a6895003",
         "message": "Daily brief: 2026-10-20",
         "date": "2026-10-21T19:48:33Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/b3d41402e2018c8845b5be2fde1f2001e38e2719"
+        "url": "https://github.com/k1monfared/news_reader/commit/a68950035d3db41431314e758d4ad2275e59aebb"
       }
     },
     {
@@ -1066,11 +1106,11 @@
         "docs/_fa_posts/2026-10-21-daily-brief.md"
       ],
       "commit": {
-        "hash": "5511e2317f970efffbfc98e2db1338fc068bd213",
-        "short": "5511e231",
+        "hash": "e25755943938ac334d7170d21d6258a58ddd726f",
+        "short": "e2575594",
         "message": "Daily brief: 2026-10-21",
         "date": "2026-10-21T19:52:09Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/5511e2317f970efffbfc98e2db1338fc068bd213"
+        "url": "https://github.com/k1monfared/news_reader/commit/e25755943938ac334d7170d21d6258a58ddd726f"
       }
     },
     {
@@ -1079,15 +1119,77 @@
         "docs/_fa_posts/2026-11-26-daily-brief.md"
       ],
       "commit": {
-        "hash": "026ea8662995e51627a1c4119a5a7fe71bb5c25f",
-        "short": "026ea866",
+        "hash": "21baa50f2b65014c032c197815c281e0e448aa48",
+        "short": "21baa50f",
         "message": "Daily brief: 2026-11-26 (fa)",
         "date": "2026-11-26T22:49:31Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/026ea8662995e51627a1c4119a5a7fe71bb5c25f"
+        "url": "https://github.com/k1monfared/news_reader/commit/21baa50f2b65014c032c197815c281e0e448aa48"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "posts": [
+        "docs/_posts/2026-12-31-daily-brief.md",
+        "docs/_fa_posts/2026-12-31-daily-brief.md"
+      ],
+      "commit": {
+        "hash": "93fd4dd9cf548c61b9ed2def9bc592f15f116bcc",
+        "short": "93fd4dd9",
+        "message": "Daily brief: 2026-12-31",
+        "date": "2027-01-02T05:34:58Z",
+        "url": "https://github.com/k1monfared/news_reader/commit/93fd4dd9cf548c61b9ed2def9bc592f15f116bcc"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "posts": [
+        "docs/_posts/2027-01-01-daily-brief.md",
+        "docs/_fa_posts/2027-01-01-daily-brief.md"
+      ],
+      "commit": {
+        "hash": "c013019ed7dbce5c0acddc3afa04b1fe53ddeb95",
+        "short": "c013019e",
+        "message": "Daily brief: 2027-01-01",
+        "date": "2027-01-02T07:19:31Z",
+        "url": "https://github.com/k1monfared/news_reader/commit/c013019ed7dbce5c0acddc3afa04b1fe53ddeb95"
       }
     }
   ],
   "problems": [
+    {
+      "date": "2027-01-01",
+      "run_id": "2027-01-01-010145",
+      "kind": "failed",
+      "stages": [],
+      "errors": [],
+      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/53110361805",
+      "backfill": false,
+      "backfilled": true,
+      "backfill_commit": {
+        "hash": "c013019ed7dbce5c0acddc3afa04b1fe53ddeb95",
+        "short": "c013019e",
+        "message": "Daily brief: 2027-01-01",
+        "date": "2027-01-02T07:19:31Z",
+        "url": "https://github.com/k1monfared/news_reader/commit/c013019ed7dbce5c0acddc3afa04b1fe53ddeb95"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "run_id": "2026-12-31-005115",
+      "kind": "failed",
+      "stages": [],
+      "errors": [],
+      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/52926562225",
+      "backfill": false,
+      "backfilled": true,
+      "backfill_commit": {
+        "hash": "93fd4dd9cf548c61b9ed2def9bc592f15f116bcc",
+        "short": "93fd4dd9",
+        "message": "Daily brief: 2026-12-31",
+        "date": "2027-01-02T05:34:58Z",
+        "url": "https://github.com/k1monfared/news_reader/commit/93fd4dd9cf548c61b9ed2def9bc592f15f116bcc"
+      }
+    },
     {
       "date": "2026-12-07",
       "run_id": "2026-12-07-024303",
@@ -1119,11 +1221,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "026ea8662995e51627a1c4119a5a7fe71bb5c25f",
-        "short": "026ea866",
+        "hash": "21baa50f2b65014c032c197815c281e0e448aa48",
+        "short": "21baa50f",
         "message": "Daily brief: 2026-11-26 (fa)",
         "date": "2026-11-26T22:49:31Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/026ea8662995e51627a1c4119a5a7fe71bb5c25f"
+        "url": "https://github.com/k1monfared/news_reader/commit/21baa50f2b65014c032c197815c281e0e448aa48"
       }
     },
     {
@@ -1207,11 +1309,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "5511e2317f970efffbfc98e2db1338fc068bd213",
-        "short": "5511e231",
+        "hash": "e25755943938ac334d7170d21d6258a58ddd726f",
+        "short": "e2575594",
         "message": "Daily brief: 2026-10-21",
         "date": "2026-10-21T19:52:09Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/5511e2317f970efffbfc98e2db1338fc068bd213"
+        "url": "https://github.com/k1monfared/news_reader/commit/e25755943938ac334d7170d21d6258a58ddd726f"
       }
     },
     {
@@ -1230,11 +1332,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "b3d41402e2018c8845b5be2fde1f2001e38e2719",
-        "short": "b3d41402",
+        "hash": "a68950035d3db41431314e758d4ad2275e59aebb",
+        "short": "a6895003",
         "message": "Daily brief: 2026-10-20",
         "date": "2026-10-21T19:48:33Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/b3d41402e2018c8845b5be2fde1f2001e38e2719"
+        "url": "https://github.com/k1monfared/news_reader/commit/a68950035d3db41431314e758d4ad2275e59aebb"
       }
     },
     {
@@ -1251,11 +1353,11 @@
       "backfill": true,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3",
-        "short": "d28e4cb5",
+        "hash": "fd1a5c72a71aeab9be9b869522a6f06eae62cd18",
+        "short": "fd1a5c72",
         "message": "Daily brief: 2026-10-19",
         "date": "2026-10-21T19:56:38Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3"
+        "url": "https://github.com/k1monfared/news_reader/commit/fd1a5c72a71aeab9be9b869522a6f06eae62cd18"
       }
     },
     {
@@ -1274,11 +1376,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3",
-        "short": "d28e4cb5",
+        "hash": "fd1a5c72a71aeab9be9b869522a6f06eae62cd18",
+        "short": "fd1a5c72",
         "message": "Daily brief: 2026-10-19",
         "date": "2026-10-21T19:56:38Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/d28e4cb50d1e056d9f7f70cd5349c62cc1a0f5a3"
+        "url": "https://github.com/k1monfared/news_reader/commit/fd1a5c72a71aeab9be9b869522a6f06eae62cd18"
       }
     },
     {
@@ -1297,11 +1399,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "dce853e3ff7ba5e63c16bcee295cbc701374b5af",
-        "short": "dce853e3",
+        "hash": "f32c029e2befcb77be9fb9a49704ca73561fbeae",
+        "short": "f32c029e",
         "message": "Daily brief: 2026-10-18",
         "date": "2026-10-21T19:44:25Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/dce853e3ff7ba5e63c16bcee295cbc701374b5af"
+        "url": "https://github.com/k1monfared/news_reader/commit/f32c029e2befcb77be9fb9a49704ca73561fbeae"
       }
     },
     {
@@ -1318,11 +1420,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "e62ec66bf8f36e795cc9131abe2cfcd70b592f78",
-        "short": "e62ec66b",
+        "hash": "a08104cfd4d78f38d7dc2829b6c48a20094fc201",
+        "short": "a08104cf",
         "message": "Daily brief: 2026-10-17",
         "date": "2026-10-21T19:54:46Z",
-        "url": "https://github.com/k1monfared/news_reader/commit/e62ec66bf8f36e795cc9131abe2cfcd70b592f78"
+        "url": "https://github.com/k1monfared/news_reader/commit/a08104cfd4d78f38d7dc2829b6c48a20094fc201"
       }
     },
     {
@@ -1361,28 +1463,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "7e8bf072887c6844797dcdc92464721cc5692468",
-        "short": "7e8bf072",
+        "hash": "6e414d9271ade970de812d6535beb9795dacbb3d",
+        "short": "6e414d92",
         "message": "Averages by recorded days, EN-only story counts, backfill markers",
         "date": "2026-10-06T10:06:29-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/7e8bf072887c6844797dcdc92464721cc5692468"
-      }
-    },
-    {
-      "date": "2026-10-03",
-      "run_id": "2026-10-03-090359",
-      "kind": "failed",
-      "stages": [],
-      "errors": [],
-      "run_url": "https://github.com/k1monfared/news_reader/actions/runs/37135478638",
-      "backfill": false,
-      "backfilled": true,
-      "backfill_commit": {
-        "hash": "7e8bf072887c6844797dcdc92464721cc5692468",
-        "short": "7e8bf072",
-        "message": "Averages by recorded days, EN-only story counts, backfill markers",
-        "date": "2026-10-06T10:06:29-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/7e8bf072887c6844797dcdc92464721cc5692468"
+        "url": "https://github.com/k1monfared/news_reader/commit/6e414d9271ade970de812d6535beb9795dacbb3d"
       }
     },
     {
@@ -1406,11 +1491,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1423,11 +1508,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1440,11 +1525,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1457,11 +1542,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1474,11 +1559,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1491,11 +1576,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1508,11 +1593,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1525,11 +1610,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
@@ -1542,11 +1627,11 @@
       "backfill": false,
       "backfilled": true,
       "backfill_commit": {
-        "hash": "9c3591bee68c27b6c1f22d41d6e992269720424e",
-        "short": "9c3591be",
+        "hash": "92dc930fb6202c82d75c69f8c8f63e4c26a98290",
+        "short": "92dc930f",
         "message": "Fix kramdown rendering errors, add render_check stage, label backfilled posts",
         "date": "2026-09-16T14:53:10-07:00",
-        "url": "https://github.com/k1monfared/news_reader/commit/9c3591bee68c27b6c1f22d41d6e992269720424e"
+        "url": "https://github.com/k1monfared/news_reader/commit/92dc930fb6202c82d75c69f8c8f63e4c26a98290"
       }
     },
     {
