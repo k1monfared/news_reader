@@ -23132,6 +23132,30 @@
         "example_text": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
         "example_url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
         "unbiased_text": "Sources close to Hezbollah tell Euronews the group has mobilised and could escalate further; the claim is unverified and no Israeli or Lebanese official response is cited."
+      },
+      {
+        "pattern": "Operation code name adopted as plain noun",
+        "detail": "Euronews uses the US-Israeli operation code name 'Operation True Alliance' in its own voice as a neutral descriptor for the attack, importing the warring parties' branding into the headline text.",
+        "debias": "Replace operation code names with a neutral description such as 'a new wave of US-Israeli strikes' and note the code name only if attributed to the announcing party.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "NAME"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "NAME"
+          }
+        ],
+        "compared_with": [
+          "jpost",
+          "npr"
+        ],
+        "example_text": "Iran reports explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership.",
+        "example_url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+        "unbiased_text": "Iran reports explosions across the country as the US and Israel launch a new wave of strikes, also targeting senior Iranian leadership."
       }
     ],
     "notes": "Reliable but limited conflict coverage"
@@ -25455,6 +25479,55 @@
         "example_text": "The order is the latest move against a Tehran-backed faction as the United States pressures Iraq to curb Iranian influence and rein in such groups in the country.",
         "example_url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
         "unbiased_text": "The order targets an Iran-aligned militia; US officials have pressed Baghdad to curb such groups, though Iraqi officials described the move in their own terms."
+      },
+      {
+        "pattern": "Emotive detail reserved for Israeli side",
+        "detail": "The Hindu humanizes Israeli civilians with a specific lifestyle detail (rave partygoers sheltering in a car park) while Iranian deaths elsewhere in its coverage are given only as bare official tallies, so the reader's empathy is steered toward one side's victims.",
+        "debias": "Describe both sides' civilians in the same register: if Israeli sheltering is illustrated with a human scene, give Iranian casualties equivalent everyday context rather than a number.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "HUM"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "HUM"
+          }
+        ],
+        "compared_with": [
+          "jpost",
+          "mee"
+        ],
+        "example_text": "In the centre of the city, incoming missiles forced partygoers who had been hoping to attend a rave to head below ground into a car park",
+        "example_url": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece",
+        "unbiased_text": "Residents in central Tel Aviv took shelter in underground car parks as incoming missiles triggered air raid alerts over the city."
+      },
+      {
+        "pattern": "Political verdict inserted in headline",
+        "detail": "The headline asserts that the war is 'unpopular' as an established characterization in the outlet's own voice, with no attribution or polling reference, framing the renewed campaign as a politically doomed venture.",
+        "debias": "Drop the verdict from the headline or attribute it, e.g. 'polling shows the war is unpopular among Americans', and keep the headline to the event itself.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "MOTIVE"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "MOTIVE"
+          }
+        ],
+        "compared_with": [
+          "npr",
+          "dw",
+          "france24"
+        ],
+        "example_text": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+        "example_url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+        "unbiased_text": "U.S. and Israel launch joint campaign against Iran as fighting intensifies again"
       }
     ]
   }
