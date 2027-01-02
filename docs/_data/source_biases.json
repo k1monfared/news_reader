@@ -23891,6 +23891,29 @@
         "example_text": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
         "example_url": "https://www.jpost.com/israel-news/defense-news/article-919321",
         "unbiased_text": "After an Iranian described by Israel as its chemical weapons chief was killed, Liberman says: 'We will do what needs to be done'"
+      },
+      {
+        "pattern": "Leader-death speculation headlined",
+        "detail": "The headline gives top billing to one unnamed US official's unconfirmed belief that Iran's supreme leader was killed, converting speculation about a leader's death into the headline's central claim.",
+        "debias": "Lead with the confirmed strike itself and explicitly flag the claim about Khamenei's death as unverified single-source speculation.",
+        "date_added": "2027-01-02",
+        "status": "suggested",
+        "relevance": "on_topic",
+        "classes": [
+          "SPEC"
+        ],
+        "observations": [
+          {
+            "relevance": "on_topic",
+            "class": "SPEC"
+          }
+        ],
+        "compared_with": [
+          "aljazeera"
+        ],
+        "example_text": "Israel, US target Iran's leader Mojtaba Khamenei in Mashhad, US official believes he was killed",
+        "example_url": "https://www.jpost.com/middle-east/iran-news/article-920072",
+        "unbiased_text": "Israel and US strike Mashhad; one US official says Khamenei may have been killed, a claim not independently confirmed"
       }
     ]
   },
